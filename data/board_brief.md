@@ -1,55 +1,57 @@
-# Transmission Layer — board brief · 2026-12-02 05:44Z
+# Transmission Layer — board brief · 2026-12-02 16:54Z
 
-data as of **2026-12-02** · 97 series · 8 red / 28 amber · 8 events surfaced (25 suppressed)
+data as of **2026-12-02** · 97 series · 12 red / 26 amber · 8 events surfaced (27 suppressed)
 
 ## Regime & assumption health (measured at generation)
-- **Regime: NEUTRAL** (score 0.587, 1d in regime; vol-pct 0.674, breadth-off 0.5, Markov P(high-vol) 0.09)
-- [WEAK] **safe_haven_gold** — corr20 -0.16, corr60 -0.26, last shift 2026-09-09. Channel: risk-off safe-haven bid: vol up -> gold bid
+- **Regime: NEUTRAL** (score 0.573, 1d in regime; vol-pct 0.675, breadth-off 0.471, Markov P(high-vol) 0.03)
+- [WEAK] **safe_haven_gold** — corr20 -0.17, corr60 -0.26, last shift 2026-09-09. Channel: risk-off safe-haven bid: vol up -> gold bid
 - [VALID] **gold_silver_comove** — corr20 0.93, corr60 0.89, last shift 2026-02-04. Channel: monetary metals co-move; ratio extremes are rotations
-- [WEAK] **metal_copper_channel** — corr20 0.3, corr60 0.22, last shift 2026-09-24. Channel: global copper leads Indian metal equities
+- [WEAK] **metal_copper_channel** — corr20 0.32, corr60 0.23, last shift 2026-09-24. Channel: global copper leads Indian metal equities
 - [WEAK] **inr_oil_channel** — corr20 0.06, corr60 0.0, last shift 2026-09-03. Channel: oil up -> import bill -> INR weakens (usd_inr up)
 - [INSUFFICIENT_DATA] **goi_ust_comove** — corr20 None, corr60 None. Channel: global duration transmits to GoI yields
 - [VALID] **vix_equity_inverse** — corr20 -0.92, corr60 -0.9, last shift 2026-09-25. Channel: vol spike -> equity drawdown
-- [WEAK] **dxy_inr_channel** — corr20 -0.21, corr60 0.05, last shift 2026-10-13. Channel: broad dollar strength -> EM FX weakness incl INR
+- [WEAK] **dxy_inr_channel** — corr20 -0.15, corr60 0.06, last shift 2026-10-13. Channel: broad dollar strength -> EM FX weakness incl INR
 - [WEAK] **real_rates_gold_inverse** — corr20 0.17, corr60 -0.01, last shift 2026-08-13. Channel: real yields up -> non-yielding gold down
-- [VALID] **gsr_stress_gauge** — corr20 0.36, corr60 0.38, last shift 2026-10-09. Channel: gold/silver ratio rises under monetary stress
+- [VALID] **gsr_stress_gauge** — corr20 0.37, corr60 0.37, last shift 2026-10-09. Channel: gold/silver ratio rises under monetary stress
 
 ## Scan control & verified transmission setups
 - FDR (BH q=0.1): **0 of 88** scanned series survive multiplicity control (effective p ≤ None)
 - No live setups: drivers quiet or targets already repriced.
-- Track record · residual_reversion: hit-rate **0.51** (n=1159) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.813** (n=1929) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · residual_reversion: hit-rate **0.51** (n=1160) — |resid_z|>=2.0 -> fwd 5d return opposes residual
+- Track record · transmission_follow: hit-rate **0.822** (n=1625) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.5** (n=16) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
 
-### [RED 6.45] corn ↑
-- corn [COMMODITIES]: last 463.25, z20 4.45, zc 2.79, resid-z 0.81 [moved], 1d 3.87%, |z20|=4.45
+### [RED 6.24] corn ↑
+- corn [COMMODITIES]: last 462.25, z20 4.24, zc 2.62, resid-z 2.42 [unexplained], 1d 3.64%, |z20|=4.24
 - **Mechanism**: corn ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
+- Watch next: wheat (co-move) — not yet - watch; rho 0.703 vs corn
 - Source: Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It — OilPrice, 2026-11-30. https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html
 - Historical analogues: 2026-05-22 (d=0.0), 2025-10-21 (d=0.01), 2025-12-31 (d=0.02)
 
-### [AMBER 5.48] brent ↓
-- brent [COMMODITIES]: last 92.60, z20 -0.48, zc -0.82, resid-z 0.02 [quiet], 1d -2.31%, 1-session move -2.31% ≥ 1.5%
+### [AMBER 5.46] brent ↓
+- brent [COMMODITIES]: last 92.65, z20 -0.46, zc -0.80, resid-z -0.91 [quiet], 1d -2.26%, 1-session move -2.26% ≥ 1.5%
 - **Mechanism**: brent ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: wti (co-move) — not yet - watch; rho 0.624 vs brent, historically leads by 5d
-- Watch next: dyn_gs (inverse) — not yet - watch; rho -0.529 vs brent
-- Source: Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz — BusinessLine Mkts, 2026-12-02. https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-extend-gains-on-reports-of-more-attacks-on-vessels-in-strait-of-hormuz/article71767806.ece
-- Source: Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett’s legacy in focus — BusinessLine Mkts, 2026-12-02. https://www.thehindubusinessline.com/markets/sensex-sinks-1000-points-as-crude-us-yields-rise-warren-buffetts-legacy-in-focus/article71767818.ece
-- Source: Indian shares set for a muted start as higher crude, US yields weigh — Mint Markets, 2026-12-02. https://www.livemint.com/market/stock-market-news/indian-shares-set-for-a-muted-start-as-higher-crude-us-yields-weigh-11796180073814.html
+- Watch next: wti (co-move) — not yet - watch; rho 0.625 vs brent, historically leads by 5d
+- Watch next: dyn_gs (inverse) — not yet - watch; rho -0.528 vs brent
+- Watch next: btc_usd (inverse) — not yet - watch; rho -0.515 vs brent
+- Source: Buy on rumours, sell on news: Profit-booking, weak rupee, and costly crude drag markets — BusinessLine Mkts, 2026-12-02. https://www.thehindubusinessline.com/markets/buy-on-rumours-sell-on-news-profit-booking-weak-rupee-and-costly-crude-drag-markets/article71769485.ece
+- Source: Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes — OilPrice, 2026-12-02. https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html
+- Source: Oil Prices Climb Despite Crude Inventory Build — OilPrice, 2026-12-02. https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html
 - Historical analogues: 2026-05-22 (d=0.0), 2025-08-14 (d=0.02), 2025-04-16 (d=0.04)
 
 ### [RED 5.17] dyn_tech ↑
 - dyn_tech [EQUITIES]: last 72.99, z20 3.17, zc 1.09, resid-z -0.41 [quiet], 1d 0.15%, |z20|=3.17; 1y-pct=100
 - **Mechanism**: dyn_tech ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: dyn_coalindia_ns (rho 0.52 via dyn_tech, z -0.46, quiet)
+- **India take**: dyn_coalindia_ns (rho 0.52 via dyn_tech, z -0.47, quiet)
 - Watch next: dyn_coalindia_ns (co-move) — not yet - watch; rho 0.52 vs dyn_tech, historically leads by 3d
-- **India receivers**: dyn_coalindia_ns (rho 0.52, z -0.46)
+- **India receivers**: dyn_coalindia_ns (rho 0.52, z -0.47)
 - Source: Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model — OilPrice, 2026-12-01. https://oilprice.com/Alternative-Energy/Nuclear-Power/Big-Techs-Fusion-Bet-Gets-a-Reality-Check-From-a-Swiss-Plasma-Model.html
 - Source: VA Tech Wabag: Looking beyond the Saudi order cancellation — Mint Markets, 2026-12-01. https://www.livemint.com/market/mark-to-market/va-tech-wabag-share-price-falls-saudi-desalination-order-cancelled-11796107944569.html
 - Source: Travelstack Tech to float ₹663-cr IPO on Dec 4 — BusinessLine Mkts, 2026-12-01. https://www.thehindubusinessline.com/markets/stock-markets/travelstack-tech-to-float-663-cr-ipo-on-dec-4/article71763838.ece
@@ -60,109 +62,114 @@ data as of **2026-12-02** · 97 series · 8 red / 28 amber · 8 events surfaced 
 - **Mechanism**: dyn_4417_t ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
+- Source: Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel — which is a better share? What experts say? — Mint Markets, 2026-12-02. https://www.livemint.com/market/stock-market-news/best-telecom-stock-to-buy-vodafone-idea-vs-jio-platforms-vs-bharti-airtel-which-is-a-better-share-what-experts-say-11796200559653.html
 - Source: Best Gautam Adani stock to buy: Adani Green Energy, Adani Power to Adani Ports — which is better? Experts' views, target — Mint Markets, 2026-12-01. https://www.livemint.com/market/stock-market-news/best-gautam-adani-stock-to-buy-adani-green-energy-adani-power-to-adani-ports-which-is-better-experts-views-target-11796112289063.html
 - Source: Small-cap dredging stock jumps 9% despite Sensex, Nifty fall; do you own? Experts' views, target price, stop-loss — Mint Markets, 2026-12-01. https://www.livemint.com/market/stock-market-news/smallcap-stock-dredging-corporation-of-india-jumps-9-despite-sensex-nifty-fall-do-you-own-11796111535586.html
-- Source: Gold price forecast: Jefferies, Goldman Sachs, UBS: What global experts predicting for yellow metal? Targets, rationale — Mint Markets, 2026-12-01. https://www.livemint.com/market/commodities/gold-price-forecast-jefferies-goldman-sachs-ubs-what-global-experts-predicting-for-yellow-metal-targets-rationale-11796112437010.html
 - Historical analogues: 2026-07-10 (d=0.0), 2026-06-26 (d=0.02), 2025-09-09 (d=0.26)
 
-### [AMBER 4.48] usd_jpy ↑
-- usd_jpy [FX]: last 160.69, z20 2.48, zc 1.64, resid-z -0.14 [moved], 1d 0.68%, |z20|=2.48
+### [RED 4.9] usd_jpy ↑
+- usd_jpy [FX]: last 160.96, z20 2.90, zc 2.05, resid-z 1.50 [unexplained], 1d 0.85%, |z20|=2.90
 - **Mechanism**: usd_jpy ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: midcap_largecap_ratio (rho 0.55 via usd_jpy, z -0.31, quiet); dyn_kaynes_ns (rho 0.397 via usd_jpy, z -1.29, reacted)
-- Watch next: midcap_largecap_ratio (co-move) — not yet - watch; rho 0.55 vs usd_jpy
-- **India receivers**: midcap_largecap_ratio (rho 0.55, z -0.31); dyn_kaynes_ns (rho 0.397, z -1.29)
+- **India take**: midcap_largecap_ratio (rho 0.52 via usd_jpy, z -0.51, quiet); dyn_kaynes_ns (rho 0.395 via usd_jpy, z -1.24, reacted)
+- Watch next: midcap_largecap_ratio (co-move) — not yet - watch; rho 0.52 vs usd_jpy
+- **India receivers**: midcap_largecap_ratio (rho 0.52, z -0.51); dyn_kaynes_ns (rho 0.395, z -1.24)
 - Source: Global Market Today: Asian equities advance on AI rally, yen weakens — ET Markets, 2026-12-02. https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-advance-on-ai-rally-yen-weakens/articleshow/136353633.cms
 - Historical analogues: 2026-07-10 (d=0.0), 2026-06-12 (d=0.0), 2025-07-30 (d=0.01)
 
-### [AMBER 4.45] fx · 2 series ↓
-- eur_usd [FX]: last 1.09, z20 -1.62, zc -0.49, resid-z -1.08 [quiet], 1d -0.18%, |z20|=1.62; 1y-pct=0
-- gbp_usd [FX]: last 1.30, z20 -1.43, zc -0.48, resid-z -0.93 [quiet], 1d -0.18%, 1y-pct=0
+### [AMBER 4.66] fx · 2 series ↓
+- eur_usd [FX]: last 1.08, z20 -1.83, zc -1.08, resid-z -1.13 [quiet], 1d -0.39%, |z20|=1.83; 1y-pct=0
+- gbp_usd [FX]: last 1.30, z20 -1.47, zc -0.60, resid-z -0.60 [quiet], 1d -0.23%, 1y-pct=0
 - **Mechanism**: fx · 2 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
+- Watch next: aud_usd (co-move) — not yet - watch; rho 0.546 vs gbp_usd, historically leads by 5d
+- Source: Philip R. Lane: The euro yield curve: 2026 versus 2019 — ECB press, 2026-12-02. https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html
+- Source: ECB publishes new digital euro progress report — ECB press, 2026-12-02. https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html
 - Source: Euro zone inflation eases from three-year high — but rate hike still looms — CNBC Economy, 2026-12-01. https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html
 - Historical analogues: 2026-07-10 (d=0.0), 2026-05-06 (d=0.12), 2025-08-15 (d=0.3)
 
-### [RED 4.18] cross-asset · 3 series ↓
-- comex_gold [COMMODITIES]: last 3632.60, z20 -0.87, zc 0.07, resid-z -0.31 [quiet], 1d 0.14%, 1y-pct=2; co-occur[gold_silver] same-direction (channel VALID)
-- comex_silver [COMMODITIES]: last 43.56, z20 -0.68, zc 0.49, resid-z 0.80 [quiet], 1d 1.78%, 1y-pct=3; co-occur[gold_silver] same-direction (channel VALID)
-- gold_silver_ratio [DERIVED]: last 83.39, z20 0.35, zc n/a, resid-z n/a [quiet], 1d -1.62%, 1y-pct=96
+### [RED 4.63] dxy ↑
+- dxy [FX]: last 104.84, z20 1.63, zc 0.35, resid-z -0.13 [quiet], 1d 0.12%, 20d range extreme; |z20|=1.63; 1y-pct=100
+- **Mechanism**: dxy ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
+- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
+- **India take**: dyn_techm_ns (rho -0.415 via dxy, z -0.47, quiet)
+- Watch next: usd_brl (co-move) — not yet - watch; rho 0.165 vs dxy, historically leads by 1d
+- **India receivers**: dyn_techm_ns (rho -0.415, z -0.47)
+- Historical analogues: 2026-05-22 (d=0.0), 2025-10-10 (d=0.03), 2025-05-14 (d=0.06)
+
+### [RED 4.01] cross-asset · 3 series ↓
+- comex_gold [COMMODITIES]: last 3668.30, z20 -0.69, zc 0.58, resid-z -0.31 [quiet], 1d 1.12%, 1y-pct=3; co-occur[gold_silver] same-direction (channel VALID)
+- comex_silver [COMMODITIES]: last 44.31, z20 -0.50, zc 0.96, resid-z 1.40 [quiet], 1d 3.53%, 1y-pct=3; co-occur[gold_silver] same-direction (channel VALID)
+- gold_silver_ratio [DERIVED]: last 82.79, z20 0.17, zc n/a, resid-z n/a [quiet], 1d -2.33%, 1y-pct=96
 - **Mechanism**: cross-asset · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: dyn_muthootfin_ns (rho 0.587 via comex_gold, z -1.28, reacted)
-- Watch next: comex_copper (co-move) — not yet - watch; rho 0.565 vs comex_gold, historically leads by 4d
-- Watch next: dyn_coin (co-move) — not yet - watch; rho 0.536 vs comex_silver, historically leads by 5d
-- Watch next: nasdaq_100 (inverse) — not yet - watch; rho -0.508 vs gold_silver_ratio, historically leads by 5d
-- Watch next: dax (co-move) — not yet - watch; rho 0.566 vs comex_gold
-- Watch next: stoxx_50 (co-move) — not yet - watch; rho 0.541 vs comex_gold
-- **India receivers**: dyn_muthootfin_ns (rho 0.587, z -1.28)
-- Source: Gold drops as dollar firms; US jobs data in focus — BusinessLine Mkts, 2026-12-02. https://www.thehindubusinessline.com/markets/gold/gold-drops-as-dollar-firms-us-jobs-data-in-focus/article71767761.ece
-- Source: Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates — ET Markets, 2026-12-02. https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms
-- Source: Gold edges lower as dollar firms, focus shifts to US jobs data — ET Markets, 2026-12-02. https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms
+- **India take**: dyn_muthootfin_ns (rho 0.572 via comex_gold, z -1.33, reacted)
+- Watch next: comex_copper (co-move) — not yet - watch; rho 0.582 vs comex_gold, historically leads by 4d
+- Watch next: dyn_coin (co-move) — not yet - watch; rho 0.531 vs comex_silver, historically leads by 5d
+- Watch next: dax (co-move) — not yet - watch; rho 0.572 vs comex_gold
+- Watch next: stoxx_50 (co-move) — not yet - watch; rho 0.55 vs comex_gold
+- Watch next: btc_usd (co-move) — not yet - watch; rho 0.522 vs comex_silver
+- **India receivers**: dyn_muthootfin_ns (rho 0.572, z -1.33)
+- Source: Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now? — Mint Markets, 2026-12-02. https://www.livemint.com/market/stock-market-news/gold-price-prediction-how-us-fed-fomc-meeting-outcome-will-impact-precious-metal-rates-right-time-to-buy-now-11796222058625.html
+- Source: Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy — Mint Markets, 2026-12-02. https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html
+- Source: Today’s Gold Rate in India December 2: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur — BusinessLine Mkts, 2026-12-02. https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-2-2026/article71768350.ece
 - Historical analogues: 2026-05-22 (d=0.0), 2026-05-15 (d=0.21), 2025-07-30 (d=0.29)
 
-### [RED 3.93] sofr ↑
-- sofr [RATES]: last 4.03, z20 3.93, zc 0.34, resid-z 0.12 [quiet], 1d 1.26%, |z20|=3.93; 1y-pct=98
-- **Mechanism**: sofr ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
-- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: No exposed Indian receivers above the correlation floor.
-- Historical analogues: 2026-05-22 (d=0.0), 2025-10-06 (d=0.0), 2025-04-17 (d=0.0)
-
 ## Watchlist (below surfacing floor)
-cross-asset · 2 series ↓ (3.66), dyn_aplapollo_ns ↓ (3.37), dyn_tgt ↑ (3.28), dyn_2545_tw ↓ (3.03), dyn_eternal_ns ↑ (2.79), dyn_idbi_ns ↓ (2.64), dyn_atherenerg_ns ↑ (2.59), ust_2s10s ↓ (2.56), dyn_nvda ↓ (2.49), dyn_techm_ns ↓ (2.48), dyn_justdial_bo ↑ (2.25), soybeans ↑ (2.19)
+cross-asset · 2 series ↓ (3.62), dyn_lth ↑ (3.38), usd_cny ↓ (3.34), dyn_tgt ↑ (3.34), dyn_aplapollo_ns ↓ (3.28), dyn_kaynes_ns ↓ (3.24), dyn_2545_tw ↓ (3.12), dyn_atherenerg_ns ↑ (2.94), dyn_idbi_ns ↓ (2.85), dyn_nvda ↓ (2.67), sofr ↑ (2.58), ust_2s10s ↓ (2.56)
 
 ## India macro
-- nifty_50: 25597.0996 (1d -1.14%, z20 0.60, flag none)
-- nifty_midcap_100: 62033.3008 (1d -1.10%, z20 0.68, flag none)
-- usd_inr: 92.9375 (1d 0.72%, z20 -0.75, flag none)
+- nifty_50: 25670.0000 (1d -0.86%, z20 0.70, flag none)
+- nifty_midcap_100: 62070.1016 (1d -1.04%, z20 0.71, flag none)
+- usd_inr: 92.9700 (1d 0.76%, z20 -0.71, flag none)
 - goi_10y: 7.3800 (1d 4.53%, z20 3.03, flag none)
 - india_cpi_yoy: 2.9518 (1d 14.13%, z20 n/a, flag none)
 - goi_ust_spread: 2.1400 (1d -5.73%, z20 n/a, flag none)
-- midcap_largecap_ratio: 2.4235 (1d 0.05%, z20 -0.31, flag none)
+- midcap_largecap_ratio: 2.4180 (1d -0.18%, z20 -0.51, flag none)
 - Next India prints: NSDL FPI flows T-0d · RBI MPC decision T-2d · RBI Weekly Statistical Supplement T-2d · Kharif sowing data T-2d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 62.4 — "Indonesia’s DSI assures Indian buyers of uninterrupted palm oil trade"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 59.8 — "Indonesia’s DSI assures Indian buyers of uninterrupted palm oil trade"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 59.7 — "Indonesia’s DSI assures Indian buyers of uninterrupted palm oil trade"
-- INDIANB.NS (INDIAN BANK) score 58.3 — "Broker’s call: Axis Bank (Buy)"
-- BAC (Bank of America Corporation) score 43.6 — "Broker’s call: Axis Bank (Buy)"
-- HDB (HDFC Bank Limited) score 39.5 — "Broker’s call: Axis Bank (Buy)"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 38.4 — "Broker’s call: Axis Bank (Buy)"
-- IDBI.NS (IDBI BANK LIMITED) score 38.4 — "Broker’s call: Axis Bank (Buy)"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 38.4 — "Broker’s call: Axis Bank (Buy)"
-- NVDA (NVIDIA Corporation) score 29.6 — "NVDA $BABA - REUTERS UNCOVERS $13.3 BILLION IN NVIDIA CHIP DEALS LINKED TO CHINA Internal "
-- TECHM.NS (TECH MAHINDRA LIMITED) score 28.7 — "HCL Tech Share Price Highlights: HCL Tech Stock Price History"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 28.1 — "HCL Tech Share Price Highlights: HCL Tech Stock Price History"
-- TECH (Bio-Techne Corp) score 28.1 — "HCL Tech Share Price Highlights: HCL Tech Stock Price History"
-- TGT (Target Corporation) score 24.6 — "Stock to buy: Already up 30% in 6 months, why Axis Securities sees more rally in this phar"
-- 301077.SZ (CHINASTARS) score 23.8 — "NVDA $BABA - REUTERS UNCOVERS $13.3 BILLION IN NVIDIA CHIP DEALS LINKED TO CHINA Internal "
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 21.5 — "Big development on Tata Steel-APL Apollo Tubes  ₹28k deal - How news will impact shares, s"
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 21.5 — "Big development on Tata Steel-APL Apollo Tubes  ₹28k deal - How news will impact shares, s"
-- BLLN (BillionToOne, Inc.) score 21.0 — "NVDA $BABA - REUTERS UNCOVERS $13.3 BILLION IN NVIDIA CHIP DEALS LINKED TO CHINA Internal "
-- TATASTEEL.BO (TATA STEEL LTD.) score 20.6 — "Big development on Tata Steel-APL Apollo Tubes  ₹28k deal - How news will impact shares, s"
-- OHI (Omega Healthcare Investors, In) score 19.5 — "Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in"
-- CHKP (Check Point Software Technolog) score 19.0 — "Grasim and Aditya Birla Capital shares in focus on Wednesday after  ₹799 crore block deal "
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 18.4 — "Russia Targets Ukraine’s Energy Grid as Ceasefire Diplomacy Continues"
-- COIN (Coinbase Global, Inc.) score 18.1 — "Bajaj Life launches global equity fund tracking S&P Global 100"
-- LTH (Life Time Group Holdings, Inc.) score 15.1 — "SEBI eyes three-day listing timeline for REITs, InvITs"
-- BOND (PIMCO Active Bond Exchange-Tra) score 14.7 — "Indian bonds inch up in thin trade ahead of RBI meet"
-- 2545.TW (HUANG HSIANG CONSTRUCTION) score 12.9 — "US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 9.5 — "Health stock close to 52-week high jumps despite stock market crash; what's driving the ra"
-- BZ=F (Brent Crude Oil Last Day Finan) score 7.7 — "ANT - ANTHROPIC SURGES 9%, RECLAIMS $100 Anthropic shares climbed to $100.44, on track for"
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 7.6 — "Bajaj Life launches global equity fund tracking S&P Global 100"
-- JUSTDIAL.BO (JUST DIAL LTD.) score 6.6 — "FRANCE'S LARGEST COMPANIES ARE BORROWING MORE CHEAPLY THAN THE GOVERNMENT Around 38% of ou"
-- META (Meta) score 6.2 — "Gold price forecast: Jefferies, Goldman Sachs, UBS: What global experts predicting for yel"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 6.0 — "Adani Ent Share Price Live Updates: Adani Ent. Stock Price History"
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 4.9 — "Binance widens stock trading in push into traditional finance"
-- GS (Goldman Sachs Group, Inc. (The) score 4.3 — "Goldman’s New AI Trade: Buy SpaceX Chip Debt, Sell Data Centers"
-- JIOFIN.BO (Jio Financial Services Limited) score 4.3 — "Best 3 stocks to buy under  ₹200: NCC, Geojit Financial, Patel Engineering shares by Mehul"
-- MS (Morgan Stanley) score 3.3 — "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb"
-- CRWV (CoreWeave, Inc.) score 2.9 — "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks"
-- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 2.5 — "APL Apollo share price jumps 5%, Tata Steel down 1% as deal revised: Should you buy the st"
-- ETERNAL.NS (ETERNAL LIMITED) score 1.8 — "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday"
-- KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 0.3 — "Tech Query: ICICI Bank, Gujarat Energy, Kaynes Technology Limited, Cochin Shipyard — What "
+- COALINDIA.NS (COAL INDIA LTD) score 62.0 — "Today’s Gold Rate in India December 2: Gold prices down in Delhi, Mumbai, Kolkata, Chennai"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 58.7 — "Today’s Gold Rate in India December 2: Gold prices down in Delhi, Mumbai, Kolkata, Chennai"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 58.6 — "Today’s Gold Rate in India December 2: Gold prices down in Delhi, Mumbai, Kolkata, Chennai"
+- INDIANB.NS (INDIAN BANK) score 58.3 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- BAC (Bank of America Corporation) score 45.1 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- HDB (HDFC Bank Limited) score 40.5 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 39.5 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- IDBI.NS (IDBI BANK LIMITED) score 39.5 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 39.5 — "Axis Bank Share Price Live Updates: Axis Bank Stock Price History"
+- NVDA (NVIDIA Corporation) score 30.6 — "TRUMP: THINK IT'S BIG STATEMENT THAT NVIDIA'S HUANG DIDN'T THINK ALICE HUANG WAS A SPY"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 28.8 — "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Che"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 27.2 — "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Che"
+- TECH (Bio-Techne Corp) score 27.2 — "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Che"
+- 301077.SZ (CHINASTARS) score 25.3 — "TRUMP SAYS HUANG WANTS TO BE ABLE TO SELL CHIPS TO CHINA"
+- TGT (Target Corporation) score 25.1 — "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Che"
+- TATASTEEL.BO (TATA STEEL LTD.) score 23.5 — "JSW Steel Share Price Highlights: JSW Steel Stock Price History"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 23.3 — "Tata Steel Share Price Live Updates: Tata Steel Stock Price History"
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 23.3 — "Tata Steel Share Price Live Updates: Tata Steel Stock Price History"
+- BLLN (BillionToOne, Inc.) score 20.8 — "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban"
+- OHI (Omega Healthcare Investors, In) score 20.5 — "Encube Ethicals IPO: Ace investors RK Damani, Amansa, Enam, Tarun Jain invests  ₹170 cr in"
+- CHKP (Check Point Software Technolog) score 20.1 — "Stocks to buy: Jio, Infosys, NTPC - 3 technical picks by Ventura for up to 21% gains | Che"
+- 2545.TW (HUANG HSIANG CONSTRUCTION) score 17.6 — "TRUMP: THINK IT'S BIG STATEMENT THAT NVIDIA'S HUANG DIDN'T THINK ALICE HUANG WAS A SPY"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 17.5 — "U.S. House Passes Landmark Energy Permitting Reform Bill"
+- COIN (Coinbase Global, Inc.) score 17.2 — "Makaibari farm takes Darjeeling tea heritage to a global fashion platform"
+- LTH (Life Time Group Holdings, Inc.) score 15.6 — "RBI MPC meeting: 25 bps or 50 bps — what rate hike may Governor Sanjay Malhotra declare? C"
+- BOND (PIMCO Active Bond Exchange-Tra) score 15.2 — "RBI's Jain calls for stronger repo, derivatives markets to improve bond liquidity"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 9.5 — "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel — which is a be"
+- BZ=F (Brent Crude Oil Last Day Finan) score 8.9 — "ANT - ANTHROPIC SURPASSES IPO OPEN PRICE OF $111.5, LAST UP 5% AT $111.8"
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.9 — "Bajaj Life launches global equity fund tracking S&P Global 100"
+- META (Meta) score 6.5 — "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? R"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 6.4 — "US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,70"
+- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 6.2 — "Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History"
+- JUSTDIAL.BO (JUST DIAL LTD.) score 6.0 — "FRANCE'S LARGEST COMPANIES ARE BORROWING MORE CHEAPLY THAN THE GOVERNMENT Around 38% of ou"
+- JIOFIN.BO (Jio Financial Services Limited) score 4.8 — "Christine Lagarde: Why financial literacy matters for Europe’s future"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 4.4 — "Binance widens stock trading in push into traditional finance"
+- MS (Morgan Stanley) score 4.0 — "Tata Steel shares: Jefferies, CLSA, Nuvama, Morgan Stanley see up to 50% rise; should you "
+- GS (Goldman Sachs Group, Inc. (The) score 3.9 — "Goldman’s New AI Trade: Buy SpaceX Chip Debt, Sell Data Centers"
+- CRWV (CoreWeave, Inc.) score 2.6 — "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks"
+- ETERNAL.NS (ETERNAL LIMITED) score 1.6 — "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday"
+- KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 1.3 — "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month"
 
 ---
 ## Appendix — how every statistic in this brief is computed
