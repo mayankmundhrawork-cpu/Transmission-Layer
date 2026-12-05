@@ -1,6 +1,6 @@
-# Transmission Layer — board brief · 2026-12-05 00:55Z
+# Transmission Layer — board brief · 2026-12-05 02:58Z
 
-data as of **2026-12-05** · 97 series · 8 red / 33 amber · 8 events surfaced (29 suppressed)
+data as of **2026-12-05** · 97 series · 9 red / 33 amber · 8 events surfaced (30 suppressed)
 
 ## Regime & assumption health (measured at generation)
 - **Regime: RISK_OFF** (score 0.68, 1d in regime; vol-pct 0.831, breadth-off 0.529, Markov P(high-vol) 0.121)
@@ -16,31 +16,32 @@ data as of **2026-12-05** · 97 series · 8 red / 33 amber · 8 events surfaced 
 
 ## Scan control & verified transmission setups
 - FDR (BH q=0.1): **1 of 88** scanned series survive multiplicity control (effective p ≤ 0.0005401753879268334)
-- **SETUP** vix → asx_200: leads 1d (ccf -0.484, β -0.0413, p 0.0); driver zc 2.23 → expected -0.713%. Type hit-rate 0.825 (n=1571).
-- **SETUP** vix → india_vix: leads 1d (ccf 0.358, β 0.2221, p 0.0051); driver zc 2.23 → expected 3.838%. Type hit-rate 0.825 (n=1571).
-- **SETUP** vix → nifty_midcap_100: leads 1d (ccf -0.251, β -0.0283, p 0.00035); driver zc 2.23 → expected -0.489%. Type hit-rate 0.825 (n=1571).
+- **SETUP** vix → asx_200: leads 1d (ccf -0.484, β -0.0413, p 0.0); driver zc 2.23 → expected -0.713%. Type hit-rate 0.825 (n=1572).
+- **SETUP** vix → india_vix: leads 1d (ccf 0.358, β 0.2221, p 0.0051); driver zc 2.23 → expected 3.838%. Type hit-rate 0.825 (n=1572).
+- **SETUP** btc_usd → aud_usd: leads 1d (ccf 0.336, β 0.0757, p 0.0); driver zc -3.28 → expected -1.02%. Type hit-rate 0.825 (n=1572).
+- **SETUP** vix → nifty_midcap_100: leads 1d (ccf -0.251, β -0.0283, p 0.00035); driver zc 2.23 → expected -0.489%. Type hit-rate 0.825 (n=1572).
 - Track record · residual_reversion: hit-rate **0.508** (n=1160) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.825** (n=1571) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · transmission_follow: hit-rate **0.825** (n=1572) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.529** (n=17) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
 
-### [RED 7.04] cross-asset · 3 series ↓
-- btc_usd [CRYPTO]: last 44384.94, z20 -3.72, zc -3.04, resid-z -0.68 [priced], 1d -12.48%, |z20|=3.72; 1y-pct=0
-- eth_usd [CRYPTO]: last 1401.85, z20 -2.94, zc -2.60, resid-z -0.21 [priced], 1d -9.93%, |z20|=2.94; 1y-pct=0
+### [RED 7.15] cross-asset · 3 series ↓
+- btc_usd [CRYPTO]: last 43880.46, z20 -3.83, zc -3.28, resid-z -0.72 [priced], 1d -13.47%, |z20|=3.83; 1y-pct=0
+- eth_usd [CRYPTO]: last 1379.81, z20 -3.15, zc -2.97, resid-z -0.27 [priced], 1d -11.35%, |z20|=3.15; 1y-pct=0
 - dyn_coin [EQUITIES]: last 91.31, z20 -1.89, zc -1.28, resid-z -2.23 [unexplained], 1d -6.23%, 1y-pct=0
-- **Mechanism**: cross-asset · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2025-04-08 (z-distance 0.8).
+- **Mechanism**: cross-asset · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2025-04-08 (z-distance 0.74).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: nasdaq_100 (co-move) — not yet - watch; rho 0.591 vs eth_usd, historically leads by 5d
-- Watch next: dow_jones (co-move) — not yet - watch; rho 0.553 vs eth_usd, historically leads by 2d
-- Watch next: sp500 (co-move) — not yet - watch; rho 0.632 vs eth_usd
-- Watch next: dyn_gs (co-move) — not yet - watch; rho 0.576 vs eth_usd
-- Watch next: vix (inverse) — not yet - watch; rho -0.549 vs eth_usd
+- Watch next: nasdaq_100 (co-move) — not yet - watch; rho 0.576 vs eth_usd, historically leads by 5d
+- Watch next: dow_jones (co-move) — not yet - watch; rho 0.538 vs eth_usd, historically leads by 2d
+- Watch next: sp500 (co-move) — not yet - watch; rho 0.615 vs eth_usd
+- Watch next: dyn_gs (co-move) — not yet - watch; rho 0.561 vs eth_usd
+- Watch next: vix (inverse) — not yet - watch; rho -0.534 vs eth_usd
 - Source: Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers — Mint Markets, 2026-12-04. https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html
+- Source: BITCOIN FALLS BELOW $50,000, DOWN 6.44% TO $49,357.37 — DeItaone, 2026-12-04. https://t.me/walter_bloomberg/39550
 - Source: AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off? — Mint Markets, 2026-12-04. https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html
-- Source: Bitcoin falls below $52,000 as crypto market value slips under $2 trillion: Quantum fears explained — Mint Markets, 2026-12-04. https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html
-- Historical analogues: 2025-04-08 (d=0.8), 2026-05-22 (d=1.17), 2025-10-17 (d=1.42)
+- Historical analogues: 2025-04-08 (d=0.74), 2026-05-22 (d=1.26), 2025-10-17 (d=1.53)
 
 ### [AMBER 6.8] commodities · 2 series ↓
 - brent [COMMODITIES]: last 91.44, z20 -0.97, zc -0.62, resid-z -1.43 [quiet], 1d -1.61%, 1-session move -1.61% ≥ 1.5%
@@ -79,12 +80,11 @@ data as of **2026-12-05** · 97 series · 8 red / 33 amber · 8 events surfaced 
 - Historical analogues: 2026-05-22 (d=0.0), 2025-08-12 (d=0.0), 2025-05-19 (d=0.0)
 
 ### [AMBER 4.47] fx · 2 series ↓
-- eur_usd [FX]: last 1.08, z20 -1.64, zc -0.39, resid-z -0.69 [quiet], 1d -0.13%, |z20|=1.64; 1y-pct=0
-- gbp_usd [FX]: last 1.30, z20 -1.44, zc -0.61, resid-z -0.92 [quiet], 1d -0.22%, 1y-pct=0
+- eur_usd [FX]: last 1.08, z20 -1.64, zc -0.39, resid-z -0.67 [quiet], 1d -0.13%, |z20|=1.64; 1y-pct=0
+- gbp_usd [FX]: last 1.30, z20 -1.44, zc -0.61, resid-z -0.90 [quiet], 1d -0.22%, 1y-pct=0
 - **Mechanism**: fx · 2 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: usd_cny (inverse) — not yet - watch; rho -0.009 vs eur_usd, historically leads by 1d
 - Source: Boris Vujčić: The AI opportunity for the euro area and the ECB — ECB press, 2026-12-04. https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html
 - Historical analogues: 2026-07-10 (d=0.0), 2026-05-06 (d=0.12), 2025-08-15 (d=0.3)
 
@@ -94,9 +94,9 @@ data as of **2026-12-05** · 97 series · 8 red / 33 amber · 8 events surfaced 
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
 - Watch next: wti (inverse) — not yet - watch; rho -0.509 vs dyn_lth
+- Source: New chief of outlying Taiwanese island Quemoy wastes no time in reaching out to Beijing — SCMP Economy, 2026-12-05. https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing
 - Source: RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch — Mint Markets, 2026-12-03. https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html
 - Source: 51% rally in a week! Small-cap textile stock skyrockets 20% on huge trading volume | Is it time to book profits? — Mint Markets, 2026-12-03. https://www.livemint.com/market/stock-market-news/51-rally-in-a-week-small-cap-textile-stock-kitex-garments-skyrockets-20-today-is-it-time-to-book-profits-11796285699990.html
-- Source: Time to bet on pharma? Jefferies picks 5 turnaround plays for next 6 months — ET Markets, 2026-12-03. https://economictimes.indiatimes.com/markets/stocks/news/time-to-bet-on-pharma-jefferies-picks-5-turnaround-plays-for-next-6-months/slideshow/136401325.cms
 - Historical analogues: 2026-05-22 (d=0.0), 2025-04-17 (d=0.02), 2025-12-31 (d=0.02)
 
 ### [AMBER 4.24] dyn_jiofin_bo ↓
@@ -125,7 +125,7 @@ data as of **2026-12-05** · 97 series · 8 red / 33 amber · 8 events surfaced 
 - Historical analogues: 2026-05-22 (d=0.0), 2025-05-14 (d=0.01), 2025-09-30 (d=0.01)
 
 ## Watchlist (below surfacing floor)
-dyn_nvda ↓ (3.49), vix ↓ (3.38), corn ↑ (3.3), dyn_2545_tw ↓ (3.22), dyn_aplapollo_ns ↓ (3.14), commodities · 2 series ↑ (3.11), dyn_4417_t ↑ (3.1), dyn_karurvysya_ns ↓ (2.65), dyn_eternal_ns ↑ (2.63), rates · 2 series ↑ (2.42), dyn_bac ↓ (2.28), usd_jpy ↑ (1.85)
+dyn_nvda ↓ (3.49), vix ↓ (3.38), corn ↑ (3.3), dyn_2545_tw ↓ (3.22), dyn_aplapollo_ns ↓ (3.14), commodities · 2 series ↑ (3.11), dyn_4417_t ↑ (3.1), dyn_karurvysya_ns ↓ (2.65), usd_cny ↓ (2.64), dyn_eternal_ns ↑ (2.63), rates · 2 series ↑ (2.42), dyn_bac ↓ (2.28)
 
 ## India macro
 - nifty_50: 25698.9004 (1d 0.20%, z20 0.66, flag none)
@@ -138,45 +138,45 @@ dyn_nvda ↓ (3.49), vix ↓ (3.38), corn ↑ (3.3), dyn_2545_tw ↓ (3.22), dyn
 - Next India prints: NSDL FPI flows T-2d · IMD weekly rainfall T-2d · AMFI SIP / MF flows T-3d · RBI Weekly Statistical Supplement T-6d
 
 ## News-tracked universe (why each is watched)
-- INDIANB.NS (INDIAN BANK) score 66.7 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- COALINDIA.NS (COAL INDIA LTD) score 64.9 — "India bonds steady, shrug off outsized RBI rate hike"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 62.2 — "India bonds steady, shrug off outsized RBI rate hike"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 62.2 — "India bonds steady, shrug off outsized RBI rate hike"
-- BAC (Bank of America Corporation) score 53.1 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- NVDA (NVIDIA Corporation) score 50.6 — "US market records sharp drop as Nvidia sparks fresh AI worries: Stock Market Highlights"
-- HDB (HDFC Bank Limited) score 49.9 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 47.7 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- IDBI.NS (IDBI BANK LIMITED) score 47.7 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 47.7 — "BANK OF ENGLAND URGES LENDERS TO MIGRATE AS SOON AS POSSIBLE TO POST-QUANTUM SECURITY, SOU"
-- TECHM.NS (TECH MAHINDRA LIMITED) score 30.9 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 29.1 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
-- TECH (Bio-Techne Corp) score 29.1 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
-- 2545.TW (HUANG HSIANG CONSTRUCTION) score 28.3 — "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new"
-- 301077.SZ (CHINASTARS) score 27.8 — "TRUMP ASKED ABOUT CHINA, NORTH KOREAN LEADERS SUMMIT: WE'LL BE MEETING"
-- OHI (Omega Healthcare Investors, In) score 22.8 — "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefi"
-- TGT (Target Corporation) score 21.9 — "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence"
-- TATASTEEL.BO (TATA STEEL LTD.) score 20.2 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
-- BLLN (BillionToOne, Inc.) score 19.5 — "CHINA'S MILITARY EQUIPMENT SPENDING REPORTEDLY SURPASSES U.S. China spent an estimated $15"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 19.4 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 19.4 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
-- BOND (PIMCO Active Bond Exchange-Tra) score 17.8 — "YIELD ON ORACLE'S 2031 MATURITY DOLLAR BOND RISES TO RECORD HIGH OF 8.47% - TRADEWEB"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 17.1 — "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare se"
-- COIN (Coinbase Global, Inc.) score 16.9 — "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027"
-- LTH (Life Time Group Holdings, Inc.) score 15.9 — "U.S. CONSUMER SENTIMENT BEATS EXPECTATIONS IN DECEMBER University of Michigan consumer sen"
-- CHKP (Check Point Software Technolog) score 14.9 — "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage"
-- META (Meta) score 9.2 — "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their h"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 8.6 — "Rupee jumps against dollar after RBI’s surprise 50 bps repo rate hike. What are experts sa"
-- GLO.PA (GL Events) score 7.7 — "Sattva Group aims Rs 900 cr revenue from luxury housing project in Hyderabad"
-- BZ=F (Brent Crude Oil Last Day Finan) score 7.6 — "U.S. S&P 500 E-MINI FUTURES, NASDAQ 100 FUTURES EXTEND LOSSES AS NVIDIA STOCK FALLS AFTER "
-- JIOFIN.BO (Jio Financial Services Limited) score 7.6 — "Geojit Financial Services launches digital account opening facility for NRIs"
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 7.5 — "Veritas Finance IPO to open on December 9, price band set at ₹333–351"
-- JUSTDIAL.BO (JUST DIAL LTD.) score 5.8 — "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her na"
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 5.3 — "Veritas Finance IPO to open on December 9, price band set at ₹333–351"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 5.2 — "Adani Ent Share Price Highlights: Adani Ent. Stock Price History"
-- GS (Goldman Sachs Group, Inc. (The) score 4.6 — "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after"
-- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 4.3 — "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal; shares slip"
-- MS (Morgan Stanley) score 3.9 — "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after"
-- ETERNAL.NS (ETERNAL LIMITED) score 2.5 — "Eternal swaps Adonmo stake for ₹156 crore worth of shares in Mygate"
+- INDIANB.NS (INDIAN BANK) score 66.4 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- COALINDIA.NS (COAL INDIA LTD) score 63.7 — "India bonds steady, shrug off outsized RBI rate hike"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 61.0 — "India bonds steady, shrug off outsized RBI rate hike"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 61.0 — "India bonds steady, shrug off outsized RBI rate hike"
+- BAC (Bank of America Corporation) score 53.0 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- NVDA (NVIDIA Corporation) score 50.7 — "NVDA - JENSEN HUANG'S U.S. SECURITY CLEARANCE REPORTEDLY REVOKED Nvidia CEO Jensen Huang's"
+- HDB (HDFC Bank Limited) score 49.9 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 47.7 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- IDBI.NS (IDBI BANK LIMITED) score 47.7 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 47.7 — "WEF: WORLD ECONOMIC FORUM VOTES TO OFFER POSITION OF CHAIR TO CHRISTINE LAGARDE WEF: START"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 30.3 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
+- 2545.TW (HUANG HSIANG CONSTRUCTION) score 28.8 — "NVDA - JENSEN HUANG'S U.S. SECURITY CLEARANCE REPORTEDLY REVOKED Nvidia CEO Jensen Huang's"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 28.5 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
+- TECH (Bio-Techne Corp) score 28.5 — "NVDA - NVIDIA ALLEGEDLY IGNORED WARNINGS OF AI CHIP SMUGGLING TO CHINA Nvidia repeatedly o"
+- 301077.SZ (CHINASTARS) score 28.3 — "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province"
+- OHI (Omega Healthcare Investors, In) score 22.3 — "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefi"
+- TGT (Target Corporation) score 21.5 — "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence"
+- TATASTEEL.BO (TATA STEEL LTD.) score 19.8 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
+- BLLN (BillionToOne, Inc.) score 19.1 — "CHINA'S MILITARY EQUIPMENT SPENDING REPORTEDLY SURPASSES U.S. China spent an estimated $15"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 19.0 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 19.0 — "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 17.8 — "NVDA - JENSEN HUANG'S U.S. SECURITY CLEARANCE REPORTEDLY REVOKED Nvidia CEO Jensen Huang's"
+- LTH (Life Time Group Holdings, Inc.) score 17.6 — "NVDA - JENSEN HUANG'S U.S. SECURITY CLEARANCE REPORTEDLY REVOKED Nvidia CEO Jensen Huang's"
+- BOND (PIMCO Active Bond Exchange-Tra) score 17.5 — "YIELD ON ORACLE'S 2031 MATURITY DOLLAR BOND RISES TO RECORD HIGH OF 8.47% - TRADEWEB"
+- COIN (Coinbase Global, Inc.) score 16.6 — "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027"
+- CHKP (Check Point Software Technolog) score 14.6 — "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage"
+- GLO.PA (GL Events) score 9.6 — "APPLE'S COOK, BROADCOM'S TAN, QUALCOMM'S AMON, AMD'S SU ATTENDING TRUMP EVENT AT TSMC ARIZ"
+- META (Meta) score 9.1 — "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their h"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 8.5 — "Rupee jumps against dollar after RBI’s surprise 50 bps repo rate hike. What are experts sa"
+- BZ=F (Brent Crude Oil Last Day Finan) score 7.5 — "U.S. S&P 500 E-MINI FUTURES, NASDAQ 100 FUTURES EXTEND LOSSES AS NVIDIA STOCK FALLS AFTER "
+- JIOFIN.BO (Jio Financial Services Limited) score 7.5 — "Geojit Financial Services launches digital account opening facility for NRIs"
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 7.3 — "Veritas Finance IPO to open on December 9, price band set at ₹333–351"
+- JUSTDIAL.BO (JUST DIAL LTD.) score 5.7 — "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her na"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 5.2 — "Veritas Finance IPO to open on December 9, price band set at ₹333–351"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 5.1 — "Adani Ent Share Price Highlights: Adani Ent. Stock Price History"
+- MS (Morgan Stanley) score 4.9 — "MORGAN STANLEY SAYS NSA WARNING DOES NOT SIGNAL FASTER QUANTUM BREAKTHROUGH Morgan Stanley"
+- GS (Goldman Sachs Group, Inc. (The) score 4.5 — "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after"
+- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 4.2 — "Tata Steel says leverage to stay below 2.5x after revised APL Apollo deal; shares slip"
+- ETERNAL.NS (ETERNAL LIMITED) score 2.4 — "Eternal swaps Adonmo stake for ₹156 crore worth of shares in Mygate"
 - KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 0.7 — "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month"
 
 ---
