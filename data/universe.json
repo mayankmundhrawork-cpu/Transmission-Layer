@@ -1,5 +1,22 @@
 {
  "candidates": {
+  "$SMCI": {
+   "display": "SMCI",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0,
+   "ticker_hint": "SMCI"
+  },
   "acceleration phase gdp": {
    "display": "ACCELERATION PHASE' GDP",
    "evidence": [
@@ -14,7 +31,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "adani ports": {
    "display": "Adani Ports",
@@ -35,7 +52,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.8249
+   "score": 1.7853
   },
   "adani power": {
    "display": "Adani Power",
@@ -51,7 +68,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "aditya kumar halwasiya s": {
    "display": "Aditya Kumar Halwasiya's",
@@ -67,7 +84,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "afghan instability": {
    "display": "Afghan Instability",
@@ -83,23 +100,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "ai data centers rep": {
-   "display": "AI DATA CENTERS Rep.",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "SPACEX FACES CONGRESSIONAL SCRUTINY OVER AI DATA CENTERS Rep. Jamie Raskin, incoming House Judiciary Committee chair, is investigating SpaceX and QTS over their data-center projects, according to the WSJ. The probe focuses on environmental impacts, energy usage and nondisclosure agreements with gove",
-     "ts": "2026-12-07T18:08:18+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "ai driven": {
    "display": "AI-driven",
@@ -121,7 +122,7 @@
    ],
    "first_seen": "2026-12-04T06:49:58.300429+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0278
+   "score": 1.0055
   },
   "ai led": {
    "display": "AI-led",
@@ -137,23 +138,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "ai models reportedly discover": {
-   "display": "AI MODELS REPORTEDLY DISCOVER",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "AI MODELS REPORTEDLY DISCOVER WEAKNESS IN BITCOIN-RELATED CRYPTOGRAPHY Anthropic and OpenAI AI models reportedly identified a weakness in elliptic curve cryptography (ECC), a security technology used by Bitcoin, banking systems and internet communications. \ud83d\udd38 Anthropic: Initial discovery in October \ud83d\udd38",
-     "ts": "2026-12-07T23:53:33+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.8927
   },
   "ai openai": {
    "display": "AI OpenAI",
@@ -169,7 +154,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "ai power demand": {
    "display": "AI Power Demand",
@@ -185,7 +170,39 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "alleged": {
+   "display": "Alleged",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
+  },
+  "alleged b chip diversion": {
+   "display": "ALLEGED B CHIP DIVERSION",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "alterra bets": {
    "display": "Alterra Bets",
@@ -201,7 +218,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "amca": {
    "display": "AMCA",
@@ -217,7 +234,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "analysts": {
    "display": "Analysts",
@@ -239,23 +256,7 @@
    ],
    "first_seen": "2026-12-05T02:57:47.577770+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0973
-  },
-  "ananya birla led svatantra microfin": {
-   "display": "Ananya Birla-led Svatantra Microfin",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Ananya Birla-led Svatantra Microfin likely to launch IPO, scales back issue size from  \u20b93,000 crore to  \u20b92,115 cr",
-     "ts": "2026-12-08T06:00:33+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 1.0735
   },
   "angel one": {
    "display": "Angel One",
@@ -271,7 +272,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "anthropic": {
    "display": "Anthropic",
@@ -292,23 +293,7 @@
    ],
    "first_seen": "2026-12-08T04:59:16.530701+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.8037999999999998
-  },
-  "anthropic initial": {
-   "display": "Anthropic Initial",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "AI MODELS REPORTEDLY DISCOVER WEAKNESS IN BITCOIN-RELATED CRYPTOGRAPHY Anthropic and OpenAI AI models reportedly identified a weakness in elliptic curve cryptography (ECC), a security technology used by Bitcoin, banking systems and internet communications. \ud83d\udd38 Anthropic: Initial discovery in October \ud83d\udd38",
-     "ts": "2026-12-07T23:53:33+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 1.7646
   },
   "anthropic move": {
    "display": "Anthropic Move",
@@ -324,23 +309,23 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
-  "apcotex": {
-   "display": "Apcotex Industries",
+  "anthropic starting": {
+   "display": "ANTHROPIC STARTING",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy? What experts say",
-     "ts": "2026-12-08T06:09:29+00:00"
+     "feed": "DeItaone",
+     "title": "ANTHROPIC: STARTING TODAY, OUR USAGE POLICY WILL PROHIBIT USING CLAUDE TO DEVELOP NOVEL OR IMPROVED METHODS TO BREAK WIDELY USED CRYPTOGRAPHY",
+     "ts": "2026-12-08T18:13:06+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "apl apollo check": {
    "display": "APL Apollo Check",
@@ -356,7 +341,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "arizona s": {
    "display": "Arizona's",
@@ -372,7 +357,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "aster dm adani power": {
    "display": "Aster DM Adani Power",
@@ -388,7 +373,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "at&t": {
    "display": "AT&T",
@@ -404,7 +389,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "australia private credit flows": {
    "display": "Australia Private Credit Flows",
@@ -420,6 +405,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "australia s": {
+   "display": "Australia's",
+   "evidence": [
+    {
+     "feed": "CNBC Economy",
+     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+     "ts": "2026-12-02T08:28:24+00:00"
+    }
+   ],
+   "feeds": [
+    "CNBC Economy"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "aware of claims": {
@@ -436,7 +437,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "axis securities": {
    "display": "Axis Securities",
@@ -457,7 +458,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "b capita": {
    "display": "B Capita",
@@ -473,23 +474,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "b reported": {
-   "display": "B Reported",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "HIGGSFIELD CEO SEES $10 BILLION RUN RATE BY END OF 2027 Higgsfield CEO Alex Mashrabov said the AI video startup has crossed a $1.5B revenue run rate and expects to pass $10B by the end of next year. Run rate: $1.5B 2027 target: $10B Reported valuation: $15B vs. $5.4B in August Higgsfield is reported",
-     "ts": "2026-12-08T00:23:18+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "b services": {
    "display": "B Services",
@@ -505,7 +490,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "ban claude": {
    "display": "BAN CLAUDE",
@@ -521,23 +506,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "bandra bay": {
-   "display": "Bandra Bay",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Godrej Properties books \u20b92,300 crore on launch day of Bandra Bay project",
-     "ts": "2026-12-08T05:55:20+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "be down": {
    "display": "BE DOWN",
@@ -553,7 +522,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "benjamin graham": {
    "display": "Benjamin Graham",
@@ -569,7 +538,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "bernstein": {
    "display": "Bernstein",
@@ -585,7 +554,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "bessent next phase of": {
    "display": "BESSENT NEXT PHASE OF",
@@ -601,7 +570,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "bessent tehran has lost": {
    "display": "BESSENT TEHRAN HAS LOST",
@@ -617,7 +586,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "bessent we do not": {
    "display": "BESSENT WE DO NOT",
@@ -633,7 +602,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "bessent we have proven": {
    "display": "BESSENT WE HAVE PROVEN",
@@ -649,7 +618,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "bets": {
    "display": "Bets",
@@ -665,7 +634,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "bharat forge": {
    "display": "Bharat Forge",
@@ -681,23 +650,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "bharat forge beml data": {
-   "display": "Bharat Forge BEML Data",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Bharat Forge, BEML, Data Patterns, other defence stocks soar up to 13%: What's driving the rally? Should you buy any?",
-     "ts": "2026-12-08T04:58:38+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.8927
   },
   "billion climate fund": {
    "display": "Billion Climate Fund",
@@ -713,7 +666,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "bitcoin pares losses": {
    "display": "Bitcoin Pares Losses",
@@ -729,23 +682,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "bitcoin related cryptography anthropic and": {
-   "display": "BITCOIN-RELATED CRYPTOGRAPHY Anthropic and",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "AI MODELS REPORTEDLY DISCOVER WEAKNESS IN BITCOIN-RELATED CRYPTOGRAPHY Anthropic and OpenAI AI models reportedly identified a weakness in elliptic curve cryptography (ECC), a security technology used by Bitcoin, banking systems and internet communications. \ud83d\udd38 Anthropic: Initial discovery in October \ud83d\udd38",
-     "ts": "2026-12-07T23:53:33+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "bitcoin s": {
    "display": "Bitcoin's",
@@ -767,7 +704,7 @@
    ],
    "first_seen": "2026-12-05T00:54:00.578637+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0896
+   "score": 1.0659
   },
   "bomb iran s factories": {
    "display": "BOMB IRAN'S FACTORIES",
@@ -783,6 +720,38 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "brainbees": {
+   "display": "Brainbees",
+   "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "FirstCry parent Brainbees\u2019 arm Swara Baby Products lists largely flat on NSE, BSE",
+     "ts": "2026-12-09T05:06:17+00:00"
+    }
+   ],
+   "feeds": [
+    "BusinessLine Mkts"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
+  },
+  "break widely used cryptography": {
+   "display": "BREAK WIDELY USED CRYPTOGRAPHY",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC: STARTING TODAY, OUR USAGE POLICY WILL PROHIBIT USING CLAUDE TO DEVELOP NOVEL OR IMPROVED METHODS TO BREAK WIDELY USED CRYPTOGRAPHY",
+     "ts": "2026-12-08T18:13:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "brent breaks below": {
@@ -799,23 +768,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "brent crude slips below": {
-   "display": "Brent Crude Slips Below",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
-     "ts": "2026-12-08T06:00:01+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.8927
   },
   "broad based": {
    "display": "Broad-based",
@@ -831,23 +784,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "budget deal": {
-   "display": "BUDGET DEAL",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "US DEFENSE SECRETARY PETE HEGSETH DRAFTED A MEMO THAT WOULD ORDER MILITARY TO HALT ALL SUPPORT FOR UKRAINE IF CONGRESS CAN\u2019T REACH A BUDGET DEAL",
-     "ts": "2026-12-07T23:28:06+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.8927
   },
   "call adani power outperform": {
    "display": "Call Adani Power Outperform",
@@ -863,7 +800,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "call websol energy system": {
    "display": "Call Websol Energy System",
@@ -879,7 +816,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "capri global": {
    "display": "Capri Global",
@@ -895,7 +832,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "capture": {
    "display": "Capture",
@@ -911,7 +848,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "castrol india": {
    "display": "Castrol India",
@@ -927,7 +864,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "central asia": {
    "display": "Central Asia",
@@ -943,7 +880,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "charter": {
    "display": "Charter",
@@ -959,7 +896,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "chatgpt codex access blog": {
    "display": "CHATGPT CODEX ACCESS BLOG",
@@ -975,7 +912,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "china none": {
    "display": "China. None",
@@ -991,7 +928,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "china s ministry of state": {
    "display": "China's Ministry of State",
@@ -1007,7 +944,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "china set": {
    "display": "China Set",
@@ -1023,7 +960,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "china wide": {
+   "display": "China-wide",
+   "evidence": [
+    {
+     "feed": "SCMP Economy",
+     "title": "PLA targets \u2018pernicious influence\u2019 of disgraced officials in China-wide campaign",
+     "ts": "2026-12-09T04:00:10+00:00"
+    }
+   ],
+   "feeds": [
+    "SCMP Economy"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "chinese intelligence multiple": {
    "display": "CHINESE INTELLIGENCE Multiple",
@@ -1039,7 +992,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "chinese vice premier zhang guoqing": {
    "display": "Chinese Vice-Premier Zhang Guoqing",
@@ -1055,7 +1008,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "cholamandalam": {
    "display": "Cholamandalam",
@@ -1071,38 +1024,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "christmas": {
-   "display": "Christmas",
-   "evidence": [
-    {
-     "feed": "MarketWatch Top",
-     "title": "My wealthy brother and I split a $6,000 bill for our parents\u2019 Christmas flights and hotel 50/50. Is that fair?",
-     "ts": "2026-12-02T13:30:00+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
-     "ts": "2026-12-02T15:30:00+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-     "ts": "2026-12-01T22:55:00+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-     "ts": "2026-12-02T00:30:00+00:00"
-    }
-   ],
-   "feeds": [
-    "MarketWatch Top"
-   ],
-   "first_seen": "2026-12-02T05:43:09.838207+00:00",
-   "last_seen": "2026-12-02T16:53:35.492423+00:00",
-   "score": 0.8554
+   "score": 0.8927
   },
   "coimbatore nagpur visakhapatnam surat": {
    "display": "Coimbatore Nagpur Visakhapatnam Surat",
@@ -1138,7 +1060,7 @@
    ],
    "first_seen": "2026-11-30T15:16:13.597696+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 3.4839
+   "score": 3.4082
   },
   "collapse of cop won": {
    "display": "Collapse of COP Won",
@@ -1154,7 +1076,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "comcast": {
    "display": "Comcast",
@@ -1170,7 +1092,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "consensus prev": {
    "display": "CONSENSUS PREV",
@@ -1186,7 +1108,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "consensus prev u s": {
    "display": "CONSENSUS PREV U.S. Q",
@@ -1202,7 +1124,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "country": {
    "display": "Country",
@@ -1218,6 +1140,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "crompton greaves": {
+   "display": "Crompton Greaves",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Crompton Greaves among 4 stocks closing below VWAP",
+     "ts": "2026-12-09T03:56:25+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "cryptography": {
@@ -1234,7 +1172,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "cupid cmd st xavier s": {
    "display": "Cupid CMD St Xavier's",
@@ -1250,7 +1188,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "cupid kaynes": {
    "display": "Cupid Kaynes Technology",
@@ -1266,7 +1204,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "cut energy bills": {
    "display": "Cut Energy Bills",
@@ -1282,7 +1220,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "cyberattacks": {
    "display": "Cyberattacks",
@@ -1304,7 +1242,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
   },
   "dark knight returns and": {
    "display": "DARK KNIGHT RETURNS AND",
@@ -1320,7 +1258,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "dark web": {
    "display": "DARK WEB",
@@ -1336,7 +1274,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "data leak": {
    "display": "DATA LEAK",
@@ -1352,7 +1290,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "data patterns": {
    "display": "Data Patterns",
@@ -1374,7 +1312,7 @@
    ],
    "first_seen": "2026-12-08T04:59:16.530701+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.6247
+   "score": 1.5894
   },
   "databricks": {
    "display": "Databricks.",
@@ -1390,7 +1328,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "dec godrej consumer spicejet": {
    "display": "Dec Godrej Consumer SpiceJet",
@@ -1406,7 +1344,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "dec price": {
    "display": "Dec Price",
@@ -1422,7 +1360,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "dec sensex nifty": {
    "display": "Dec Sensex Nifty",
@@ -1458,23 +1396,7 @@
    ],
    "first_seen": "2026-12-01T06:45:18.857388+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 3.4545
-  },
-  "dec wockhardt au": {
-   "display": "Dec Wockhardt AU",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Stocks to watch, Dec 8: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more",
-     "ts": "2026-12-08T06:54:52+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 3.3794
   },
   "defence": {
    "display": "Defence",
@@ -1495,7 +1417,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "defense": {
    "display": "Defense",
@@ -1511,7 +1433,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "delhi mumbai kolkata chennai": {
    "display": "Delhi Mumbai Kolkata Chennai",
@@ -1547,7 +1469,7 @@
    ],
    "first_seen": "2026-11-30T15:16:13.597696+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 3.4839
+   "score": 3.4082
   },
   "demand outlook darkens": {
    "display": "Demand Outlook Darkens",
@@ -1563,7 +1485,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "demat": {
    "display": "Demat",
@@ -1579,7 +1501,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "derail": {
    "display": "Derail",
@@ -1595,7 +1517,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "detained": {
    "display": "Detained",
@@ -1611,6 +1533,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "develop novel or improved": {
+   "display": "DEVELOP NOVEL OR IMPROVED",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC: STARTING TODAY, OUR USAGE POLICY WILL PROHIBIT USING CLAUDE TO DEVELOP NOVEL OR IMPROVED METHODS TO BREAK WIDELY USED CRYPTOGRAPHY",
+     "ts": "2026-12-08T18:13:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "dividend": {
@@ -1627,7 +1565,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "divis laboratories": {
    "display": "Divis Laboratories",
@@ -1648,7 +1586,7 @@
    ],
    "first_seen": "2026-12-04T16:56:07.959934+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0611
+   "score": 1.038
   },
   "down": {
    "display": "Down",
@@ -1669,7 +1607,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "dr reddy s infosys uno": {
    "display": "Dr Reddy's Infosys UNO",
@@ -1685,23 +1623,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "eastern strait of hormuz": {
-   "display": "EASTERN STRAIT OF HORMUZ",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "IRAN'S NAVY SAYS OIL TANKER CATCHES FIRE AFTER HITTING MINE IN EASTERN STRAIT OF HORMUZ - FARS NEWS AGENCY",
-     "ts": "2026-12-07T15:08:35+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "electrified homes": {
    "display": "Electrified Homes",
@@ -1717,23 +1639,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "emerging markets see billion": {
-   "display": "EMERGING MARKETS SEE BILLION",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "EMERGING MARKETS SEE $22.8 BILLION IN FOREIGN OUTFLOWS IN NOVEMBER Foreign investors withdrew a net $22.8 billion from emerging-market portfolios in November, according to the Institute of International Finance (IIF). This marked the fourth consecutive monthly outflow, the longest streak since 2022.",
-     "ts": "2026-12-07T15:08:35+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone"
-   ],
-   "first_seen": "2026-12-08T07:11:06.040584+00:00",
-   "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 0.8209
+   "score": 0.9783
   },
   "energy stocks": {
    "display": "Energy Stocks",
@@ -1749,7 +1655,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "energy transition": {
    "display": "Energy Transition",
@@ -1765,7 +1671,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "equinor expects": {
    "display": "Equinor Expects",
@@ -1781,7 +1687,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "eu gas storage retreat": {
    "display": "EU Gas Storage Retreat",
@@ -1797,7 +1703,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "eurasian trade routes": {
    "display": "Eurasian Trade Routes",
@@ -1813,7 +1719,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "europe even": {
    "display": "Europe Even",
@@ -1829,7 +1735,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "exports b imports b": {
    "display": "Exports B Imports B",
@@ -1845,7 +1751,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "fed rate hike odds": {
    "display": "FED RATE HIKE ODDS",
@@ -1861,7 +1767,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "feds": {
    "display": "Feds",
@@ -1877,7 +1783,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "fibe": {
    "display": "Fibe",
@@ -1898,7 +1804,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "fibe ipo": {
    "display": "Fibe IPO",
@@ -1914,7 +1820,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "fibe ipo chiratae ventures": {
    "display": "Fibe IPO Chiratae Ventures",
@@ -1930,7 +1836,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "fiis": {
    "display": "FIIs",
@@ -1946,7 +1852,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "finance bank fortis healthcare": {
    "display": "Finance Bank Fortis Healthcare",
@@ -1967,7 +1873,7 @@
    ],
    "first_seen": "2026-12-08T04:59:16.530701+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.6247
+   "score": 1.5894
   },
   "first time since": {
    "display": "First Time Since",
@@ -1988,7 +1894,23 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
+  },
+  "firstcry": {
+   "display": "FirstCry",
+   "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "FirstCry parent Brainbees\u2019 arm Swara Baby Products lists largely flat on NSE, BSE",
+     "ts": "2026-12-09T05:06:17+00:00"
+    }
+   ],
+   "feeds": [
+    "BusinessLine Mkts"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "foreign": {
    "display": "Foreign",
@@ -2010,7 +1932,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.5242
+   "score": 1.4911
   },
   "foreign stock manipulation cites": {
    "display": "Foreign Stock Manipulation Cites",
@@ -2026,6 +1948,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "fortis healthcare": {
+   "display": "Fortis Healthcare",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Fortis Healthcare bets on Gleneagles\u2019 profitability improvement to unlock value",
+     "ts": "2026-12-09T05:39:28+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "fpis": {
@@ -2054,7 +1992,7 @@
    ],
    "first_seen": "2026-12-04T06:49:58.300429+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.3857
+   "score": 1.3556
   },
   "frank miller creator of": {
    "display": "FRANK MILLER CREATOR OF",
@@ -2070,7 +2008,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "fuel sales": {
    "display": "Fuel Sales",
@@ -2086,7 +2024,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "fujian": {
    "display": "Fujian",
@@ -2107,7 +2045,7 @@
    ],
    "first_seen": "2026-12-05T02:57:47.577770+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0973
+   "score": 1.0735
   },
   "fy military": {
    "display": "FY Military",
@@ -2123,7 +2061,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "ge deal": {
    "display": "GE Deal",
@@ -2139,7 +2077,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "gic lic": {
    "display": "GIC LIC",
@@ -2155,6 +2093,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "gleneagles": {
+   "display": "Gleneagles",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Fortis Healthcare bets on Gleneagles\u2019 profitability improvement to unlock value",
+     "ts": "2026-12-09T05:39:28+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "global market": {
@@ -2191,7 +2145,7 @@
    ],
    "first_seen": "2026-11-25T04:22:31.791491+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 3.6061
+   "score": 3.5278
   },
   "gold rate": {
    "display": "Gold Rate",
@@ -2227,7 +2181,7 @@
    ],
    "first_seen": "2026-11-03T11:52:16.924424+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 7.1512
+   "score": 6.9958
   },
   "gold silver rates": {
    "display": "Gold Silver Rates",
@@ -2263,7 +2217,7 @@
    ],
    "first_seen": "2026-11-25T04:22:31.791491+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 2.077
+   "score": 2.0319
   },
   "gold steadies": {
    "display": "Gold Steadies",
@@ -2284,7 +2238,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
   },
   "gqg partners": {
    "display": "GQG Partners",
@@ -2300,7 +2254,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "grid constraints prompt frequent": {
    "display": "Grid Constraints Prompt Frequent",
@@ -2316,7 +2270,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "hal bel mazagon dock": {
    "display": "HAL BEL Mazagon Dock",
@@ -2332,7 +2286,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "hdfc bank kanakia": {
    "display": "HDFC Bank Kanakia",
@@ -2348,7 +2302,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "hdfc securities": {
    "display": "HDFC Securities",
@@ -2364,7 +2318,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "icici pru best": {
+   "display": "ICICI Pru Best",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "LIC, SBI Life, HDFC Life, Niva Bupa to ICICI Pru: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
+     "ts": "2026-12-09T05:24:56+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "idfc first bank": {
    "display": "IDFC First Bank",
@@ -2380,7 +2350,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "incred ipo": {
    "display": "InCred Holdings IPO",
@@ -2396,7 +2366,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "incred ipo strong": {
    "display": "InCred Holdings IPO Strong",
@@ -2412,7 +2382,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "india eases chinese tanker": {
    "display": "India Eases Chinese Tanker",
@@ -2428,7 +2398,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "india s": {
    "display": "India's",
@@ -2455,7 +2425,7 @@
    ],
    "first_seen": "2026-12-03T07:01:17.484471+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.2861
+   "score": 1.2582
   },
   "information": {
    "display": "COMPANY INFORMATION",
@@ -2471,7 +2441,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "infosys adrs": {
    "display": "Infosys ADRs",
@@ -2487,7 +2457,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "insider trader pleads guilty": {
    "display": "Insider Trader Pleads Guilty",
@@ -2503,6 +2473,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "instamart s": {
+   "display": "Instamart's",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?",
+     "ts": "2026-12-09T05:32:39+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "inved research": {
@@ -2519,7 +2505,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "investing": {
    "display": "Investing",
@@ -2541,7 +2527,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.6157
+   "score": 1.5806
   },
   "iran s economy": {
    "display": "IRAN'S ECONOMY",
@@ -2557,7 +2543,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "iran war": {
    "display": "Iran War",
@@ -2578,7 +2564,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.6157
+   "score": 1.5806
   },
   "iranian oil": {
    "display": "IRANIAN OIL",
@@ -2599,7 +2585,23 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 2.0
+   "score": 1.9565
+  },
+  "irdai s": {
+   "display": "IRDAI's",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "LIC, SBI Life, HDFC Life, Niva Bupa to ICICI Pru: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
+     "ts": "2026-12-09T05:24:56+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "jay thakkar": {
    "display": "Jay Thakkar",
@@ -2615,7 +2617,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "jefferies": {
    "display": "Jefferies",
@@ -2631,7 +2633,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "jio platforms": {
    "display": "Jio Platforms",
@@ -2647,7 +2649,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "jpm jpmorgan we": {
    "display": "JPM JPMORGAN WE",
@@ -2663,7 +2665,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "jsw steel": {
    "display": "JSW Steel",
@@ -2685,7 +2687,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.6157
+   "score": 1.5806
   },
   "junk": {
    "display": "Junk",
@@ -2701,7 +2703,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "kalshi": {
    "display": "Kalshi",
@@ -2717,7 +2719,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "kevin warsh": {
    "display": "Kevin Warsh",
@@ -2733,7 +2735,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "kick off tiny firms": {
    "display": "Kick Off Tiny Firms",
@@ -2749,6 +2751,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "kiwi": {
+   "display": "Kiwi",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
+     "ts": "2026-12-09T03:11:02+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "larger": {
@@ -2765,7 +2783,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "le monde": {
    "display": "Le Monde",
@@ -2781,7 +2799,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "legal fight": {
    "display": "Legal Fight",
@@ -2797,7 +2815,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "lessons": {
    "display": "Lessons",
@@ -2813,7 +2831,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "lic sbi life hdfc": {
+   "display": "LIC SBI Life HDFC",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "LIC, SBI Life, HDFC Life, Niva Bupa to ICICI Pru: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
+     "ts": "2026-12-09T05:24:56+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "lift canadian gas prices": {
    "display": "Lift Canadian Gas Prices",
@@ -2829,7 +2863,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "lng exports": {
    "display": "LNG Exports",
@@ -2845,7 +2879,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "lng prices": {
    "display": "LNG Prices",
@@ -2861,7 +2895,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "major legislation unresolved congress": {
    "display": "MAJOR LEGISLATION UNRESOLVED Congress",
@@ -2877,7 +2911,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "manchester united": {
    "display": "Manchester United",
@@ -2893,7 +2927,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "market trading guide voltas": {
    "display": "Market Trading Guide Voltas",
@@ -2909,7 +2943,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "marketsmith india": {
    "display": "MarketSmith India",
@@ -2945,7 +2979,7 @@
    ],
    "first_seen": "2026-11-03T02:58:23.499753+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 3.7876
+   "score": 3.7053
   },
   "matangi rubber": {
    "display": "Matangi Rubber",
@@ -2966,29 +3000,7 @@
    ],
    "first_seen": "2026-12-08T07:11:06.040584+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.7334
-  },
-  "megaspeed": {
-   "display": "Megaspeed",
-   "evidence": [
-    {
-     "feed": "DeItaone",
-     "title": "NVDA - NYT REPORTS MULTIPLE MEGASPEED EXECUTIVES HAD CONTACTS WITH CHINESE INTELLIGENCE Multiple executives at Nvidia customer Megaspeed maintained contacts with China's Ministry of State Security, according to U.S. intelligence officials cited by The New York Times. \ud83d\udd38 Several current and former exe",
-     "ts": "2026-12-08T14:58:16+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "DOJ charges Chinese executive working on Megaspeed\u2019s behalf of diverting Nvidia chips, with two others also accused",
-     "ts": "2026-12-08T17:48:00+00:00"
-    }
-   ],
-   "feeds": [
-    "DeItaone",
-    "MarketWatch Top"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.9125
+   "score": 1.6957
   },
   "micron": {
    "display": "Micron",
@@ -3009,7 +3021,7 @@
    ],
    "first_seen": "2026-12-08T04:59:16.530701+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.7162
+   "score": 1.6789
   },
   "millennium": {
    "display": "MILLENNIUM",
@@ -3025,7 +3037,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "million haul": {
    "display": "Million Haul",
@@ -3041,7 +3053,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "minute": {
    "display": "Minute",
@@ -3057,7 +3069,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "monomark engineering": {
+   "display": "Monomark Engineering",
+   "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Monomark Engineering shares make strong debut, trade 30% higher on BSE",
+     "ts": "2026-12-09T05:13:06+00:00"
+    }
+   ],
+   "feeds": [
+    "BusinessLine Mkts"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "multibagger": {
    "display": "Multibagger",
@@ -3093,7 +3121,7 @@
    ],
    "first_seen": "2026-11-23T14:30:08.414350+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 4.3474
+   "score": 4.2529
   },
   "muni sales above billion": {
    "display": "Muni Sales Above Billion",
@@ -3109,7 +3137,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "musk s": {
    "display": "Musk's",
@@ -3130,7 +3158,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
   },
   "musk s mega merger dies": {
    "display": "Musk's Mega-Merger Dies",
@@ -3146,7 +3174,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "nbc news": {
    "display": "NBC NEWS",
@@ -3162,7 +3190,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "ncrps": {
    "display": "NCRPS",
@@ -3178,7 +3206,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "negative breakout": {
    "display": "Negative Breakout",
@@ -3194,7 +3222,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "nifty it": {
    "display": "Nifty IT",
@@ -3215,7 +3243,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
   },
   "niif ifl": {
    "display": "NIIF IFL",
@@ -3231,7 +3259,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "nomura": {
    "display": "Nomura",
@@ -3247,7 +3275,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "nse hero motors": {
    "display": "NSE Hero Motors",
@@ -3263,7 +3291,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "nvda nyt reports multiple": {
    "display": "NVDA NYT REPORTS MULTIPLE",
@@ -3279,6 +3307,38 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "nvda smci u s charges": {
+   "display": "NVDA SMCI U.S. CHARGES",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
+  },
+  "nvidia ai": {
+   "display": "Nvidia AI",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "ocasio cortez i intend": {
@@ -3295,7 +3355,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "offshore wind reform": {
    "display": "Offshore Wind Reform",
@@ -3311,7 +3371,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "oil imports surge above": {
    "display": "Oil Imports Surge Above",
@@ -3327,7 +3387,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "ola electric": {
+   "display": "Ola Electric",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Ola Electric shares jump 8% after brutal losing streak: Can this EV stock recover from its 80% crash from record high?",
+     "ts": "2026-12-09T04:45:37+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "openai expands multiyear collaboration": {
    "display": "OPENAI EXPANDS MULTIYEAR COLLABORATION",
@@ -3343,7 +3419,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "oracle of omaha lives": {
    "display": "Oracle of Omaha Lives",
@@ -3359,7 +3435,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "papua lng signs marubeni": {
    "display": "Papua LNG Signs Marubeni",
@@ -3375,7 +3451,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "pay norway": {
    "display": "Pay Norway",
@@ -3391,7 +3467,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "pc jeweller": {
    "display": "PC Jeweller",
@@ -3417,7 +3493,7 @@
    ],
    "first_seen": "2026-12-04T10:43:35.926793+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.8612
+   "score": 1.8208
   },
   "peterson": {
    "display": "Peterson",
@@ -3433,7 +3509,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "philip r lane interview": {
    "display": "Philip R. Lane Interview",
@@ -3449,7 +3525,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "phonepe": {
    "display": "PhonePe",
@@ -3465,7 +3541,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "piccadily agro": {
    "display": "Piccadily Agro Industries",
@@ -3481,7 +3557,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "politburo": {
    "display": "Politburo",
@@ -3497,7 +3573,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "polycab india": {
+   "display": "Polycab India",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Polycab India among four stocks showing RSI Trending Up",
+     "ts": "2026-12-09T03:54:44+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "positive breakout": {
    "display": "Positive Breakout",
@@ -3518,7 +3610,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
   },
   "prediction": {
    "display": "Prediction",
@@ -3534,7 +3626,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "president trump": {
    "display": "President Trump",
@@ -3550,7 +3642,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "prism": {
    "display": "PRISM",
@@ -3571,7 +3663,7 @@
    ],
    "first_seen": "2026-12-04T10:43:35.926793+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0403
+   "score": 1.0177
   },
   "private credit": {
    "display": "PRIVATE CREDIT",
@@ -3587,6 +3679,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "prohibit using claude": {
+   "display": "PROHIBIT USING CLAUDE",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC: STARTING TODAY, OUR USAGE POLICY WILL PROHIBIT USING CLAUDE TO DEVELOP NOVEL OR IMPROVED METHODS TO BREAK WIDELY USED CRYPTOGRAPHY",
+     "ts": "2026-12-08T18:13:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "puts draw bids": {
@@ -3603,7 +3711,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "qatari lng tanker ablaze": {
    "display": "Qatari LNG Tanker Ablaze",
@@ -3619,7 +3727,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "raja venkatraman": {
    "display": "Raja Venkatraman",
@@ -3655,7 +3763,7 @@
    ],
    "first_seen": "2026-11-26T03:40:34.350351+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 3.4482
+   "score": 3.3733
   },
   "rbnz": {
    "display": "RBNZ",
@@ -3671,7 +3779,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "receive first venezuelan oil": {
    "display": "Receive First Venezuelan Oil",
@@ -3687,7 +3795,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "reliance": {
    "display": "Reliance Industries",
@@ -3708,7 +3816,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.5242
+   "score": 1.4911
   },
   "reshaping china": {
    "display": "Reshaping China",
@@ -3724,7 +3832,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "rsi trending up": {
+   "display": "RSI Trending Up",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Polycab India among four stocks showing RSI Trending Up",
+     "ts": "2026-12-09T03:54:44+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "russia earned million": {
    "display": "Russia Earned Million",
@@ -3740,7 +3864,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "russian ties": {
    "display": "Russian Ties",
@@ -3756,7 +3880,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "s&p dow jones and": {
    "display": "S&P DOW JONES AND",
@@ -3772,7 +3896,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "s&p nasdaq gift nifty": {
    "display": "S&P NASDAQ GIFT Nifty",
@@ -3808,7 +3932,7 @@
    ],
    "first_seen": "2026-11-26T03:40:34.350351+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 3.7063
+   "score": 3.6258
   },
   "sam altman": {
    "display": "Sam Altman",
@@ -3824,7 +3948,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "sccl jindal power": {
    "display": "SCCL Jindal Power",
@@ -3840,7 +3964,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "sebi meta": {
    "display": "SEBI Meta",
@@ -3856,7 +3980,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "sebi s": {
    "display": "SEBI's",
@@ -3872,7 +3996,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "sec crackdown": {
    "display": "SEC Crackdown",
@@ -3888,7 +4012,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "sec pauses nyse bid": {
    "display": "SEC Pauses NYSE Bid",
@@ -3904,7 +4028,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "secret trial of american": {
    "display": "SECRET TRIAL OF AMERICAN",
@@ -3920,7 +4044,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "sector loses luster": {
    "display": "Sector Loses Luster",
@@ -3936,7 +4060,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "senators": {
    "display": "Senators",
@@ -3952,7 +4076,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "shanghai": {
    "display": "Shanghai",
@@ -3968,7 +4092,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "shipping costs soar": {
    "display": "Shipping Costs Soar",
@@ -3984,6 +4108,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "shuwei sam shao": {
+   "display": "Shuwei Sam Shao",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "siemens deal": {
@@ -4000,7 +4140,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "six year": {
    "display": "Six-Year",
@@ -4016,7 +4156,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "small cap": {
    "display": "Small-cap",
@@ -4052,7 +4192,7 @@
    ],
    "first_seen": "2026-11-23T14:30:08.414350+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.9193
+   "score": 1.8776
   },
   "small cap it": {
    "display": "Small-cap IT",
@@ -4068,7 +4208,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
+  },
+  "smallcap": {
+   "display": "Smallcap",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Smallcap multibaggers of 2026: 10 stocks clock gains of up to 220%",
+     "ts": "2026-12-09T03:25:09+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "soaring freight costs wipe": {
    "display": "Soaring Freight Costs Wipe",
@@ -4084,7 +4240,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "softbank backed oyo": {
    "display": "SoftBank-backed Oyo",
@@ -4100,7 +4256,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "sources": {
    "display": "Sources",
@@ -4122,7 +4278,7 @@
    ],
    "first_seen": "2026-12-04T10:43:35.926793+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0403
+   "score": 1.0177
   },
   "sp apparels": {
    "display": "SP Apparels",
@@ -4138,7 +4294,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "spacex": {
    "display": "SpaceX",
@@ -4154,7 +4310,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "staples": {
    "display": "Staples",
@@ -4170,7 +4326,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "steps": {
    "display": "Steps",
@@ -4186,7 +4342,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "stock market highlights": {
    "display": "Stock Market Highlights",
@@ -4217,7 +4373,23 @@
    ],
    "first_seen": "2026-12-01T06:45:18.857388+00:00",
    "last_seen": "2026-12-05T00:54:00.578637+00:00",
-   "score": 1.0091
+   "score": 0.9872
+  },
+  "stock market highlights nifty": {
+   "display": "Stock Market Highlights Nifty",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Stock Market Highlights: Nifty gains over 100 points on expiry day, but Sensex tanks 600 points in CAS",
+     "ts": "2026-12-08T01:35:52+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "stock market highlights sensex": {
    "display": "Stock Market Highlights Sensex",
@@ -4233,7 +4405,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "strategy": {
    "display": "Strategy",
@@ -4249,7 +4421,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "stressed assets fund": {
    "display": "Stressed Assets Fund",
@@ -4265,7 +4437,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "strike": {
    "display": "Strike",
@@ -4281,7 +4453,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "strip": {
    "display": "Strip",
@@ -4297,7 +4469,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "study finds": {
    "display": "Study Finds",
@@ -4313,7 +4485,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "sue germany": {
    "display": "Sue Germany",
@@ -4329,7 +4501,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "supply deal": {
    "display": "Supply Deal",
@@ -4345,34 +4517,23 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
-  "swiggy": {
-   "display": "Swiggy",
+  "swara baby products": {
+   "display": "Swara Baby Products",
    "evidence": [
     {
-     "feed": "ET Markets",
-     "title": "Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list",
-     "ts": "2026-12-08T04:44:21+00:00"
-    },
-    {
      "feed": "BusinessLine Mkts",
-     "title": "Accel sells 70 lakh Swiggy shares, cuts stake to 2.23%",
-     "ts": "2026-12-02T07:31:06+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals",
-     "ts": "2026-12-02T03:50:55+00:00"
+     "title": "FirstCry parent Brainbees\u2019 arm Swara Baby Products lists largely flat on NSE, BSE",
+     "ts": "2026-12-09T05:06:17+00:00"
     }
    ],
    "feeds": [
-    "BusinessLine Mkts",
-    "ET Markets"
+    "BusinessLine Mkts"
    ],
-   "first_seen": "2026-12-02T05:43:09.838207+00:00",
-   "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.2314
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "tata sons": {
    "display": "Tata Sons",
@@ -4394,7 +4555,7 @@
    ],
    "first_seen": "2026-12-04T10:43:35.926793+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.0403
+   "score": 1.0177
   },
   "tata steel s": {
    "display": "Tata Steel's",
@@ -4410,7 +4571,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "tax credits end": {
    "display": "Tax Credits End",
@@ -4426,7 +4587,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "taxes": {
    "display": "Taxes",
@@ -4442,7 +4603,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "tech mahindra s ai": {
    "display": "Tech Mahindra's AI",
@@ -4458,7 +4619,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "tesla spacex": {
    "display": "Tesla-SpaceX",
@@ -4474,23 +4635,7 @@
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "tesla spacex can t agree": {
-   "display": "Tesla SpaceX Can't Agree",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Musk's Mega-Merger Dies as Tesla, SpaceX Can't Agree on Price",
-     "ts": "2026-12-08T16:00:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.8927
   },
   "than just electricity": {
    "display": "Than Just Electricity",
@@ -4506,23 +4651,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "thangamayil jewellery": {
-   "display": "Thangamayil Jewellery",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
-     "ts": "2026-12-08T10:24:42+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.9783
   },
   "three": {
    "display": "Three",
@@ -4543,103 +4672,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 2.0
-  },
-  "through": {
-   "display": "Through",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "The Oracle of Omaha Lives On Through His Lessons: What Warren Buffett Taught Us About Investing",
-     "ts": "2026-12-08T08:46:26+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "tight power supply": {
-   "display": "Tight Power Supply",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply",
-     "ts": "2026-12-08T13:30:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "titan": {
-   "display": "TITAN",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
-     "ts": "2026-12-08T15:30:09+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "titan kalyan jewellers pc": {
-   "display": "Titan Kalyan Jewellers PC",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
-     "ts": "2026-12-08T10:24:42+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "tmc transformers integris medtech": {
-   "display": "TMC Transformers Integris Medtech",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "TMC Transformers & Integris Medtech IPOs see strong subscription, Travelstack Tech booked 96%",
-     "ts": "2026-12-08T13:44:53+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "totalenergies threatens": {
-   "display": "TotalEnergies Threatens",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
-     "ts": "2026-12-08T11:30:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 1.9565
   },
   "trackk": {
    "display": "Trackk",
@@ -4660,7 +4693,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "trade and energy dreams": {
    "display": "Trade and Energy Dreams",
@@ -4676,39 +4709,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "traders": {
-   "display": "Traders",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Traders raise a toast to return of VWAP with sharply higher options transactions",
-     "ts": "2026-12-08T14:01:27+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "travelstack tech": {
-   "display": "Travelstack Tech",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "TMC Transformers & Integris Medtech IPOs see strong subscription, Travelstack Tech booked 96%",
-     "ts": "2026-12-08T13:44:53+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.9783
   },
   "treasury bessent iran has": {
    "display": "TREASURY BESSENT IRAN HAS",
@@ -4724,7 +4725,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "trial closed door": {
    "display": "Trial Closed-door",
@@ -4740,6 +4741,22 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "trident": {
+   "display": "Trident",
+   "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Why Trident shares surged 9% today? What's boosting small-cap stock under  \u20b950 post over 50% wealth erosion in 5 years",
+     "ts": "2026-12-09T04:12:15+00:00"
+    }
+   ],
+   "feeds": [
+    "Mint Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "trump administration opens trillion": {
@@ -4756,7 +4773,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "u s china": {
    "display": "U.S.-China",
@@ -4772,7 +4789,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "u s china tensions rise": {
    "display": "U.S.-CHINA TENSIONS RISE",
@@ -4788,7 +4805,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "u s congress faces shutdown": {
    "display": "U.S. CONGRESS FACES SHUTDOWN",
@@ -4804,7 +4821,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "u s levels not asia s": {
    "display": "U.S. Levels Not Asia's",
@@ -4820,7 +4837,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "u s q non farm unit": {
    "display": "U.S. Q NON-FARM UNIT",
@@ -4836,39 +4853,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "u s residential solar installations": {
-   "display": "U.S. Residential Solar Installations",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "U.S. Residential Solar Installations Hit a Six-Year Low After Tax Credits End",
-     "ts": "2026-12-08T16:30:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "u s sanctions oil smuggling": {
-   "display": "U.S. Sanctions Oil Smuggling",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-     "ts": "2026-12-08T17:30:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.9783
   },
   "u s trade deficit widens": {
    "display": "U.S. TRADE DEFICIT WIDENS",
@@ -4884,7 +4869,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "unfold beyond public view": {
    "display": "UNFOLD BEYOND PUBLIC VIEW",
@@ -4900,23 +4885,23 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
-  "upcoming ipo aditya creative": {
-   "display": "Upcoming IPO Aditya Creative",
+  "us fed meeting": {
+   "display": "US Fed Meeting",
    "evidence": [
     {
      "feed": "Mint Markets",
-     "title": "Upcoming IPO: Aditya Creative Ornaments issue to open on Dec 9 \u2013 Price band, issue size, and bidding end date",
-     "ts": "2026-12-08T14:11:21+00:00"
+     "title": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+     "ts": "2026-12-09T05:37:15+00:00"
     }
    ],
    "feeds": [
     "Mint Markets"
    ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "us gasoline distillate inventories": {
    "display": "US Gasoline Distillate Inventories",
@@ -4932,7 +4917,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "us treasury s bessent collapse": {
    "display": "US TREASURY'S BESSENT COLLAPSE",
@@ -4948,43 +4933,32 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "usage policy": {
+   "display": "USAGE POLICY",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC: STARTING TODAY, OUR USAGE POLICY WILL PROHIBIT USING CLAUDE TO DEVELOP NOVEL OR IMPROVED METHODS TO BREAK WIDELY USED CRYPTOGRAPHY",
+     "ts": "2026-12-08T18:13:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
-  },
-  "venture catalysts": {
-   "display": "Venture Catalysts",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
-     "ts": "2026-12-08T15:59:25+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
-  },
-  "venture catalysts hem shah": {
-   "display": "Venture Catalysts Hem Shah",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Venture Catalysts, Hem Shah and InVed Research launch \u20b9300-crore smallcap fund",
-     "ts": "2026-12-08T14:17:25+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
   },
   "veritas finance ipo": {
    "display": "Veritas Finance IPO",
    "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Veritas Finance IPO opens today in \u20b9333-351 price band",
+     "ts": "2026-12-09T03:58:52+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Veritas Finance IPO: Can loan growth deliver stronger returns?",
@@ -4992,11 +4966,12 @@
     }
    ],
    "feeds": [
+    "BusinessLine Mkts",
     "Mint Markets"
    ],
    "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.8927
   },
   "volkswagen cuts sales view": {
    "display": "VOLKSWAGEN CUTS SALES VIEW",
@@ -5012,6 +4987,38 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
+   "score": 0.9783
+  },
+  "vwap": {
+   "display": "VWAP",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Crompton Greaves among 4 stocks closing below VWAP",
+     "ts": "2026-12-09T03:56:25+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
+  },
+  "waaree energies": {
+   "display": "Waaree Energies",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Waaree Energies among 3 stocks showing White Marubozu Pattern",
+     "ts": "2026-12-09T04:02:22+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
    "score": 1.0
   },
   "wall street s": {
@@ -5033,7 +5040,7 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-07T15:06:21.837800+00:00",
-   "score": 1.4065
+   "score": 1.3759
   },
   "wall street sees": {
    "display": "Wall Street Sees",
@@ -5049,7 +5056,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "walmart": {
    "display": "Walmart",
@@ -5076,7 +5083,7 @@
    ],
    "first_seen": "2026-12-04T10:43:35.926793+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.6359
+   "score": 1.6004
   },
   "warms": {
    "display": "Warms",
@@ -5092,23 +5099,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "warren buffett taught us": {
-   "display": "Warren Buffett Taught Us",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "The Oracle of Omaha Lives On Through His Lessons: What Warren Buffett Taught Us About Investing",
-     "ts": "2026-12-08T08:46:26+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.9783
   },
   "water": {
    "display": "WATER",
@@ -5129,7 +5120,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 2.0
+   "score": 1.9565
   },
   "whatsapp": {
    "display": "WhatsApp",
@@ -5150,23 +5141,7 @@
    ],
    "first_seen": "2026-12-08T07:11:06.040584+00:00",
    "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 1.7334
-  },
-  "whatsapp here s": {
-   "display": "WhatsApp Here's",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
-     "ts": "2026-12-08T07:20:19+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 1.6957
   },
   "white marubozu": {
    "display": "White Marubozu",
@@ -5187,7 +5162,23 @@
    ],
    "first_seen": "2026-12-07T15:06:21.837800+00:00",
    "last_seen": "2026-12-08T04:59:16.530701+00:00",
-   "score": 1.507
+   "score": 1.4743
+  },
+  "white marubozu pattern": {
+   "display": "White Marubozu Pattern",
+   "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Waaree Energies among 3 stocks showing White Marubozu Pattern",
+     "ts": "2026-12-09T04:02:22+00:00"
+    }
+   ],
+   "feeds": [
+    "ET Markets"
+   ],
+   "first_seen": "2026-12-09T05:57:40.964000+00:00",
+   "last_seen": "2026-12-09T05:57:40.964000+00:00",
+   "score": 1.0
   },
   "winter": {
    "display": "Winter",
@@ -5203,7 +5194,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "work": {
    "display": "WORK",
@@ -5219,7 +5210,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "world": {
    "display": "WORLD",
@@ -5235,23 +5226,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
-  },
-  "worried": {
-   "display": "Worried",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
-     "ts": "2026-12-08T07:20:19+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-08T18:09:45.248634+00:00",
-   "last_seen": "2026-12-08T18:09:45.248634+00:00",
-   "score": 0.9125
+   "score": 0.9783
   },
   "york times": {
    "display": "York Times",
@@ -5277,7 +5252,7 @@
    ],
    "first_seen": "2026-12-05T00:54:00.578637+00:00",
    "last_seen": "2026-12-08T07:11:06.040584+00:00",
-   "score": 1.6015
+   "score": 1.5667
   },
   "york times several": {
    "display": "York Times. Several",
@@ -5293,7 +5268,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   },
   "youlin chen": {
    "display": "Youlin Chen",
@@ -5309,7 +5284,7 @@
    ],
    "first_seen": "2026-12-09T03:40:46.848715+00:00",
    "last_seen": "2026-12-09T03:40:46.848715+00:00",
-   "score": 1.0
+   "score": 0.9783
   }
  },
  "members": {
@@ -5347,7 +5322,7 @@
    "last_mention": "2026-12-09T02:19:47+00:00",
    "name": "HUANG HSIANG CONSTRUCTION",
    "norm": "huang",
-   "score": 14.6629,
+   "score": 14.3443,
    "status": "active",
    "via": "search"
   },
@@ -5356,6 +5331,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    },
+    {
+     "feed": "SCMP Economy",
+     "title": "PLA targets \u2018pernicious influence\u2019 of disgraced officials in China-wide campaign",
+     "ts": "2026-12-09T04:00:10+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "NVDA - NYT REPORTS MULTIPLE MEGASPEED EXECUTIVES HAD CONTACTS WITH CHINESE INTELLIGENCE Multiple executives at Nvidia customer Megaspeed maintained contacts with China's Ministry of State Security, according to U.S. intelligence officials cited by The New York Times. \ud83d\udd38 Several current and former exe",
@@ -5370,22 +5355,12 @@
      "feed": "DeItaone",
      "title": "U.S.-CHINA TENSIONS RISE OVER SECRET TRIAL OF AMERICAN SCIENTIST China secretly tried U.S. seismologist Youlin Chen on espionage charges on October 20, despite repeated requests from President Trump for his release, Reuters reports. \ud83d\udd38 Detained since: November 2024 \ud83d\udd38 Trial: Closed-door, with U.S. dip",
      "ts": "2026-12-08T17:53:23+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "ts": "2026-12-08T22:20:00+00:00"
-    },
-    {
-     "feed": "CNBC Economy",
-     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-     "ts": "2026-12-09T02:19:47+00:00"
     }
    ],
-   "last_mention": "2026-12-08T14:58:16+00:00",
+   "last_mention": "2026-12-08T18:38:31+00:00",
    "name": "CHINASTARS",
    "norm": "china s",
-   "score": 26.525,
+   "score": 27.9487,
    "status": "active",
    "via": "search"
   },
@@ -5423,7 +5398,7 @@
    "last_mention": "2026-12-08T07:12:22+00:00",
    "name": "GLOBAL SECURITY EXPERTS INC",
    "norm": "experts",
-   "score": 9.8259,
+   "score": 9.6124,
    "status": "active",
    "via": "search"
   },
@@ -5461,7 +5436,7 @@
    "last_mention": "2026-12-09T02:32:50+00:00",
    "name": "ADANI ENTERPRISES LTD.",
    "norm": "adani",
-   "score": 13.2363,
+   "score": 12.9487,
    "status": "active",
    "via": "search"
   },
@@ -5499,7 +5474,7 @@
    "last_mention": "2026-12-08T12:00:52+00:00",
    "name": "APL APOLLO TUBES LTD",
    "norm": "apl apollo",
-   "score": 3.2795,
+   "score": 3.2082,
    "status": "active",
    "via": "search"
   },
@@ -5508,6 +5483,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Crude oil prices edge higher on reports of continued attacks on vessels, energy infrastructure",
+     "ts": "2026-12-09T04:40:45+00:00"
+    },
     {
      "feed": "OilPrice",
      "title": "Central Asia\u2019s Trade and Energy Dreams Collide With Afghan Instability",
@@ -5527,17 +5507,12 @@
      "feed": "BusinessLine Mkts",
      "title": "Stocks in focus, Dec 9: Godrej Consumer, SpiceJet, Godrej Properties, Dhampur Bio, HUDCO, DCM Shriram, TTK Prestige, Tonbo Imaging, KPI Green Energy",
      "ts": "2026-12-09T02:30:40+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Broker\u2019s Call: Websol Energy System (Buy)",
-     "ts": "2026-12-08T13:55:42+00:00"
     }
    ],
-   "last_mention": "2026-12-08T19:00:00+00:00",
+   "last_mention": "2026-12-09T04:40:45+00:00",
    "name": "ATHER ENERGY LIMITED",
    "norm": "ather energy",
-   "score": 19.5796,
+   "score": 20.1542,
    "status": "active",
    "via": "search"
   },
@@ -5546,6 +5521,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "U.S.-CHINA TENSIONS RISE OVER SECRET TRIAL OF AMERICAN SCIENTIST China secretly tried U.S. seismologist Youlin Chen on espionage charges on October 20, despite repeated requests from President Trump for his release, Reuters reports. \ud83d\udd38 Detained since: November 2024 \ud83d\udd38 Trial: Closed-door, with U.S. dip",
@@ -5560,22 +5545,12 @@
      "feed": "Mint Markets",
      "title": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target",
      "ts": "2026-12-08T07:12:22+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "HDFC Bank gains modestly despite senior banker\u2019s exit",
-     "ts": "2026-12-08T07:34:40+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Highlights: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "ts": "2026-12-08T11:06:24+00:00"
     }
    ],
-   "last_mention": "2026-12-08T17:53:23+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "Bank of America Corporation",
    "norm": "bank of america",
-   "score": 37.3542,
+   "score": 38.5426,
    "status": "active",
    "via": "search"
   },
@@ -5584,6 +5559,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Veritas Finance IPO opens today in \u20b9333-351 price band",
+     "ts": "2026-12-09T03:58:52+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Veritas Finance IPO: Can loan growth deliver stronger returns?",
@@ -5603,17 +5583,12 @@
      "feed": "BusinessLine Mkts",
      "title": "Stocks to watch, Dec 8: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more",
      "ts": "2026-12-08T06:54:52+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Stocks to focus: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more",
-     "ts": "2026-12-08T01:46:19+00:00"
     }
    ],
-   "last_mention": "2026-12-08T07:21:26+00:00",
+   "last_mention": "2026-12-09T03:58:52+00:00",
    "name": "BAJAJ FINANCE LIMITED",
    "norm": "bajaj finance",
-   "score": 7.8573,
+   "score": 8.6866,
    "status": "active",
    "via": "search"
   },
@@ -5651,7 +5626,7 @@
    "last_mention": "2026-12-08T13:33:26+00:00",
    "name": "BillionToOne, Inc.",
    "norm": "billion",
-   "score": 18.7706,
+   "score": 18.3628,
    "status": "active",
    "via": "search"
   },
@@ -5660,6 +5635,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "India bonds bolted in place as Fed decision looms",
+     "ts": "2026-12-09T05:44:17+00:00"
+    },
     {
      "feed": "ET Markets",
      "title": "Junk bond investors call it a year after suffering bruising losses",
@@ -5679,17 +5659,12 @@
      "feed": "BusinessLine Mkts",
      "title": "Govt bonds steady as traders await US Fed decision",
      "ts": "2026-12-07T05:18:24+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "India bonds seen rising as Treasury yields dip on weak US data",
-     "ts": "2026-12-07T06:59:15+00:00"
     }
    ],
-   "last_mention": "2026-12-09T02:28:34+00:00",
+   "last_mention": "2026-12-09T05:44:17+00:00",
    "name": "PIMCO Active Bond Exchange-Trad",
    "norm": "bond",
-   "score": 12.4341,
+   "score": 13.164,
    "status": "active",
    "via": "search"
   },
@@ -5727,7 +5702,7 @@
    "last_mention": "2026-12-08T16:05:05+00:00",
    "name": "Brent Crude Oil Last Day Financ",
    "norm": "last",
-   "score": 7.0981,
+   "score": 6.9439,
    "status": "active",
    "via": "search"
   },
@@ -5765,7 +5740,7 @@
    "last_mention": "2026-12-08T03:21:15+00:00",
    "name": "CARTRADE TECH LIMITED",
    "norm": "cartrade tech",
-   "score": 30.7941,
+   "score": 30.1251,
    "status": "active",
    "via": "search"
   },
@@ -5803,7 +5778,7 @@
    "last_mention": "2026-12-09T01:48:32+00:00",
    "name": "Check Point Software Technologi",
    "norm": "check",
-   "score": 14.0301,
+   "score": 13.7253,
    "status": "active",
    "via": "search"
   },
@@ -5813,6 +5788,21 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Polycab India among four stocks showing RSI Trending Up",
+     "ts": "2026-12-09T03:54:44+00:00"
+    },
+    {
+     "feed": "Mint Markets",
+     "title": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+     "ts": "2026-12-09T05:37:15+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "India bonds bolted in place as Fed decision looms",
+     "ts": "2026-12-09T05:44:17+00:00"
+    },
+    {
      "feed": "OilPrice",
      "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
      "ts": "2026-12-08T18:30:00+00:00"
@@ -5821,27 +5811,12 @@
      "feed": "Mint Markets",
      "title": "Stock recommendations for 9 December from MarketSmith India",
      "ts": "2026-12-09T01:30:23+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Indian shares set for positive start ahead of Fed rate decision",
-     "ts": "2026-12-09T02:33:27+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T02:54:46+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T03:25:59+00:00"
     }
    ],
-   "last_mention": "2026-12-08T18:30:00+00:00",
+   "last_mention": "2026-12-09T03:54:44+00:00",
    "name": "COAL INDIA LTD",
    "norm": "coal india",
-   "score": 63.4226,
+   "score": 65.0446,
    "status": "active",
    "via": "search"
   },
@@ -5879,7 +5854,7 @@
    "last_mention": "2026-12-09T00:51:02+00:00",
    "name": "Coinbase Global, Inc.",
    "norm": "global",
-   "score": 16.9021,
+   "score": 16.5349,
    "status": "active",
    "via": "search"
   },
@@ -5888,6 +5863,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
+     "ts": "2026-12-09T05:01:15+00:00"
+    },
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Sensex today | Stock Market Live: Sensex up 100 pts, Nifty near 25,900; Eternal shares up 6%",
+     "ts": "2026-12-09T05:23:57+00:00"
+    },
     {
      "feed": "ET Markets",
      "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
@@ -5902,22 +5887,12 @@
      "feed": "Mint Markets",
      "title": "Eternal shares close to record high after receipt of \u2018buy\u2019 rating from Jefferies India despite 51% returns in 6 months",
      "ts": "2026-12-03T04:11:15+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
-     "ts": "2026-11-30T15:09:17+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "Eternal, Adani Enterprises among 10 stocks with highest FII buying in Q2. How many do you have?",
-     "ts": "2026-11-26T04:36:47+00:00"
     }
    ],
-   "last_mention": "2026-12-06T08:49:50+00:00",
+   "last_mention": "2026-12-09T05:01:15+00:00",
    "name": "ETERNAL LIMITED",
    "norm": "eternal",
-   "score": 1.6533,
+   "score": 3.6174,
    "status": "active",
    "via": "search"
   },
@@ -5955,7 +5930,7 @@
    "last_mention": "2026-12-08T07:20:26+00:00",
    "name": "GL Events",
    "norm": "even",
-   "score": 9.2237,
+   "score": 9.0233,
    "status": "active",
    "via": "search"
   },
@@ -5965,6 +5940,21 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Polycab India among four stocks showing RSI Trending Up",
+     "ts": "2026-12-09T03:54:44+00:00"
+    },
+    {
+     "feed": "Mint Markets",
+     "title": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+     "ts": "2026-12-09T05:37:15+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "India bonds bolted in place as Fed decision looms",
+     "ts": "2026-12-09T05:44:17+00:00"
+    },
+    {
      "feed": "OilPrice",
      "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
      "ts": "2026-12-08T18:30:00+00:00"
@@ -5973,27 +5963,12 @@
      "feed": "Mint Markets",
      "title": "Stock recommendations for 9 December from MarketSmith India",
      "ts": "2026-12-09T01:30:23+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Indian shares set for positive start ahead of Fed rate decision",
-     "ts": "2026-12-09T02:33:27+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T02:54:46+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T03:25:59+00:00"
     }
    ],
-   "last_mention": "2026-12-08T18:30:00+00:00",
+   "last_mention": "2026-12-09T03:54:44+00:00",
    "name": "HAVELLS INDIA LIMITED",
    "norm": "havells india",
-   "score": 59.9413,
+   "score": 61.639,
    "status": "active",
    "via": "search"
   },
@@ -6003,6 +5978,21 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
+    {
+     "feed": "Mint Markets",
+     "title": "LIC, SBI Life, HDFC Life, Niva Bupa to ICICI Pru: Best insurance stock to buy after IRDAI's crackdown on mis-selling",
+     "ts": "2026-12-09T05:24:56+00:00"
+    },
+    {
      "feed": "BusinessLine Mkts",
      "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
      "ts": "2026-12-09T01:35:04+00:00"
@@ -6011,27 +6001,12 @@
      "feed": "Mint Markets",
      "title": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target",
      "ts": "2026-12-08T07:12:22+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "HDFC Bank gains modestly despite senior banker\u2019s exit",
-     "ts": "2026-12-08T07:34:40+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Jio Platforms shares up 25% from IPO price; HDFC Securities sees further 20% returns with buy rating; check target price",
-     "ts": "2026-12-08T09:58:22+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Highlights: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "ts": "2026-12-08T11:06:24+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:35:04+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "HDFC Bank Limited",
    "norm": "hdfc bank",
-   "score": 35.2246,
+   "score": 37.4593,
    "status": "active",
    "via": "search"
   },
@@ -6041,6 +6016,16 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
+    {
      "feed": "BusinessLine Mkts",
      "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
      "ts": "2026-12-09T01:35:04+00:00"
@@ -6054,22 +6039,12 @@
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank gains modestly despite senior banker\u2019s exit",
      "ts": "2026-12-08T07:34:40+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Highlights: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "ts": "2026-12-08T11:06:24+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-     "ts": "2026-12-08T13:04:48+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:35:04+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "IDBI BANK LIMITED",
    "norm": "idbi bank",
-   "score": 32.754999999999995,
+   "score": 34.0433,
    "status": "active",
    "via": "search"
   },
@@ -6079,6 +6054,16 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
+    {
      "feed": "BusinessLine Mkts",
      "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
      "ts": "2026-12-09T01:35:04+00:00"
@@ -6092,22 +6077,12 @@
      "feed": "BusinessLine Mkts",
      "title": "Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
      "ts": "2026-12-09T02:54:46+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T03:25:59+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target",
-     "ts": "2026-12-08T07:12:22+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:35:04+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "INDIAN BANK",
    "norm": "indian bank",
-   "score": 50.6631,
+   "score": 51.5624,
    "status": "active",
    "via": "search"
   },
@@ -6116,6 +6091,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
@@ -6130,22 +6115,12 @@
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank gains modestly despite senior banker\u2019s exit",
      "ts": "2026-12-08T07:34:40+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Highlights: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "ts": "2026-12-08T11:06:24+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-     "ts": "2026-12-08T13:04:48+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:35:04+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "INDUSIND BANK LTD.",
    "norm": "indusind bank",
-   "score": 32.754999999999995,
+   "score": 34.0433,
    "status": "active",
    "via": "search"
   },
@@ -6155,6 +6130,21 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "ET Markets",
+     "title": "Polycab India among four stocks showing RSI Trending Up",
+     "ts": "2026-12-09T03:54:44+00:00"
+    },
+    {
+     "feed": "Mint Markets",
+     "title": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+     "ts": "2026-12-09T05:37:15+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "India bonds bolted in place as Fed decision looms",
+     "ts": "2026-12-09T05:44:17+00:00"
+    },
+    {
      "feed": "OilPrice",
      "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
      "ts": "2026-12-08T18:30:00+00:00"
@@ -6163,27 +6153,12 @@
      "feed": "Mint Markets",
      "title": "Stock recommendations for 9 December from MarketSmith India",
      "ts": "2026-12-09T01:30:23+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Indian shares set for positive start ahead of Fed rate decision",
-     "ts": "2026-12-09T02:33:27+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T02:54:46+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
-     "ts": "2026-12-09T03:25:59+00:00"
     }
    ],
-   "last_mention": "2026-12-08T18:30:00+00:00",
+   "last_mention": "2026-12-09T03:54:44+00:00",
    "name": "INOX INDIA LIMITED",
    "norm": "inox india",
-   "score": 59.954,
+   "score": 61.6514,
    "status": "active",
    "via": "search"
   },
@@ -6221,7 +6196,7 @@
    "last_mention": "2026-12-08T13:33:26+00:00",
    "name": "Jio Financial Services Limited",
    "norm": "jio financial services",
-   "score": 6.4617,
+   "score": 6.3213,
    "status": "active",
    "via": "search"
   },
@@ -6259,7 +6234,7 @@
    "last_mention": "2026-12-08T20:00:00+00:00",
    "name": "JUST DIAL LTD.",
    "norm": "just dial",
-   "score": 5.7691,
+   "score": 5.6438,
    "status": "active",
    "via": "search"
   },
@@ -6268,6 +6243,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "ET Markets",
+     "title": "Stock Market Live Updates: Sensex gains 100 pts, Nifty below 25,900; PSU bank stocks rally",
+     "ts": "2026-12-09T01:57:09+00:00"
+    },
+    {
+     "feed": "ET Markets",
+     "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+     "ts": "2026-12-09T04:30:10+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
@@ -6282,22 +6267,12 @@
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank gains modestly despite senior banker\u2019s exit",
      "ts": "2026-12-08T07:34:40+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Sensex today | Stock Market Highlights: Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "ts": "2026-12-08T11:06:24+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
-     "ts": "2026-12-08T13:04:48+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:35:04+00:00",
+   "last_mention": "2026-12-09T01:57:09+00:00",
    "name": "KARUR VYSYA BANK LTD",
    "norm": "karur vysya bank",
-   "score": 32.754999999999995,
+   "score": 34.0433,
    "status": "active",
    "via": "search"
   },
@@ -6335,7 +6310,7 @@
    "last_mention": "2026-12-08T07:09:36+00:00",
    "name": "KAYNES TECHNOLOGY IND LTD",
    "norm": "kaynes",
-   "score": 1.1949,
+   "score": 1.1689,
    "status": "active",
    "via": "search"
   },
@@ -6344,6 +6319,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "Mint Markets",
+     "title": "US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty",
+     "ts": "2026-12-09T05:37:15+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "NVDA - NYT REPORTS MULTIPLE MEGASPEED EXECUTIVES HAD CONTACTS WITH CHINESE INTELLIGENCE Multiple executives at Nvidia customer Megaspeed maintained contacts with China's Ministry of State Security, according to U.S. intelligence officials cited by The New York Times. \ud83d\udd38 Several current and former exe",
@@ -6363,17 +6343,12 @@
      "feed": "Mint Markets",
      "title": "Small-cap IT stock hits 20% upper circuit following Sensex, Nifty rally | Is it time to book profits? Experts' views",
      "ts": "2026-12-08T07:18:48+00:00"
-    },
-    {
-     "feed": "SCMP Economy",
-     "title": "How Chinese Vice-Premier Zhang Guoqing\u2019s dual Shanghai role buys Beijing time before 2027",
-     "ts": "2026-12-08T08:22:10+00:00"
     }
    ],
-   "last_mention": "2026-12-08T14:58:16+00:00",
+   "last_mention": "2026-12-09T05:37:15+00:00",
    "name": "Life Time Group Holdings, Inc.",
    "norm": "time",
-   "score": 15.3845,
+   "score": 16.0502,
    "status": "active",
    "via": "search"
   },
@@ -6411,7 +6386,7 @@
    "last_mention": "2026-12-08T09:44:12+00:00",
    "name": "Meta",
    "norm": "meta",
-   "score": 5.2833,
+   "score": 5.1685,
    "status": "active",
    "via": "gazetteer"
   },
@@ -6449,7 +6424,7 @@
    "last_mention": "2026-12-08T17:08:23+00:00",
    "name": "Morgan Stanley",
    "norm": "morgan stanley",
-   "score": 5.2439,
+   "score": 5.13,
    "status": "active",
    "via": "search"
   },
@@ -6458,6 +6433,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "BusinessLine Mkts",
+     "title": "Veritas Finance IPO opens today in \u20b9333-351 price band",
+     "ts": "2026-12-09T03:58:52+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Veritas Finance IPO: Can loan growth deliver stronger returns?",
@@ -6477,17 +6457,12 @@
      "feed": "BusinessLine Mkts",
      "title": "Stocks to watch, Dec 8: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more",
      "ts": "2026-12-08T06:54:52+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Stocks to focus: Wockhardt, AU Small Finance Bank, Fortis Healthcare, Endurance and more",
-     "ts": "2026-12-08T01:46:19+00:00"
     }
    ],
-   "last_mention": "2026-12-08T07:21:26+00:00",
+   "last_mention": "2026-12-09T03:58:52+00:00",
    "name": "MUTHOOT FINANCE LIMITED",
    "norm": "muthoot finance",
-   "score": 7.7125,
+   "score": 8.5449,
    "status": "active",
    "via": "search"
   },
@@ -6496,6 +6471,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $SMCI - U.S. CHARGES CHINESE EXECUTIVE IN ALLEGED $2.5B CHIP DIVERSION SCHEME Federal prosecutors charged Chinese executive Shuwei \"Sam\" Shao with allegedly helping Megaspeed obtain Nvidia AI servers for illegal shipment to China, the WSJ reports. \ud83d\udd38 Alleged scheme: ~$2.5B in restricted AI serve",
+     "ts": "2026-12-08T18:38:31+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "NVDA - NYT REPORTS MULTIPLE MEGASPEED EXECUTIVES HAD CONTACTS WITH CHINESE INTELLIGENCE Multiple executives at Nvidia customer Megaspeed maintained contacts with China's Ministry of State Security, according to U.S. intelligence officials cited by The New York Times. \ud83d\udd38 Several current and former exe",
@@ -6515,17 +6495,12 @@
      "feed": "ET Markets",
      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
      "ts": "2026-12-09T00:51:02+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "Can Nvidia overcome mounting challenges to its AI growth story?",
-     "ts": "2026-12-08T06:01:14+00:00"
     }
    ],
-   "last_mention": "2026-12-08T14:58:16+00:00",
+   "last_mention": "2026-12-08T18:38:31+00:00",
    "name": "NVIDIA Corporation",
    "norm": "nvidia",
-   "score": 33.0556,
+   "score": 33.3374,
    "status": "active",
    "via": "search"
   },
@@ -6563,7 +6538,7 @@
    "last_mention": "2026-12-08T18:14:21+00:00",
    "name": "Omega Healthcare Investors, Inc",
    "norm": "investors",
-   "score": 29.362,
+   "score": 28.7241,
    "status": "active",
    "via": "search"
   },
@@ -6601,7 +6576,7 @@
    "last_mention": "2026-12-08T12:00:52+00:00",
    "name": "TATA ELXSI LIMITED",
    "norm": "tata elxsi",
-   "score": 10.504,
+   "score": 10.2758,
    "status": "active",
    "via": "search"
   },
@@ -6639,7 +6614,7 @@
    "last_mention": "2026-12-08T09:09:52+00:00",
    "name": "TATA STEEL LTD.",
    "norm": "tata steel",
-   "score": 12.4603,
+   "score": 12.1896,
    "status": "active",
    "via": "search"
   },
@@ -6677,7 +6652,7 @@
    "last_mention": "2026-12-08T12:00:52+00:00",
    "name": "TATA TECHNOLOGIES LIMITED",
    "norm": "tata",
-   "score": 10.504,
+   "score": 10.2758,
    "status": "active",
    "via": "search"
   },
@@ -6715,7 +6690,7 @@
    "last_mention": "2026-12-08T03:21:15+00:00",
    "name": "Bio-Techne Corp",
    "norm": "tech",
-   "score": 30.7941,
+   "score": 30.1251,
    "status": "active",
    "via": "search"
   },
@@ -6753,7 +6728,7 @@
    "last_mention": "2026-12-08T03:21:15+00:00",
    "name": "TECH MAHINDRA LIMITED",
    "norm": "tech mahindra",
-   "score": 31.4752,
+   "score": 30.7914,
    "status": "active",
    "via": "search"
   },
@@ -6762,6 +6737,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "SCMP Economy",
+     "title": "PLA targets \u2018pernicious influence\u2019 of disgraced officials in China-wide campaign",
+     "ts": "2026-12-09T04:00:10+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
@@ -6781,17 +6761,12 @@
      "feed": "Mint Markets",
      "title": "HAL, BEL, Mazagon Dock among world's top 100 arms producers: Check stocks' outlook and price targets",
      "ts": "2026-12-08T07:45:15+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price",
-     "ts": "2026-12-08T08:42:48+00:00"
     }
    ],
-   "last_mention": "2026-12-09T01:48:32+00:00",
+   "last_mention": "2026-12-09T04:00:10+00:00",
    "name": "Target Corporation",
    "norm": "target",
-   "score": 27.0253,
+   "score": 27.4381,
    "status": "active",
    "via": "search"
   },
@@ -6829,7 +6804,7 @@
    "last_mention": "2026-12-08T23:15:00+00:00",
    "name": "Tesla, Inc.",
    "norm": "tesla",
-   "score": 9.1798,
+   "score": 8.9804,
    "status": "active",
    "via": "search"
   }
@@ -6839,6 +6814,7 @@
   "00877cc16e8c",
   "013923ac4d75",
   "014d0da804a9",
+  "015d09c15cfd",
   "0250c8976465",
   "02d618d983ee",
   "02f865fa7570",
@@ -6868,15 +6844,16 @@
   "09d6874a5a6d",
   "0a5df832eb79",
   "0a94df8f7475",
+  "0ab868832110",
   "0bab905976f7",
   "0bfc7ae42bc3",
   "0c2986f2e87d",
   "0c9df95655d5",
   "0ccebb6e1c85",
+  "0cdff4e3e230",
   "0cff41858f54",
   "0d517fae00ae",
   "0d88125eba78",
-  "0d90b1723519",
   "0dd80811607b",
   "0df84082e992",
   "0ed78dcd9210",
@@ -6913,6 +6890,7 @@
   "145901ac545b",
   "145e66e3df23",
   "148659b5bfa1",
+  "14ada7ab09f3",
   "1546be1c23ba",
   "155f9d1d509f",
   "157ebb90d3b9",
@@ -6924,7 +6902,6 @@
   "1799e96b34a6",
   "1817819f1bc8",
   "18b0b734878e",
-  "19460c98c174",
   "195ef2581109",
   "1961670c7034",
   "19d5afa48dee",
@@ -6960,7 +6937,6 @@
   "21c2779a3000",
   "21c7c7c0c0f3",
   "220601daf297",
-  "227a072a6fff",
   "227b0665e1d0",
   "22b0348611e6",
   "22b7b77a0399",
@@ -6975,7 +6951,6 @@
   "24d41e829b9d",
   "251fd53f4c5e",
   "252626db12a9",
-  "2588b82fab32",
   "25a394e68057",
   "25c0c3e2b33c",
   "25f7d8b0350b",
@@ -7006,6 +6981,7 @@
   "2a903e3daa17",
   "2ade85563501",
   "2ae9f64f5fcc",
+  "2b1e83185d96",
   "2b42d06dbd04",
   "2b564877ee0d",
   "2b77b6c22863",
@@ -7060,6 +7036,7 @@
   "3670b533f3d9",
   "367336a94118",
   "367c5caa85ad",
+  "36d51e0be4ff",
   "3715a72c8eda",
   "3762c233a8d9",
   "37aab4e562cd",
@@ -7067,6 +7044,7 @@
   "383bd47f4fe1",
   "384c337738af",
   "38fec0c3c433",
+  "3908d13f6267",
   "39928314ee41",
   "39b0c1a6ed1f",
   "3a5948e6b1e9",
@@ -7081,7 +7059,6 @@
   "3d6261270cd8",
   "3d720b85d295",
   "3d8d16c8e550",
-  "3d904f355474",
   "3dd56d400f56",
   "3e0ee17728c4",
   "3e90a1bf28d1",
@@ -7105,6 +7082,7 @@
   "41d6797e1cb5",
   "422d86646346",
   "423395f1b142",
+  "423f6b56dd04",
   "42596288c8ce",
   "429de4713b1c",
   "42b957a28617",
@@ -7130,16 +7108,14 @@
   "477c722e5d6a",
   "48298e44d17c",
   "490388c9a974",
+  "496daf1eb337",
   "49e6824ac9f3",
   "4a0cc9627855",
   "4a2dd4711ead",
-  "4a4c892640a0",
   "4a7565d3de7d",
   "4a966fc4b31a",
-  "4b0ff9f2212f",
   "4b2a04e7f3ad",
   "4b5d191a46f3",
-  "4bd593e852d8",
   "4c43a2874372",
   "4c4e4a27ef16",
   "4c96e874c9f5",
@@ -7190,7 +7166,6 @@
   "57993c9a7ad8",
   "57afa0e64900",
   "57afe2f27465",
-  "580cd0c0ab3c",
   "586dee800cf9",
   "58ae3739c237",
   "599cd991d1ee",
@@ -7220,8 +7195,8 @@
   "5eb11b0b3c1b",
   "5f055e5eff47",
   "5f75bf55cfaf",
+  "5f8504ebbde6",
   "5fb7d6c12701",
-  "5fd6381475a1",
   "601e82895d49",
   "602c9ac09999",
   "612ad6b19a2b",
@@ -7234,11 +7209,10 @@
   "62f812b78ea1",
   "630e8b83e881",
   "631425f66785",
-  "6360a3eb1318",
   "638d7e7c113b",
   "63c1154bcf36",
+  "63c6479e101b",
   "63cad9f59060",
-  "63f34f9ce881",
   "641fddf6d91f",
   "642a7107af4f",
   "6431dcbe5058",
@@ -7249,14 +7223,12 @@
   "65cc75056ae6",
   "663f235a67aa",
   "664c18b5e5bf",
-  "67373a6520bb",
   "6765a2bf834d",
   "67acbbf99648",
   "67eeeb93118a",
   "681b7ac8b3f2",
   "682f77edcb5f",
   "685ac4710c55",
-  "688070cca592",
   "68e9b35e18ad",
   "69015f664684",
   "690537b21292",
@@ -7269,7 +7241,6 @@
   "6b4c0197b5f5",
   "6b654e6350d0",
   "6b8d906ce250",
-  "6b90cd39cf11",
   "6bca24acdbd0",
   "6bf7f0e28333",
   "6bfdcf48bfa1",
@@ -7299,6 +7270,7 @@
   "71526d6f20ae",
   "7196c03c98c9",
   "72cb2da34bbb",
+  "73490566dece",
   "73836070c5f1",
   "73aaf942f1ad",
   "73def6b3dc7f",
@@ -7329,7 +7301,6 @@
   "79870b07f6e2",
   "79cf9a869c30",
   "79d0c18c945a",
-  "79d37e9f36eb",
   "79d5fca67ae0",
   "7a2985febac9",
   "7a4dd1dd551c",
@@ -7350,7 +7321,6 @@
   "7df1f90c0a23",
   "7e0e716afdaf",
   "7eaebe4d9acc",
-  "7ee41b1ef788",
   "7f09ed123abc",
   "7f326f12d3e7",
   "7f3ed5ee4ca5",
@@ -7376,7 +7346,6 @@
   "826d726542cd",
   "827f6c4e489e",
   "82eb0707c42f",
-  "82f420f3823a",
   "82f739d907f0",
   "83299182554f",
   "837e1582690b",
@@ -7392,13 +7361,11 @@
   "86521b6ec086",
   "8655f4d6246d",
   "86fcdd471cd9",
-  "8764ca5c6629",
   "881c02ededbc",
   "88aa23fb0672",
   "88f437d2a024",
   "8911b04e305a",
   "89379bb9f7a4",
-  "896231e064fb",
   "898190e9d4f3",
   "89c725c76819",
   "89f290f4b140",
@@ -7434,7 +7401,6 @@
   "90a015d48a2a",
   "90bbf98806de",
   "90d7222665d1",
-  "90eb355c19db",
   "90fd03e17939",
   "912866d28322",
   "914534ed9e8e",
@@ -7448,6 +7414,7 @@
   "931c9d187372",
   "932275ee6682",
   "93239aab7d53",
+  "9379a855673d",
   "938378270a64",
   "943f57df3da0",
   "94873eda61be",
@@ -7494,6 +7461,7 @@
   "9a7985e485ed",
   "9b1a93022348",
   "9b285d2c4941",
+  "9bfff7668a26",
   "9c32680504b9",
   "9c4b5d2a0a30",
   "9c5889e5c226",
@@ -7505,10 +7473,12 @@
   "9d2d7d7cf7ef",
   "9d48417a6c58",
   "9dc03496217d",
+  "9de694ddc765",
   "9e020390ae51",
   "9e262adfe539",
   "9e3a82ce9e59",
   "9ea53ccc4b39",
+  "9f8ea740077e",
   "a01a4d954c7d",
   "a027830b177d",
   "a0505a670b19",
@@ -7531,6 +7501,7 @@
   "a5fb15722820",
   "a611409a5e10",
   "a64bc806fd5d",
+  "a66c0855fbbe",
   "a6a9367e3f31",
   "a6b7c43698c1",
   "a6d5d5059764",
@@ -7555,7 +7526,6 @@
   "ab2ec9c80ae2",
   "ab4d3c34c875",
   "ab5d53fb55e3",
-  "abee00d9af3f",
   "ac208746af1f",
   "ac54e77e1afe",
   "ac5eeebb5c02",
@@ -7571,6 +7541,7 @@
   "aef73071f590",
   "af350ec1d4e6",
   "afe863f4dc01",
+  "b0144ec21ada",
   "b01b69476fb1",
   "b0559feeee45",
   "b0bc8959bdb7",
@@ -7579,12 +7550,12 @@
   "b1af65d2ed12",
   "b1cb5a669802",
   "b1e8e217869b",
+  "b25ab9f80afd",
   "b2978053eda4",
   "b2dbfdca7af2",
   "b2f7a788b74c",
   "b39a4cb77789",
   "b3d2b88913cf",
-  "b3f8795b6aa4",
   "b437ba5e64c6",
   "b47bab0967f1",
   "b482762bc915",
@@ -7602,9 +7573,7 @@
   "b72ae5349974",
   "b72ee44d36c1",
   "b7e9b72bb08b",
-  "b84e5f614d65",
   "b8877654d709",
-  "b8e5591bdef2",
   "b9066db3b0b3",
   "b91277878edc",
   "b91649db2548",
@@ -7637,6 +7606,7 @@
   "bfd7fc3aac75",
   "c012eb29f66d",
   "c01b14a87fe5",
+  "c071d7a5fdd9",
   "c07b82bf2004",
   "c0f651ab423b",
   "c1224f245b42",
@@ -7645,7 +7615,6 @@
   "c15ead510aac",
   "c1627e3d328e",
   "c163f25480ae",
-  "c25b06e0ba22",
   "c2848809f399",
   "c28e6ad5a94f",
   "c29bd9448c96",
@@ -7663,12 +7632,13 @@
   "c6e5a360a498",
   "c6e83f5e06e8",
   "c6ff7afc6f38",
-  "c720f7a339e7",
   "c73cbbe7c054",
   "c74c654ac904",
   "c7eaa0bc183f",
   "c8040c921593",
   "c83a5f0aeb72",
+  "c86162bdda8d",
+  "c885993099ea",
   "c898b1b74122",
   "c8a60b3559c2",
   "c8ddabe2025f",
@@ -7692,11 +7662,9 @@
   "cb6e688f1cc1",
   "cc3e419d58f7",
   "cc5ef79e3032",
-  "cc77d1a438a8",
   "cc962eeb3552",
   "cce266becad4",
   "ccfc67d9b609",
-  "cd920eed2a8f",
   "cdb6ad898c11",
   "cdeee1a7f454",
   "cdf203aab0b5",
@@ -7726,6 +7694,7 @@
   "d3036daa638c",
   "d319631e6b4f",
   "d36320daf028",
+  "d36bba2fe062",
   "d38638e4f814",
   "d3cd6187cb23",
   "d443f6f364d3",
@@ -7747,8 +7716,8 @@
   "d95cf01f6470",
   "d96a73e22e09",
   "d9c5321dd4fd",
-  "da01a70bd697",
   "da88ec118c9f",
+  "daf4a5070ee0",
   "db59c2be8435",
   "dba3ae038a14",
   "dbbded9d87e9",
@@ -7765,7 +7734,6 @@
   "deee58d1cbed",
   "defaabb395ee",
   "df30854accde",
-  "df4efacee0b7",
   "df87b55c62f3",
   "dfbf67a75bde",
   "e075a242673e",
@@ -7773,7 +7741,6 @@
   "e0b0780f23c6",
   "e0b6e431e293",
   "e114048b6653",
-  "e12277aa50da",
   "e144bbacd8ae",
   "e163d13fec06",
   "e18a7ae69ad2",
@@ -7793,7 +7760,6 @@
   "e2a11e109308",
   "e30f720e927b",
   "e33312d35bf9",
-  "e3c063dd5381",
   "e3d6c5c7ccad",
   "e3fd591375d0",
   "e48b05cd44ae",
@@ -7854,10 +7820,12 @@
   "f4299347e2dd",
   "f4699046cfd2",
   "f4f9a701b61e",
+  "f57877ced3c2",
   "f5c901b70eed",
   "f605a1962622",
   "f610d50c6782",
   "f61c8417c39d",
+  "f648ef0aad80",
   "f68932e7a124",
   "f6ab431f116a",
   "f6ae79f02afa",
@@ -7865,12 +7833,10 @@
   "f71356e58b81",
   "f740a48f81a0",
   "f754117f1c24",
-  "f7638c7d2d09",
   "f78925740d67",
   "f79aec70030c",
   "f7cd3e1995ac",
   "f859f113ec11",
-  "f9126655cca6",
   "f9ad031355a3",
   "fa09e6c2376c",
   "fa15c7605831",
@@ -7886,14 +7852,14 @@
   "fc844f576046",
   "fca1f9257b60",
   "fcac7449e5c5",
+  "fcbc66e754a5",
   "fcfaf36a1831",
   "fd312961da91",
   "fd3d1860dc8a",
-  "fd456fa9df00",
   "fd62da13638b",
   "fd85fa68a6d8",
   "fd9c7ef08cb3",
-  "fdc1d8fb8938",
+  "fde417f9b989",
   "fe471e6fd04e",
   "feaa065605d8",
   "fee3bc8351c7",
@@ -7901,5 +7867,5 @@
   "ffaef5fe699d",
   "ffd8da92d1d7"
  ],
- "updated": "2026-12-09T03:40:46.848715+00:00"
+ "updated": "2026-12-09T05:57:40.964000+00:00"
 }
