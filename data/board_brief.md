@@ -1,75 +1,53 @@
-# Transmission Layer — board brief · 2026-12-11 10:59Z
+# Transmission Layer — board brief · 2026-12-11 20:47Z
 
-data as of **2026-12-11** · 97 series · 8 red / 32 amber · 8 events surfaced (22 suppressed)
+data as of **2026-12-11** · 97 series · 10 red / 28 amber · 8 events surfaced (25 suppressed)
 
 ## Regime & assumption health (measured at generation)
-- **Regime: RISK_OFF** (score 0.838, 2d in regime; vol-pct 0.926, breadth-off 0.75, Markov P(high-vol) 0.988)
+- **Regime: RISK_OFF** (score 0.817, 2d in regime; vol-pct 0.87, breadth-off 0.765, Markov P(high-vol) 0.435)
 - [INVERTED] **safe_haven_gold** — corr20 -0.39, corr60 -0.25, last shift 2026-10-21. Channel: risk-off safe-haven bid: vol up -> gold bid
 - [VALID] **gold_silver_comove** — corr20 0.94, corr60 0.9, last shift 2026-01-29. Channel: monetary metals co-move; ratio extremes are rotations
-- [WEAK] **metal_copper_channel** — corr20 0.46, corr60 0.21, last shift 2026-09-21. Channel: global copper leads Indian metal equities
-- [WEAK] **inr_oil_channel** — corr20 0.22, corr60 0.06, last shift 2026-10-22. Channel: oil up -> import bill -> INR weakens (usd_inr up)
+- [WEAK] **metal_copper_channel** — corr20 0.49, corr60 0.22, last shift 2026-09-21. Channel: global copper leads Indian metal equities
+- [WEAK] **inr_oil_channel** — corr20 0.26, corr60 0.08, last shift 2026-10-22. Channel: oil up -> import bill -> INR weakens (usd_inr up)
 - [INSUFFICIENT_DATA] **goi_ust_comove** — corr20 None, corr60 None. Channel: global duration transmits to GoI yields
 - [VALID] **vix_equity_inverse** — corr20 -0.93, corr60 -0.91, last shift 2026-09-22. Channel: vol spike -> equity drawdown
-- [WEAK] **dxy_inr_channel** — corr20 0.01, corr60 0.05, last shift 2026-10-15. Channel: broad dollar strength -> EM FX weakness incl INR
+- [WEAK] **dxy_inr_channel** — corr20 0.04, corr60 0.05, last shift 2026-10-15. Channel: broad dollar strength -> EM FX weakness incl INR
 - [WEAK] **real_rates_gold_inverse** — corr20 0.13, corr60 -0.01, last shift 2026-08-17. Channel: real yields up -> non-yielding gold down
-- [VALID] **gsr_stress_gauge** — corr20 0.59, corr60 0.42, last shift 2026-10-21. Channel: gold/silver ratio rises under monetary stress
+- [VALID] **gsr_stress_gauge** — corr20 0.57, corr60 0.42, last shift 2026-10-21. Channel: gold/silver ratio rises under monetary stress
 
 ## Scan control & verified transmission setups
-- FDR (BH q=0.1): **0 of 88** scanned series survive multiplicity control (effective p ≤ None)
-- **SETUP** ust_10y → usd_jpy: leads 1d (ccf 0.459, β 0.2366, p 0.0); driver zc -1.59 → expected -0.425%. Type hit-rate 0.822 (n=1728).
-- **SETUP** sp500 → india_vix: leads 1d (ccf -0.357, β -2.2306, p 0.0078); driver zc -2.77 → expected 6.524%. Type hit-rate 0.822 (n=1728).
-- **SETUP** russell_2000 → india_vix: leads 1d (ccf -0.296, β -1.3975, p 0.00084); driver zc -2.58 → expected 4.172%. Type hit-rate 0.822 (n=1728).
-- **SETUP** russell_2000 → nifty_midcap_100: leads 1d (ccf 0.283, β 0.2428, p 0.0); driver zc -2.58 → expected -0.725%. Type hit-rate 0.822 (n=1728).
-- **SETUP** sp500 → nifty_midcap_100: leads 1d (ccf 0.268, β 0.3053, p 1e-05); driver zc -2.77 → expected -0.893%. Type hit-rate 0.822 (n=1728).
-- **SETUP** nasdaq_100 → nifty_midcap_100: leads 1d (ccf 0.255, β 0.2079, p 2e-05); driver zc -1.83 → expected -0.676%. Type hit-rate 0.822 (n=1728).
+- FDR (BH q=0.1): **7 of 88** scanned series survive multiplicity control (effective p ≤ 0.0032821224683141637)
+- **SETUP** ust_10y → usd_jpy: leads 1d (ccf 0.459, β 0.2366, p 0.0); driver zc -1.59 → expected -0.425%. Type hit-rate 0.82 (n=1701).
+- **SETUP** dyn_hdb → asx_200: leads 1d (ccf 0.253, β 0.1323, p 1e-05); driver zc 1.73 → expected 0.405%. Type hit-rate 0.82 (n=1701).
 - Track record · residual_reversion: hit-rate **0.51** (n=1176) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.822** (n=1728) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · transmission_follow: hit-rate **0.82** (n=1701) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.588** (n=17) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
 
-### [RED 10.31] commodities · 2 series ↓
-- brent [COMMODITIES]: last 83.29, z20 -4.48, zc -3.66, resid-z -1.10 [moved], 1d -7.64%, 1-session move -7.64% ≥ 1.5%; |z20|=4.48
-- wti [COMMODITIES]: last 77.19, z20 -3.23, zc -2.68, resid-z -0.95 [moved], 1d -5.76%, 1-session move -5.76% ≥ 1.5%; |z20|=3.23
+### [RED 10.54] commodities · 2 series ↓
+- brent [COMMODITIES]: last 82.82, z20 -4.71, zc -3.91, resid-z -3.00 [unexplained], 1d -8.16%, 1-session move -8.16% ≥ 1.5%; |z20|=4.71
+- wti [COMMODITIES]: last 76.96, z20 -3.35, zc -2.81, resid-z -2.00 [unexplained], 1d -6.04%, 1-session move -6.04% ≥ 1.5%; |z20|=3.35
 - **Mechanism**: commodities · 2 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: dyn_inoxindia_ns (rho -0.412 via brent, z 1.28, reacted); dyn_jiofin_bo (rho -0.408 via brent, z -1.74, reacted); nifty_fmcg (rho -0.389 via wti, z 0.44, quiet); dyn_adanient_bo (rho -0.364 via wti, z -2.61, reacted); nifty_midcap_100 (rho -0.362 via wti, z 0.75, quiet)
-- **India receivers**: dyn_inoxindia_ns (rho -0.412, z 1.28); dyn_jiofin_bo (rho -0.408, z -1.74); nifty_fmcg (rho -0.389, z 0.44); dyn_adanient_bo (rho -0.364, z -2.61)
-- Source: Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil — BusinessLine Mkts, 2026-12-11. https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-11-december-2026/article71799429.ece
-- Source: Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks — OilPrice, 2026-12-11. https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html
-- Source: Rupee gains on week as oil prices drop, AI worries draw foreign flows — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms
+- **India take**: dyn_inoxindia_ns (rho -0.409 via brent, z 1.28, reacted); dyn_jiofin_bo (rho -0.404 via brent, z -1.74, reacted); nifty_fmcg (rho -0.388 via wti, z 0.44, quiet); dyn_adanient_bo (rho -0.361 via wti, z -2.61, reacted); nifty_midcap_100 (rho -0.36 via wti, z 0.75, quiet)
+- **India receivers**: dyn_inoxindia_ns (rho -0.409, z 1.28); dyn_jiofin_bo (rho -0.404, z -1.74); nifty_fmcg (rho -0.388, z 0.44); dyn_adanient_bo (rho -0.361, z -2.61)
+- Source: U.S. Oil Drilling Inches Up Just as Prices Crash — OilPrice, 2026-12-11. https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html
+- Source: Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war — MarketWatch Top, 2026-12-11. https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories
+- Source: U.S. Oil Rig Count Inches Up Just as Prices Crash — OilPrice, 2026-12-11. https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html
 - Historical analogues: 2026-05-22 (d=0.0), 2025-04-29 (d=0.06), 2025-08-14 (d=0.06)
 
-### [AMBER 6.51] cross-asset · 6 series ↓
-- dyn_bac [EQUITIES]: last 45.29, z20 -2.36, zc -1.71, resid-z -0.08 [priced], 1d -2.47%, |z20|=2.36; 1y-pct=0
-- dyn_nvda [EQUITIES]: last 125.43, z20 -1.95, zc -1.26, resid-z 1.87 [unexplained], 1d -5.56%, 1y-pct=0
-- sp500 [INDICES]: last 7045.79, z20 -1.75, zc -2.77, resid-z -0.67 [priced], 1d -2.92%, |z20|=1.75
-- dow_jones [INDICES]: last 49138.13, z20 -1.53, zc -3.92, resid-z -0.38 [priced], 1d -3.15%, |z20|=1.53
-- hy_oas [RATES]: last 3.65, z20 0.69, zc 0.63, resid-z 0.41 [quiet], 1d 1.39%, 1y-pct=98
-- ig_oas [RATES]: last 0.95, z20 0.19, zc 0.00, resid-z -0.29 [quiet], 1d 0.00%, 1y-pct=96
-- **Mechanism**: cross-asset · 6 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2025-10-21 (z-distance 0.78).
-- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: midcap_largecap_ratio (rho -0.555 via ig_oas, z -0.78, quiet)
-- Watch next: vix (inverse) — not yet - watch; rho -0.645 vs dyn_bac, historically leads by 1d
-- Watch next: ust_2y (inverse) — not yet - watch; rho -0.659 vs hy_oas
-- Watch next: tips_10y_real (inverse) — not yet - watch; rho -0.602 vs hy_oas
-- Watch next: dyn_coin (co-move) — not yet - watch; rho 0.593 vs dyn_bac
-- Watch next: ftse_100 (co-move) — not yet - watch; rho 0.562 vs dow_jones
-- **India receivers**: midcap_largecap_ratio (rho -0.555, z -0.78)
-- Source: Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans — MarketWatch Top, 2026-12-11. https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories
-- Source: Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns — MarketWatch Top, 2026-12-11. https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories
-- Source: Nvidia's big money story: $1 for Jensen Huang, $20 million for Kress — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/stocks/nvidias-big-money-story-1-for-jensen-huang-20-million-for-kress/videoshow/136644793.cms
-- Historical analogues: 2025-10-21 (d=0.78), 2025-10-31 (d=1.24), 2025-08-28 (d=1.29)
-
-### [AMBER 6.29] cross-asset · 2 series ↑
-- gold_silver_ratio [DERIVED]: last 85.05, z20 0.46, zc n/a, resid-z n/a [quiet], 1d -0.32%, GSR>85 (extreme high); 1y-pct=97
-- comex_silver [COMMODITIES]: last 44.12, z20 -0.02, zc 0.16, resid-z 0.36 [quiet], 1d 0.49%, 1y-pct=4
+### [AMBER 6.6] cross-asset · 2 series ↑
+- gold_silver_ratio [DERIVED]: last 85.66, z20 0.77, zc n/a, resid-z n/a [quiet], 1d 0.40%, GSR>85 (extreme high); 1y-pct=98
+- comex_silver [COMMODITIES]: last 43.70, z20 -0.21, zc -0.15, resid-z -0.44 [quiet], 1d -0.46%, 1y-pct=3
 - **Mechanism**: cross-asset · 2 series ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: dyn_muthootfin_ns (rho 0.549 via comex_silver, z -1.09, reacted)
-- Watch next: comex_gold (inverse) — not yet - watch; rho -0.661 vs gold_silver_ratio, historically leads by 4d
-- Watch next: comex_copper (inverse) — not yet - watch; rho -0.678 vs gold_silver_ratio
-- **India receivers**: dyn_muthootfin_ns (rho 0.549, z -1.09)
+- **India take**: dyn_muthootfin_ns (rho 0.561 via comex_silver, z -1.09, reacted)
+- Watch next: comex_gold (inverse) — not yet - watch; rho -0.659 vs gold_silver_ratio, historically leads by 4d
+- Watch next: nasdaq_100 (inverse) — not yet - watch; rho -0.53 vs gold_silver_ratio, historically leads by 5d
+- Watch next: stoxx_50 (inverse) — not yet - watch; rho -0.506 vs gold_silver_ratio, historically leads by 3d
+- Watch next: comex_copper (inverse) — not yet - watch; rho -0.676 vs gold_silver_ratio
+- Watch next: dax (co-move) — not yet - watch; rho 0.567 vs comex_silver
+- **India receivers**: dyn_muthootfin_ns (rho 0.561, z -1.09)
 - Source: Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target — Mint Markets, 2026-12-11. https://www.livemint.com/market/commodities/silver-price-crashes-64-from-record-high-will-2026-be-worst-year-for-white-metal-since-1981-experts-views-target-11796977845895.html
 - Source: Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to  ₹1.25 lakh, silver falls 3.5%: Should you buy the dip? — Mint Markets, 2026-12-11. https://www.livemint.com/market/commodities/gold-silver-prices-today-11-dec-2026-mcx-gold-rate-down-to-rs-1-25-lakh-silver-falls-3-5-should-you-buy-the-dip-11796965318857.html
 - Source: Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait? — Mint Markets, 2026-12-11. https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-lalithaa-jewellery-stocks-dip-up-to-5-as-gold-silver-rate-crash-buy-or-wait-11796962402627.html
@@ -77,55 +55,61 @@ data as of **2026-12-11** · 97 series · 8 red / 32 amber · 8 events surfaced 
 
 ### [RED 5.69] cross-asset · 2 series ↓
 - dyn_2545_tw [EQUITIES]: last 29.10, z20 -2.85, zc -2.71, resid-z 0.81 [moved], 1d -3.96%, |z20|=2.85; 1y-pct=0
-- taiwan_weighted [INDICES]: last 36914.60, z20 -1.62, zc -3.57, resid-z 1.14 [moved], 1d -5.06%, |z20|=1.62
+- taiwan_weighted [INDICES]: last 36914.60, z20 -1.62, zc -3.57, resid-z -1.79 [unexplained], 1d -5.06%, |z20|=1.62
 - **Mechanism**: cross-asset · 2 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-06-18 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: midcap_largecap_ratio (rho 0.354 via taiwan_weighted, z -0.78, quiet)
 - Watch next: kospi (co-move) — not yet - watch; rho 0.58 vs dyn_2545_tw
 - **India receivers**: midcap_largecap_ratio (rho 0.354, z -0.78)
+- Source: Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him? — MarketWatch Top, 2026-12-11. https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories
 - Source: Nvidia's big money story: $1 for Jensen Huang, $20 million for Kress — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/stocks/nvidias-big-money-story-1-for-jensen-huang-20-million-for-kress/videoshow/136644793.cms
 - Source: Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return — MarketWatch Top, 2026-12-10. https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories
-- Source: Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more — MarketWatch Top, 2026-12-10. https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories
 - Historical analogues: 2026-06-18 (d=0.0), 2025-12-30 (d=0.14), 2026-06-04 (d=0.24)
 
-### [RED 4.89] natgas ↑
-- natgas [COMMODITIES]: last 4.04, z20 2.89, zc 0.32, resid-z 2.71 [unexplained], 1d 1.69%, |z20|=2.89; 1y-pct=95
-- **Mechanism**: natgas ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
+### [RED 5.49] sofr ↑
+- sofr [RATES]: last 4.15, z20 5.49, zc 10.32, resid-z 7.35 [unexplained], 1d 6.14%, |z20|=5.49; 1y-pct=100
+- **Mechanism**: sofr ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: gold_silver_ratio (co-move) — not yet - watch; rho 0.005 vs natgas, historically leads by 4d
-- Watch next: comex_gold (inverse) — not yet - watch; rho -0.001 vs natgas, historically leads by 4d
-- Watch next: comex_silver (co-move) — not yet - watch; rho 0.001 vs natgas, historically leads by 4d
-- Source: Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban — OilPrice, 2026-12-11. https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html
-- Source: Higher Costs Could Derail The Next U.S. LNG Expansion Wave — OilPrice, 2026-12-10. https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html
-- Source: Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027 — OilPrice, 2026-12-10. https://oilprice.com/Latest-Energy-News/World-News/Rystad-Sees-Global-LNG-Output-Jumping-66-Million-Tonnes-in-2027.html
-- Historical analogues: 2026-05-22 (d=0.0), 2025-10-23 (d=0.01), 2025-05-14 (d=0.02)
+- Historical analogues: 2026-05-22 (d=0.0), 2025-10-06 (d=0.0), 2025-04-17 (d=0.0)
 
 ### [RED 4.85] dyn_eternal_ns ↑
-- dyn_eternal_ns [EQUITIES]: last 407.20, z20 2.85, zc 0.05, resid-z -0.58 [quiet], 1d 0.14%, |z20|=2.85; 1y-pct=100
+- dyn_eternal_ns [EQUITIES]: last 407.20, z20 2.85, zc 0.05, resid-z -0.50 [quiet], 1d 0.14%, |z20|=2.85; 1y-pct=100
 - **Mechanism**: dyn_eternal_ns ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
 - Source: Swiggy, Eternal rally: is quick commerce finally turning a corner? — Mint Markets, 2026-12-10. https://www.livemint.com/market/mark-to-market/swiggy-eternal-rally-is-quick-commerce-finally-turning-a-corner-11796885734005.html
-- Source: Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns — ET Markets, 2026-12-09. https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms
-- Source: Eternal becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto; shares hit 52-week high  | Buy, sell or hold? — Mint Markets, 2026-12-09. https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html
 - Historical analogues: 2026-07-10 (d=0.0), 2026-05-28 (d=0.02), 2026-06-30 (d=0.04)
 
-### [AMBER 4.73] cross-asset · 3 series ↓
-- btc_usd [CRYPTO]: last 46821.76, z20 -1.42, zc -0.02, resid-z -0.30 [quiet], 1d -0.12%, 1y-pct=1
-- eth_usd [CRYPTO]: last 1459.62, z20 -1.16, zc 0.19, resid-z 1.29 [quiet], 1d 0.80%, 1y-pct=2
-- dyn_coin [EQUITIES]: last 100.54, z20 -0.79, zc -1.30, resid-z 2.36 [unexplained], 1d -6.38%, 1y-pct=2
-- **Mechanism**: cross-asset · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2025-10-22 (z-distance 0.26).
+### [AMBER 4.77] cross-asset · 3 series ↓
+- btc_usd [CRYPTO]: last 46570.59, z20 -1.46, zc -0.13, resid-z -0.83 [quiet], 1d -0.65%, 1y-pct=1
+- eth_usd [CRYPTO]: last 1437.60, z20 -1.33, zc -0.18, resid-z -1.01 [quiet], 1d -0.72%, 1y-pct=1
+- dyn_coin [EQUITIES]: last 97.72, z20 -1.03, zc -0.58, resid-z 2.36 [unexplained], 1d -2.85%, 1y-pct=1
+- **Mechanism**: cross-asset · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2025-10-22 (z-distance 0.21).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: vix (inverse) — not yet - watch; rho -0.554 vs eth_usd
-- Source: Bitcoin price today fails to hold rebound, slips to $46,000 levels amid AI fears — Here's what experts say on outlook — Mint Markets, 2026-12-11. https://www.livemint.com/market/cryptocurrency/bitcoin-price-today-fails-to-hold-rebound-slips-to-46-000-levels-amid-fears-over-ai-heres-what-experts-say-on-outlook-11796960320506.html
-- Source: Global credit markets brace for record debt supply in 2027 — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/us-stocks/news/global-credit-markets-brace-for-record-debt-supply-in-2027/articleshow/136641651.cms
-- Source: Global Market Today: Asian stocks slide as AI jitters sink tech firms — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms
-- Historical analogues: 2025-10-22 (d=0.26), 2025-10-30 (d=0.26), 2026-04-02 (d=0.37)
+- Watch next: nasdaq_100 (co-move) — not yet - watch; rho 0.591 vs eth_usd
+- Watch next: vix (inverse) — not yet - watch; rho -0.552 vs eth_usd
+- Source: Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000 — Mint Markets, 2026-12-11. https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html
+- Source: US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off — ET Markets, 2026-12-11. https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms
+- Source: Global steel industry’s carbon emission intensity rises in 2025 — BusinessLine Mkts, 2026-12-11. https://www.thehindubusinessline.com/markets/commodities/global-steel-industrys-carbon-emission-intensity-rises-in-2025/article71803697.ece
+- Historical analogues: 2025-10-22 (d=0.21), 2025-10-30 (d=0.3), 2025-03-31 (d=0.35)
+
+### [RED 4.75] natgas ↑
+- natgas [COMMODITIES]: last 4.01, z20 2.75, zc 0.18, resid-z 0.03 [quiet], 1d 0.93%, |z20|=2.75
+- **Mechanism**: natgas ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
+- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
+- **India take**: No exposed Indian receivers above the correlation floor.
+- Watch next: gold_silver_ratio (co-move) — not yet - watch; rho 0.007 vs natgas, historically leads by 4d
+- Watch next: comex_gold (inverse) — not yet - watch; rho -0.003 vs natgas, historically leads by 4d
+- Watch next: comex_silver (inverse) — not yet - watch; rho -0.001 vs natgas, historically leads by 4d
+- Source: LNG Ships Gain an Edge as IMO Softens Net-Zero Framework — OilPrice, 2026-12-11. https://oilprice.com/Energy/Energy-General/LNG-Ships-Gain-an-Edge-as-IMO-Softens-Net-Zero-Framework.html
+- Source: South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations — OilPrice, 2026-12-11. https://oilprice.com/Latest-Energy-News/World-News/South-Africa-Pitches-LNG-and-Mineral-Deals-to-Thaw-US-Relations.html
+- Source: Europe’s Gas Prices Slide as LNG Imports Near Record Highs — OilPrice, 2026-12-11. https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html
+- Historical analogues: 2026-05-22 (d=0.0), 2025-10-23 (d=0.01), 2025-05-14 (d=0.02)
 
 ### [RED 4.61] dyn_adanient_bo ↓
-- dyn_adanient_bo [EQUITIES]: last 2481.35, z20 -2.61, zc -0.74, resid-z -1.89 [unexplained], 1d -1.38%, |z20|=2.61
+- dyn_adanient_bo [EQUITIES]: last 2481.35, z20 -2.61, zc -0.74, resid-z -1.91 [unexplained], 1d -1.38%, |z20|=2.61
 - **Mechanism**: dyn_adanient_bo ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-07-10 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: nifty_metal (rho 0.734 via dyn_adanient_bo, z -1.24, reacted); nifty_midcap_100 (rho 0.671 via dyn_adanient_bo, z 0.75, quiet); dyn_jiofin_bo (rho 0.639 via dyn_adanient_bo, z -1.74, reacted); nifty_fmcg (rho 0.615 via dyn_adanient_bo, z 0.44, quiet); dyn_muthootfin_ns (rho 0.599 via dyn_adanient_bo, z -1.09, reacted)
@@ -135,16 +119,15 @@ data as of **2026-12-11** · 97 series · 8 red / 32 amber · 8 events surfaced 
 - **India receivers**: nifty_metal (rho 0.734, z -1.24); nifty_midcap_100 (rho 0.671, z 0.75); dyn_jiofin_bo (rho 0.639, z -1.74); nifty_fmcg (rho 0.615, z 0.44)
 - Source: Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral, PNB Housing Finance — Mint Markets, 2026-12-11. https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html
 - Source: Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesho, and 10 others in focus — Mint Markets, 2026-12-11. https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-adani-green-aditya-birla-capital-au-small-finance-bank-meesho-and-10-others-in-focus-11796954939274.html
-- Source: Investors pile into Adani’s latest retail bond sale on first day — ET Markets, 2026-12-09. https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms
 - Historical analogues: 2026-07-10 (d=0.0), 2025-10-01 (d=0.0), 2026-06-04 (d=0.0)
 
 ## Watchlist (below surfacing floor)
-dyn_tech ↑ (4.5), dyn_lth ↓ (4.0), usd_jpy ↑ (3.94), tips_10y_real ↓ (3.44), ust_2s10s ↓ (2.95), dyn_4417_t ↑ (2.46), fx · 2 series ↓ (2.45), comex_gold ↑ (2.39), usd_cny ↑ (2.28), aud_usd ↓ (1.88), brent_wti_spread ↓ (1.63), dyn_atherenerg_ns ↑ (1.59)
+dyn_tech ↑ (4.5), usd_jpy ↑ (4.23), dyn_bac ↓ (3.95), dyn_nvda ↓ (3.57), tips_10y_real ↓ (3.44), fx · 2 series ↓ (3.0), ust_2s10s ↓ (2.95), usd_cny ↑ (2.81), dyn_4417_t ↑ (2.46), comex_gold ↑ (2.31), rates · 2 series ↑ (2.13), aud_usd ↓ (2.12)
 
 ## India macro
 - nifty_50: 25942.5508 (1d 0.87%, z20 1.07, flag none)
 - nifty_midcap_100: 62379.5508 (1d 0.20%, z20 0.75, flag none)
-- usd_inr: 92.4200 (1d -0.08%, z20 -0.93, flag none)
+- usd_inr: 92.3180 (1d -0.19%, z20 -1.10, flag none)
 - goi_10y: 7.3800 (1d 4.53%, z20 3.03, flag none)
 - india_cpi_yoy: 2.9518 (1d 14.13%, z20 n/a, flag none)
 - goi_ust_spread: 2.1400 (1d -5.73%, z20 n/a, flag none)
@@ -152,46 +135,46 @@ dyn_tech ↑ (4.5), dyn_lth ↓ (4.0), usd_jpy ↑ (3.94), tips_10y_real ↓ (3.
 - Next India prints: NSDL FPI flows T-0d · RBI Weekly Statistical Supplement T-0d · Kharif sowing data T-0d · India CPI T-3d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 74.8 — "FRENCH PRESIDENT MACRON: WE WILL HOLD A MEETING OF ANTI-BALLISTIC COALITION IN PARIS ON DE"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 71.1 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 70.2 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- INDIANB.NS (INDIAN BANK) score 52.0 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- BAC (Bank of America Corporation) score 38.9 — "U.S. AIR FORCE RESTRICTS SOFTWARE PLATFORM AFTER CHINESE CODE DISCOVERY The U.S. Air Force"
-- HDB (HDFC Bank Limited) score 36.3 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- IDBI.NS (IDBI BANK LIMITED) score 34.3 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 34.3 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 34.3 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- OHI (Omega Healthcare Investors, In) score 32.4 — "SAIL OFS for retail investors opens today, should you subscribe? Experts answer"
-- NVDA (NVIDIA Corporation) score 31.4 — "NVDA - JENSEN HUANG ACKNOWLEDGES SECURITY FAILURES IN HOUSE INTELLIGENCE TESTIMONY Nvidia "
-- TECHM.NS (TECH MAHINDRA LIMITED) score 31.2 — "Atomberg Technologies raises ₹596 cr in anchor round"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 30.8 — "Atomberg Technologies raises ₹596 cr in anchor round"
-- TECH (Bio-Techne Corp) score 30.8 — "Atomberg Technologies raises ₹596 cr in anchor round"
-- 301077.SZ (CHINASTARS) score 30.0 — "NVDA - NVIDIA OVERHAULS OVERSEAS CHIP SALES AMID SECURITY AND DIVERSION SCRUTINY Nvidia is"
-- TGT (Target Corporation) score 29.9 — "HACKERS RECENTLY ACCESSED TWO US CYBER COMMAND NETWORKS AND HAVE ATTEMPTED TO TARGET SOFTW"
-- CHKP (Check Point Software Technolog) score 25.9 — "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, "
-- BLLN (BillionToOne, Inc.) score 20.0 — "DeepSeek weighs $250 billion IPO valuation, filing by early February"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 18.5 — "Over 100,000 in northern China left in the cold by hasty energy switch"
-- BOND (PIMCO Active Bond Exchange-Tra) score 16.6 — "The bond market is on the brink of sending a scary economic signal"
-- TATASTEEL.BO (TATA STEEL LTD.) score 16.5 — "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends belo"
-- LTH (Life Time Group Holdings, Inc.) score 15.4 — "TRUMP: IRAN WANTS TO MAKE A DEAL, ONLY WILL MAKE ONE THAT WORKS *TRUMP ON IRAN: I'D LIKE T"
-- COIN (Coinbase Global, Inc.) score 15.2 — "Global credit markets brace for record debt supply in 2027"
-- 2545.TW (HUANG HSIANG CONSTRUCTION) score 15.0 — "NVDA - JENSEN HUANG ACKNOWLEDGES SECURITY FAILURES IN HOUSE INTELLIGENCE TESTIMONY Nvidia "
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 13.5 — "SAIL OFS for retail investors opens today, should you subscribe? Experts answer"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 12.8 — "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty"
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 12.8 — "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 11.8 — "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesh"
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 11.1 — "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesh"
-- GLO.PA (GL Events) score 10.9 — "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in "
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 10.4 — "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesh"
-- JUSTDIAL.BO (JUST DIAL LTD.) score 9.9 — "Upcoming dividend, split, bonus record dates in December: Just 3 stocks have record dates "
-- BZ=F (Brent Crude Oil Last Day Finan) score 7.9 — "S&P 500, NASDAQ EXTEND FALL, LAST DOWN 2% EACH"
-- MS (Morgan Stanley) score 7.3 — "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Mor"
-- JIOFIN.BO (Jio Financial Services Limited) score 5.5 — "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is lockin"
-- TSLA (Tesla, Inc.) score 5.4 — "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst sa"
-- ETERNAL.NS (ETERNAL LIMITED) score 5.0 — "Swiggy, Eternal rally: is quick commerce finally turning a corner?"
-- SPICEJET.BO (SPICEJET LTD.) score 4.3 — "IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind th"
-- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 2.6 — "APL Apollo shares trades below Tata Steel’s ₹2,301 open offer price"
-- KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 0.7 — "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight "
+- COALINDIA.NS (COAL INDIA LTD) score 70.0 — "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 66.7 — "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 65.9 — "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+- INDIANB.NS (INDIAN BANK) score 49.4 — "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+- BAC (Bank of America Corporation) score 37.4 — "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+- HDB (HDFC Bank Limited) score 34.1 — "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+- IDBI.NS (IDBI BANK LIMITED) score 32.2 — "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 32.2 — "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 32.2 — "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former"
+- NVDA (NVIDIA Corporation) score 30.5 — "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singap"
+- OHI (Omega Healthcare Investors, In) score 30.5 — "Dear retail investors: Is market loss the only antidote to overconfidence?"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 29.4 — "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 29.0 — "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
+- TECH (Bio-Techne Corp) score 29.0 — "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
+- 301077.SZ (CHINASTARS) score 28.3 — "China Is Past Peak Oil Demand, Top Refiner Sinopec Says"
+- TGT (Target Corporation) score 28.2 — "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More u"
+- CHKP (Check Point Software Technolog) score 25.6 — "OYO IPO Live Updates: OYO's Rs 3,350 crore IPO booked 40% on Day 1. Check price band, valu"
+- BLLN (BillionToOne, Inc.) score 20.2 — "DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 18.8 — "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore"
+- LTH (Life Time Group Holdings, Inc.) score 18.0 — "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company "
+- TATASTEEL.BO (TATA STEEL LTD.) score 17.0 — "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company "
+- COIN (Coinbase Global, Inc.) score 16.8 — "Global steel industry’s carbon emission intensity rises in 2025"
+- BOND (PIMCO Active Bond Exchange-Tra) score 16.1 — "India bonds notch first weekly gain in three as oil, US yields slide"
+- 2545.TW (HUANG HSIANG CONSTRUCTION) score 14.6 — "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 12.6 — "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company "
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 12.6 — "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company "
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 12.3 — "SAIL OFS for retail investors opens today, should you subscribe? Experts answer"
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 12.1 — "Ananya Birla’s Svatantra Microfinance set to raise ₹2,115 crore via IPO"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 11.5 — "Ananya Birla’s Svatantra Microfinance set to raise ₹2,115 crore via IPO"
+- JUSTDIAL.BO (JUST DIAL LTD.) score 11.0 — "U.S. Oil Rig Count Inches Up Just as Prices Crash"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 10.7 — "Top stocks to watch today: Adani Green, Aditya Birla Capital, AU Small Finance Bank, Meesh"
+- GLO.PA (GL Events) score 9.9 — "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in "
+- BZ=F (Brent Crude Oil Last Day Finan) score 7.2 — "S&P 500, NASDAQ EXTEND FALL, LAST DOWN 2% EACH"
+- MS (Morgan Stanley) score 6.7 — "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Mor"
+- JIOFIN.BO (Jio Financial Services Limited) score 6.0 — "Wealthy households’ consumption shift to services, experiences: KKR"
+- SPICEJET.BO (SPICEJET LTD.) score 4.9 — "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?"
+- TSLA (Tesla, Inc.) score 4.9 — "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst sa"
+- ETERNAL.NS (ETERNAL LIMITED) score 4.5 — "Swiggy, Eternal rally: is quick commerce finally turning a corner?"
+- APLAPOLLO.NS (APL APOLLO TUBES LTD) score 2.4 — "APL Apollo shares trades below Tata Steel’s ₹2,301 open offer price"
+- KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 0.6 — "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight "
 
 ---
 ## Appendix — how every statistic in this brief is computed
