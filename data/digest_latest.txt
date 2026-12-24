@@ -1,123 +1,120 @@
-=== TRANSMISSION LAYER MORNING DIGEST — 2026-12-23 ===
+=== TRANSMISSION LAYER MORNING DIGEST — 2026-12-24 ===
 
 [0] REGIME & ASSUMPTIONS (measured now, not assumed)
-  Regime: NEUTRAL (score 0.354, 4d) — vol-pct 0.295, breadth-off 0.412, P(high-vol) 0.215
-  [INVERTED] safe_haven_gold: corr20=-0.43 corr60=-0.23, shifted 2026-11-03
-  [VALID] gold_silver_comove: corr20=0.96 corr60=0.91, shifted 2026-02-04
-  [WEAK] metal_copper_channel: corr20=0.55 corr60=0.23, shifted 2026-09-24
-  [WEAK] inr_oil_channel: corr20=0.0 corr60=-0.08, shifted 2026-10-27
+  Regime: NEUTRAL (score 0.354, 4d) — vol-pct 0.295, breadth-off 0.412, P(high-vol) 0.268
+  [INVERTED] safe_haven_gold: corr20=-0.44 corr60=-0.23, shifted 2026-10-27
+  [VALID] gold_silver_comove: corr20=0.96 corr60=0.91, shifted 2026-02-05
+  [WEAK] metal_copper_channel: corr20=0.55 corr60=0.23, shifted 2026-09-25
+  [WEAK] inr_oil_channel: corr20=0.03 corr60=-0.07, shifted 2026-10-28
   [INSUFFICIENT_DATA] goi_ust_comove: corr20=None corr60=None
-  [VALID] vix_equity_inverse: corr20=-0.92 corr60=-0.89, shifted 2026-10-28
-  [WEAK] dxy_inr_channel: corr20=-0.08 corr60=0.04, shifted 2026-10-13
-  [WEAK] real_rates_gold_inverse: corr20=0.2 corr60=0.04, shifted 2026-08-13
-  [VALID] gsr_stress_gauge: corr20=0.56 corr60=0.43, shifted 2026-10-26
+  [VALID] vix_equity_inverse: corr20=-0.92 corr60=-0.89, shifted 2026-10-29
+  [WEAK] dxy_inr_channel: corr20=-0.08 corr60=0.04, shifted 2026-10-14
+  [INVERTED] real_rates_gold_inverse: corr20=0.35 corr60=0.07, shifted 2026-08-21
+  [VALID] gsr_stress_gauge: corr20=0.56 corr60=0.43, shifted 2026-10-27
 
 [1] METRIC STATE (as of last close)
   ID | last | 1d% | 5d% | 20d-z | zc | resid-z | 1yr-pct | flag | move
-  sp500 | 7361.8198 | 0.63% | 5.56% | 0.95 | 0.41 | 0.81 | 48 | none | quiet
-  nasdaq_100 | 27760.2207 | 0.87% | 5.74% | 1.42 | 0.41 | -0.82 | 47 | none | quiet
-  dow_jones | 50047.5195 | 0.56% | 4.45% | 0.13 | 0.46 | 0.43 | 44 | none | quiet
-  russell_2000 | 2682.6543 | 0.22% | 2.91% | -0.31 | 0.17 | -0.33 | 33 | none | quiet
-  vix | 15.8900 | -8.47% | -33.15% | -1.87 | -0.90 | n/a | 24 | amber | quiet
+  sp500 | 7378.1401 | 0.85% | 5.79% | 1.06 | 0.56 | -0.47 | 49 | none | quiet
+  nasdaq_100 | 27859.7949 | 1.23% | 6.12% | 1.57 | 0.58 | -1.30 | 48 | amber | quiet
+  dow_jones | 50099.2383 | 0.66% | 4.56% | 0.18 | 0.55 | 0.33 | 44 | none | quiet
+  russell_2000 | 2688.7268 | 0.45% | 3.14% | -0.20 | 0.34 | -0.23 | 33 | none | quiet
+  vix | 15.6800 | -9.68% | -34.03% | -1.93 | -1.03 | n/a | 20 | amber | quiet
   india_vix | 13.0550 | -2.08% | -10.46% | -1.76 | -0.36 | n/a | 35 | amber | quiet
-  ftse_100 | 10906.1602 | 0.98% | 3.90% | 0.87 | 1.32 | 1.22 | 96 | amber | quiet
-  dax | 26314.4199 | 1.40% | 6.01% | 2.29 | 1.33 | 0.86 | 94 | amber | quiet
-  cac_40 | 8354.2100 | 1.06% | 4.26% | 1.22 | 1.17 | 0.67 | 74 | none | quiet
-  stoxx_50 | 6241.8198 | 1.10% | 4.93% | 1.51 | 1.08 | 0.47 | 69 | amber | quiet
-  nikkei_225 | 60252.1719 | -1.30% | 3.82% | 0.59 | -0.74 | -0.89 | 46 | none | quiet
-  hang_seng | 22593.4902 | 1.63% | 2.90% | 0.90 | 1.54 | 1.12 | 8 | none | moved
-  shanghai_comp | 3577.3899 | -0.70% | -1.24% | -0.78 | -0.86 | -1.27 | 2 | amber | quiet
-  kospi | 5227.3198 | 1.16% | 3.72% | 0.36 | 0.42 | 0.43 | 23 | none | quiet
-  taiwan_weighted | 37349.6719 | -3.42% | 1.31% | -1.04 | -1.43 | -1.11 | 35 | none | quiet
-  asx_200 | 8968.5000 | 0.88% | 2.83% | 0.25 | 1.16 | 1.37 | 76 | none | quiet
-  bovespa | 166717.4375 | 0.56% | 1.90% | -0.44 | 0.37 | 0.59 | 14 | none | quiet
-  nifty_50 | 25459.9492 | 0.05% | -0.81% | -1.96 | 0.08 | -0.52 | 75 | amber | quiet
-  nifty_midcap_100 | 61294.6484 | 0.23% | -0.91% | -1.98 | 0.31 | 0.39 | 57 | amber | quiet
-  nifty_fmcg | 48418.6484 | 0.40% | -0.60% | -1.55 | 0.48 | 0.32 | 37 | amber | quiet
-  nifty_metal | 11409.7002 | -0.04% | -2.04% | -1.97 | -0.04 | 0.03 | 10 | amber | quiet
-  nifty_it | 32257.4492 | -1.25% | -2.10% | -1.26 | -0.86 | -0.14 | 70 | none | quiet
-  dxy | 106.3550 | 0.18% | -0.25% | 1.38 | 0.46 | 1.01 | 99 | amber | quiet
-  eur_usd | 1.0677 | -0.28% | -0.77% | -1.62 | -0.59 | -0.47 | 0 | amber | quiet
-  usd_jpy | 161.7880 | 0.06% | -0.00% | 1.09 | 0.14 | -0.51 | 90 | none | quiet
-  gbp_usd | 1.2749 | -0.23% | -0.72% | -1.77 | -0.58 | -0.40 | 0 | amber | quiet
-  aud_usd | 0.6503 | 0.14% | 1.13% | -0.62 | 0.23 | 0.81 | 3 | amber | quiet
-  usd_cny | 6.6956 | -0.14% | -0.07% | 1.06 | -0.94 | -1.50 | 19 | none | unexplained
-  usd_inr | 92.8350 | 0.50% | 0.90% | 1.21 | 1.46 | 1.36 | 30 | none | quiet
-  eur_inr | 99.1073 | 0.36% | 0.19% | -0.55 | 0.56 | 0.14 | 3 | amber | quiet
-  usd_mxn | 19.8480 | -0.47% | -0.32% | 0.39 | -0.69 | -0.93 | 97 | amber | quiet
-  usd_brl | 5.6467 | 0.11% | -2.33% | -0.57 | 0.13 | -0.49 | 91 | none | quiet
-  ust_2y | 4.8600 | 1.04% | 2.97% | 1.44 | 0.00 | -0.97 | 96 | amber | quiet
-  ust_10y | 5.0200 | 0.80% | 3.29% | 0.99 | -0.17 | -0.95 | 88 | none | quiet
-  ust_30y | 5.4100 | 0.74% | 3.24% | 1.43 | -0.20 | -0.78 | 89 | none | quiet
-  tips_10y_real | 2.8700 | 1.06% | 3.24% | 0.77 | -0.39 | -1.19 | 91 | none | quiet
+  ftse_100 | 10906.1602 | 0.98% | 3.90% | 0.87 | 1.32 | 1.11 | 96 | amber | quiet
+  dax | 26314.4199 | 1.40% | 6.01% | 2.29 | 1.33 | 0.69 | 94 | amber | quiet
+  cac_40 | 8354.2100 | 1.06% | 4.26% | 1.22 | 1.17 | 0.56 | 74 | none | quiet
+  stoxx_50 | 6241.8198 | 1.10% | 4.93% | 1.51 | 1.08 | 0.29 | 69 | amber | quiet
+  nikkei_225 | 60252.1719 | -1.30% | 3.82% | 0.59 | -0.74 | -1.00 | 46 | none | quiet
+  hang_seng | 22593.4902 | 1.63% | 2.90% | 0.90 | 1.54 | 1.06 | 8 | none | moved
+  shanghai_comp | 3577.3899 | -0.70% | -1.24% | -0.78 | -0.95 | -1.31 | 2 | amber | quiet
+  kospi | 5227.3198 | 1.16% | 3.72% | 0.36 | 0.42 | 0.38 | 23 | none | quiet
+  taiwan_weighted | 37349.6719 | -3.42% | 1.31% | -1.04 | -1.42 | -1.20 | 35 | none | quiet
+  asx_200 | 9018.5996 | 1.44% | 3.40% | 0.58 | 1.90 | 1.98 | 80 | none | unexplained
+  bovespa | 166430.4062 | 0.38% | 1.72% | -0.50 | 0.26 | 0.49 | 14 | none | quiet
+  nifty_50 | 25459.9492 | 0.05% | -0.81% | -1.96 | 0.08 | -0.54 | 75 | amber | quiet
+  nifty_midcap_100 | 61294.6484 | 0.23% | -0.91% | -1.98 | 0.31 | 0.34 | 57 | amber | quiet
+  nifty_fmcg | 48418.6484 | 0.40% | -0.60% | -1.55 | 0.48 | 0.30 | 37 | amber | quiet
+  nifty_metal | 11409.7002 | -0.04% | -2.04% | -1.97 | -0.04 | -0.02 | 10 | amber | quiet
+  nifty_it | 32257.4492 | -1.25% | -2.10% | -1.26 | -0.86 | -0.23 | 70 | none | quiet
+  dxy | 106.3520 | 0.18% | -0.25% | 1.38 | 0.45 | -0.35 | 99 | amber | quiet
+  eur_usd | 1.0678 | -0.23% | 0.06% | -1.50 | -0.51 | 0.19 | 0 | amber | quiet
+  usd_jpy | 161.7950 | 0.12% | -0.22% | 1.02 | 0.28 | -0.83 | 90 | none | quiet
+  gbp_usd | 1.2751 | -0.37% | -0.08% | -1.63 | -0.95 | 0.62 | 0 | amber | quiet
+  aud_usd | 0.6504 | -0.02% | 1.75% | -0.53 | -0.04 | 0.89 | 3 | amber | quiet
+  usd_cny | 6.7052 | 0.00% | 0.07% | 1.60 | 0.00 | -0.12 | 24 | amber | quiet
+  usd_inr | 92.7483 | 0.40% | 0.80% | 0.91 | 1.18 | 1.11 | 29 | none | quiet
+  eur_inr | 99.1194 | -0.06% | 0.93% | -0.47 | -0.10 | 0.24 | 3 | amber | quiet
+  usd_mxn | 19.9140 | -0.15% | -0.36% | 0.71 | -0.23 | -0.33 | 97 | amber | quiet
+  usd_brl | 5.6582 | 0.32% | -2.13% | -0.44 | 0.38 | -0.34 | 91 | none | quiet
+  ust_2y | 4.8500 | -0.21% | 3.85% | 1.18 | -0.16 | 0.03 | 96 | amber | quiet
+  ust_10y | 5.0200 | 0.00% | 3.72% | 0.90 | 0.00 | 0.22 | 87 | none | quiet
+  ust_30y | 5.4100 | 0.00% | 3.24% | 1.28 | 0.00 | 0.18 | 88 | none | quiet
+  tips_10y_real | 2.8600 | -0.35% | 3.25% | 0.51 | -0.20 | -0.10 | 90 | none | quiet
   sofr | 4.1700 | 0.00% | -0.71% | 1.21 | 0.00 | -0.19 | 98 | amber | quiet
   hy_oas | 3.5800 | 0.28% | -8.44% | -0.78 | 0.11 | -0.43 | 93 | none | quiet
   ig_oas | 0.9700 | 1.04% | -5.83% | -0.11 | 0.48 | 0.21 | 94 | none | quiet
   goi_10y | 7.3900 | 4.67% | 5.27% | 3.07 | n/a | n/a | 95 | none | quiet
   bund_10y | 3.4159 | -1.67% | 12.13% | 2.40 | n/a | n/a | 91 | none | quiet
   india_cpi_yoy | 2.9518 | 14.13% | n/a | n/a | n/a | n/a | n/a | none | quiet
-  wti | 81.0600 | -3.89% | 3.47% | -0.34 | -1.38 | -1.18 | 32 | amber | quiet
-  brent | 88.3700 | -5.89% | 2.54% | -0.65 | -1.97 | -2.06 | 34 | amber | unexplained
-  natgas | 3.1480 | -12.04% | -19.22% | -2.54 | -2.80 | -3.98 | 62 | red | unexplained
-  comex_gold | 3621.3999 | 0.39% | -0.48% | -1.02 | 0.23 | -0.80 | 2 | red | quiet
-  comex_silver | 41.8400 | 2.11% | 1.11% | -0.87 | 0.69 | 1.12 | 2 | red | quiet
-  comex_copper | 5.4710 | 1.53% | 4.76% | 0.27 | 0.71 | 0.99 | 7 | none | quiet
-  wheat | 553.0000 | 1.00% | 1.24% | -0.08 | 0.54 | 0.90 | 19 | none | quiet
-  corn | 447.0000 | 0.96% | 2.11% | 0.97 | 0.72 | 0.71 | 49 | none | quiet
-  soybeans | 1280.5000 | 1.03% | 3.10% | 1.41 | 1.01 | 0.84 | 88 | none | quiet
-  btc_usd | 46891.9609 | -2.27% | 4.73% | -0.32 | -0.53 | -0.82 | 4 | amber | quiet
-  eth_usd | 1510.6300 | -2.23% | 5.25% | 0.25 | -0.55 | -0.98 | 5 | none | quiet
+  wti | 81.2700 | 0.01% | -0.29% | -0.23 | 0.00 | -1.10 | 33 | none | quiet
+  brent | 88.3500 | 0.00% | -1.46% | -0.59 | 0.00 | -2.07 | 33 | none | unexplained
+  natgas | 3.1890 | 0.03% | -11.59% | -2.21 | 0.01 | -3.56 | 67 | amber | unexplained
+  comex_gold | 3633.5000 | -0.02% | -2.71% | -1.04 | -0.01 | -0.37 | 2 | red | quiet
+  comex_silver | 42.2050 | -0.01% | -2.58% | -0.78 | -0.00 | 1.39 | 3 | red | quiet
+  comex_copper | 5.4940 | -0.02% | 1.52% | 0.41 | -0.01 | 1.18 | 9 | none | quiet
+  wheat | 553.5000 | 1.10% | 1.33% | -0.03 | 0.59 | 0.97 | 19 | none | quiet
+  corn | 447.2500 | 1.02% | 2.17% | 1.01 | 0.77 | 0.73 | 49 | none | quiet
+  soybeans | 1284.0000 | 1.30% | 3.38% | 1.67 | 1.28 | 1.06 | 89 | amber | quiet
+  btc_usd | 46966.0508 | 0.16% | 2.76% | -0.21 | 0.05 | -0.93 | 4 | amber | quiet
+  eth_usd | 1525.5000 | 0.98% | 0.71% | 0.52 | 0.25 | -1.13 | 6 | none | quiet
   midcap_largecap_ratio | 2.4075 | 0.17% | -0.11% | -0.29 | n/a | n/a | 34 | none | quiet
-  brent_wti_spread | 7.3100 | -23.54% | -6.76% | -0.88 | n/a | n/a | 70 | none | quiet
-  gold_silver_ratio | 86.5535 | -1.68% | -1.57% | 0.53 | n/a | n/a | 97 | amber | quiet
+  brent_wti_spread | 7.0800 | -0.14% | -13.13% | -0.93 | n/a | n/a | 67 | none | quiet
+  gold_silver_ratio | 86.0917 | -0.01% | -0.13% | 0.35 | n/a | n/a | 96 | amber | quiet
   goi_ust_spread | 2.1500 | -5.29% | -20.96% | n/a | n/a | n/a | n/a | none | quiet
-  ust_2s10s | 0.1600 | -5.88% | 14.29% | -0.95 | n/a | n/a | 2 | amber | quiet
-  dyn_2545_tw | 29.9000 | -0.66% | 2.57% | -0.83 | -0.29 | 3.69 | 2 | amber | unexplained
-  dyn_301077_sz | 19.2700 | -2.38% | -2.43% | -0.77 | -0.87 | -0.78 | 6 | none | quiet
-  dyn_4417_t | 8440.0000 | 0.12% | -0.24% | -0.73 | 0.04 | -0.06 | 88 | none | quiet
+  ust_2s10s | 0.1700 | 6.25% | 0.00% | -0.64 | n/a | n/a | 2 | amber | quiet
+  dyn_2545_tw | 29.9000 | -0.66% | 2.57% | -0.83 | -0.29 | -0.99 | 2 | amber | quiet
+  dyn_301077_sz | 19.2700 | -2.38% | -2.43% | -0.77 | -0.87 | -0.35 | 6 | none | quiet
+  dyn_4417_t | 8420.0000 | -0.12% | -0.47% | -1.25 | -0.04 | -0.19 | 87 | none | quiet
   dyn_adanient_bo | 2256.3999 | -0.36% | -6.82% | -2.15 | -0.22 | -0.43 | 30 | amber | quiet
-  dyn_atherenerg_ns | 2156.5000 | -0.16% | 5.19% | 1.40 | -0.05 | -0.29 | 98 | amber | quiet
-  dyn_bac | 46.9350 | 0.84% | 4.81% | 0.10 | 0.54 | 0.34 | 6 | none | quiet
-  dyn_bajfinance_ns | 1081.8000 | 1.32% | 0.24% | -0.38 | 0.74 | 1.01 | 84 | none | quiet
-  dyn_blln | 92.8950 | -0.83% | -4.35% | -0.84 | -0.15 | -0.67 | 43 | none | quiet
-  dyn_bond | 88.1750 | -0.05% | -0.65% | -0.50 | -0.14 | 0.11 | 13 | none | quiet
-  dyn_cartrade_ns | 2443.0000 | -2.97% | -7.02% | -2.84 | -0.92 | -0.85 | 37 | red | quiet
-  dyn_chkp | 184.2600 | 2.99% | 11.54% | 2.04 | 1.05 | 1.90 | 93 | amber | unexplained
-  dyn_coalindia_ns | 380.8000 | -1.94% | -0.37% | -2.89 | -1.72 | -1.21 | 0 | red | moved
-  dyn_coin | 97.8200 | 0.76% | 13.00% | -0.17 | 0.16 | -0.43 | 4 | amber | quiet
-  dyn_eternal_ns | 410.0500 | 3.04% | 0.76% | 1.20 | 1.58 | 1.45 | 99 | amber | moved
-  dyn_etl_sm_ns | n/a | n/a | n/a | n/a | n/a | n/a | n/a | missing | quiet
-  dyn_glo_pa | 30.6000 | 1.83% | 2.00% | 2.12 | 0.71 | -0.21 | 35 | amber | quiet
-  dyn_havells_ns | 1029.0000 | -1.33% | -5.11% | -2.20 | -0.81 | -0.48 | 3 | amber | quiet
-  dyn_hdb | 28.2486 | -0.06% | -0.81% | -0.53 | -0.03 | -0.36 | 71 | none | quiet
-  dyn_idbi_ns | 72.4100 | -0.01% | -2.56% | -2.32 | -0.01 | -0.11 | 8 | amber | quiet
-  dyn_indianb_ns | 875.0000 | -0.88% | -2.37% | -2.26 | -0.46 | -0.41 | 58 | amber | quiet
-  dyn_indusindbk_bo | 990.6500 | 0.16% | 0.82% | 1.07 | 0.07 | 0.60 | 80 | none | quiet
-  dyn_inoxindia_ns | 2727.6001 | 0.72% | 14.40% | 2.03 | 0.20 | 0.08 | 100 | amber | quiet
-  dyn_jef | 40.5400 | 0.07% | 1.91% | -0.50 | 0.03 | 0.05 | 10 | none | quiet
-  dyn_jiofin_bo | 204.0000 | 1.02% | -3.20% | -1.82 | 0.75 | 0.71 | 0 | amber | quiet
-  dyn_justdial_bo | 676.3000 | 0.27% | -3.93% | -0.81 | 0.15 | 0.33 | 60 | none | quiet
+  dyn_atherenerg_ns | 2156.5000 | -0.16% | 5.19% | 1.40 | -0.05 | -0.28 | 98 | amber | quiet
+  dyn_bac | 46.8850 | 0.73% | 4.70% | 0.06 | 0.47 | -0.20 | 6 | none | quiet
+  dyn_bajfinance_ns | 1081.8000 | 1.32% | 0.24% | -0.38 | 0.74 | 1.06 | 84 | none | quiet
+  dyn_blln | 92.6350 | -1.10% | -4.62% | -0.88 | -0.20 | -0.53 | 43 | none | quiet
+  dyn_bond | 88.2000 | -0.02% | -0.62% | -0.44 | -0.06 | 0.10 | 13 | none | quiet
+  dyn_cartrade_ns | 2443.0000 | -2.97% | -7.02% | -2.84 | -0.92 | -0.86 | 37 | red | quiet
+  dyn_chkp | 185.1200 | 3.47% | 12.06% | 2.17 | 1.22 | 0.11 | 94 | amber | quiet
+  dyn_coalindia_ns | 380.8000 | -1.94% | -0.37% | -2.89 | -1.72 | -1.26 | 0 | red | moved
+  dyn_coin | 98.2200 | 1.17% | 13.46% | -0.11 | 0.25 | 0.42 | 4 | amber | quiet
+  dyn_eternal_ns | 410.0500 | 3.04% | 0.76% | 1.20 | 1.57 | 1.50 | 99 | amber | unexplained
+  dyn_etl_sm_ns | 1175.0000 | n/a | n/a | n/a | n/a | n/a | n/a | none | quiet
+  dyn_glo_pa | 30.6000 | 1.83% | 2.00% | 2.12 | 0.84 | 0.02 | 35 | amber | quiet
+  dyn_havells_ns | 1029.0000 | -1.33% | -5.11% | -2.20 | -0.81 | -0.57 | 3 | amber | quiet
+  dyn_hdb | 28.2200 | -0.16% | -0.91% | -0.62 | -0.09 | -0.74 | 70 | none | quiet
+  dyn_idbi_ns | 72.4100 | -0.01% | -2.56% | -2.32 | -0.01 | -0.13 | 8 | amber | quiet
+  dyn_indianb_ns | 875.0000 | -0.88% | -2.37% | -2.26 | -0.46 | -0.42 | 58 | amber | quiet
+  dyn_indusindbk_bo | 990.6500 | 0.16% | 0.82% | 1.07 | 0.07 | 0.56 | 80 | none | quiet
+  dyn_inoxindia_ns | 2727.6001 | 0.72% | 14.40% | 2.03 | 0.20 | 0.02 | 100 | amber | quiet
+  dyn_jef | 40.7500 | 0.59% | 2.44% | -0.41 | 0.22 | -1.90 | 10 | none | unexplained
+  dyn_jiofin_bo | 204.0000 | 1.02% | -3.20% | -1.82 | 0.75 | 0.66 | 0 | amber | quiet
+  dyn_justdial_bo | 676.3000 | 0.27% | -3.93% | -0.81 | 0.15 | 0.24 | 60 | none | quiet
   dyn_karurvysya_ns | 308.9500 | 0.31% | -4.22% | -1.53 | 0.15 | 0.35 | 48 | none | quiet
-  dyn_kaynes_ns | 2679.6001 | 3.54% | 2.86% | -0.20 | 1.37 | 0.77 | 3 | amber | quiet
-  dyn_lth | 43.6400 | 1.24% | 0.95% | -1.09 | 0.55 | 0.78 | 77 | none | quiet
-  dyn_mu | 769.8700 | -0.52% | -3.98% | 0.65 | -0.08 | -2.70 | 74 | none | unexplained
-  dyn_muthootfin_ns | 2461.2000 | 1.48% | -1.57% | -1.09 | 0.77 | 0.48 | 3 | amber | quiet
-  dyn_nvda | 139.0650 | 3.08% | 12.80% | 0.03 | 0.62 | -0.34 | 5 | amber | quiet
-  dyn_ohi | 48.9600 | 0.83% | 2.64% | 1.63 | 0.61 | -0.63 | 92 | none | quiet
-  dyn_svatantra_ns | n/a | n/a | n/a | n/a | n/a | n/a | n/a | missing | quiet
-  dyn_tataelxsi_ns | 3770.0000 | -0.13% | 3.04% | -0.77 | -0.06 | 0.63 | 33 | none | quiet
+  dyn_kaynes_ns | 2679.6001 | 3.54% | 2.86% | -0.20 | 1.36 | 0.81 | 3 | amber | quiet
+  dyn_lth | 43.6100 | 1.17% | 0.88% | -1.11 | 0.52 | -0.44 | 77 | none | quiet
+  dyn_mu | 770.4100 | -0.45% | -3.91% | 0.66 | -0.07 | -0.33 | 74 | none | quiet
+  dyn_muthootfin_ns | 2461.2000 | 1.48% | -1.57% | -1.09 | 0.77 | 0.49 | 3 | amber | quiet
+  dyn_nvda | 140.7200 | 4.31% | 14.15% | 0.18 | 0.87 | -1.31 | 5 | amber | quiet
+  dyn_ohi | 48.9000 | 0.71% | 2.52% | 1.55 | 0.54 | 0.78 | 92 | none | quiet
+  dyn_svatantra_ns | 112.2200 | n/a | n/a | n/a | n/a | n/a | n/a | none | quiet
+  dyn_tataelxsi_ns | 3770.0000 | -0.13% | 3.04% | -0.77 | -0.06 | 0.56 | 33 | none | quiet
   dyn_tatasteel_bo | 159.3500 | -0.65% | -1.64% | -1.72 | n/a | n/a | 5 | none | quiet
-  dyn_tatatech_ns | 657.0000 | -0.92% | -5.55% | -2.81 | -0.49 | 0.01 | 38 | red | quiet
+  dyn_tatatech_ns | 657.0000 | -0.92% | -5.55% | -2.81 | -0.49 | -0.01 | 38 | red | quiet
   dyn_tech | 72.9900 | 0.00% | 0.25% | 2.50 | 0.00 | -0.02 | 99 | red | quiet
   dyn_techm_ns | 920.9000 | -3.14% | -2.55% | -0.78 | -0.89 | -0.37 | 6 | none | quiet
-  dyn_tgt | 159.4500 | -0.72% | -1.80% | -1.50 | -0.35 | 0.62 | 83 | none | quiet
+  dyn_tgt | 160.3900 | -0.13% | -1.22% | -1.35 | -0.06 | 0.49 | 84 | none | quiet
 
 [2] FLAGS FIRED
-  [RED] natgas (series, COMMODITIES) score=5.54 — 1-session move -12.04% ≥ 5.0%; |z20|=2.54
-  [RED] gold_silver (co-occurrence, CROSS) score=5.02 — same-direction: comex_gold, comex_silver
-  [AMBER] brent (series, COMMODITIES) score=3.65 — 1-session move -5.89% ≥ 1.5%
-  [AMBER] gold_silver_ratio (series, DERIVED) score=3.53 — GSR>85 (extreme high); 1y-pct=97
-  [AMBER] wti (series, COMMODITIES) score=3.34 — 1-session move -3.89% ≥ 1.5%
+  [RED] gold_silver (co-occurrence, CROSS) score=5.04 — same-direction: comex_gold, comex_silver
+  [AMBER] gold_silver_ratio (series, DERIVED) score=3.35 — GSR>85 (extreme high); 1y-pct=96
   [RED] dyn_coalindia_ns (series, EQUITIES) score=2.89 — |z20|=2.89; 1y-pct=0
   [RED] dyn_cartrade_ns (series, EQUITIES) score=2.84 — |z20|=2.84
   [RED] dyn_tatatech_ns (series, EQUITIES) score=2.81 — |z20|=2.81
@@ -125,54 +122,60 @@
   [AMBER] dyn_idbi_ns (series, EQUITIES) score=2.32 — |z20|=2.32
   [AMBER] dax (series, INDICES) score=2.29 — |z20|=2.29
   [AMBER] dyn_indianb_ns (series, EQUITIES) score=2.26 — |z20|=2.26
+  [AMBER] natgas (series, COMMODITIES) score=2.21 — |z20|=2.21
   [AMBER] dyn_havells_ns (series, EQUITIES) score=2.20 — |z20|=2.20; 1y-pct=3
+  [AMBER] dyn_chkp (series, EQUITIES) score=2.17 — |z20|=2.17
   [AMBER] dyn_adanient_bo (series, EQUITIES) score=2.15 — |z20|=2.15
   [AMBER] dyn_glo_pa (series, EQUITIES) score=2.12 — |z20|=2.12
-  [AMBER] dyn_chkp (series, EQUITIES) score=2.04 — |z20|=2.04
   [AMBER] dyn_inoxindia_ns (series, EQUITIES) score=2.03 — |z20|=2.03; 1y-pct=100
   [AMBER] nifty_midcap_100 (series, INDICES) score=1.98 — |z20|=1.98
   [AMBER] nifty_metal (series, INDICES) score=1.97 — |z20|=1.97
   [AMBER] nifty_50 (series, INDICES) score=1.96 — |z20|=1.96
-  [AMBER] vix (series, INDICES) score=1.87 — |z20|=1.87
+  [AMBER] vix (series, INDICES) score=1.93 — |z20|=1.93
   [AMBER] dyn_jiofin_bo (series, EQUITIES) score=1.82 — 1y-pct=0
-  [AMBER] gbp_usd (series, FX) score=1.77 — |z20|=1.77; 1y-pct=0
   [AMBER] india_vix (series, INDICES) score=1.76 — |z20|=1.76
-  [AMBER] eur_usd (series, FX) score=1.62 — |z20|=1.62; 1y-pct=0
+  [AMBER] soybeans (series, COMMODITIES) score=1.67 — |z20|=1.67
+  [AMBER] gbp_usd (series, FX) score=1.63 — |z20|=1.63; 1y-pct=0
+  [AMBER] usd_cny (series, FX) score=1.60 — |z20|=1.60
+  [AMBER] nasdaq_100 (series, INDICES) score=1.57 — |z20|=1.57
   [AMBER] nifty_fmcg (series, INDICES) score=1.55 — |z20|=1.55
   [AMBER] stoxx_50 (series, INDICES) score=1.51 — |z20|=1.51
-  [AMBER] ust_2y (series, RATES) score=1.44 — 1y-pct=96
+  [AMBER] eur_usd (series, FX) score=1.50 — 1y-pct=0
   [AMBER] dyn_atherenerg_ns (series, EQUITIES) score=1.40 — 1y-pct=98
   [AMBER] dxy (series, FX) score=1.38 — 1y-pct=99
   [AMBER] sofr (series, RATES) score=1.21 — 1y-pct=98
   [AMBER] dyn_eternal_ns (series, EQUITIES) score=1.20 — 1y-pct=99
+  [AMBER] ust_2y (series, RATES) score=1.18 — 1y-pct=96
   [AMBER] dyn_muthootfin_ns (series, EQUITIES) score=1.09 — 1y-pct=3
-  [RED] comex_gold (series, COMMODITIES) score=1.02 — 1y-pct=2; co-occur[gold_silver] same-direction (channel VALID)
-  [AMBER] ust_2s10s (series, DERIVED) score=0.95 — 1y-pct=2
+  [RED] comex_gold (series, COMMODITIES) score=1.04 — 1y-pct=2; co-occur[gold_silver] same-direction (channel VALID)
   [AMBER] ftse_100 (series, INDICES) score=0.87 — 1y-pct=96
-  [RED] comex_silver (series, COMMODITIES) score=0.87 — 1y-pct=2; co-occur[gold_silver] same-direction (channel VALID)
   [AMBER] dyn_2545_tw (series, EQUITIES) score=0.83 — 1y-pct=2
+  [RED] comex_silver (series, COMMODITIES) score=0.78 — 1y-pct=3; co-occur[gold_silver] same-direction (channel VALID)
   [AMBER] shanghai_comp (series, INDICES) score=0.78 — 1y-pct=2
-  [AMBER] aud_usd (series, FX) score=0.62 — 1y-pct=3
-  [AMBER] eur_inr (series, FX) score=0.55 — 1y-pct=3
-  [AMBER] usd_mxn (series, FX) score=0.39 — 1y-pct=97
-  [AMBER] btc_usd (series, CRYPTO) score=0.32 — 1y-pct=4
+  [AMBER] usd_mxn (series, FX) score=0.71 — 1y-pct=97
+  [AMBER] ust_2s10s (series, DERIVED) score=0.64 — 1y-pct=2
+  [AMBER] aud_usd (series, FX) score=0.53 — 1y-pct=3
+  [AMBER] eur_inr (series, FX) score=0.47 — 1y-pct=3
+  [AMBER] btc_usd (series, CRYPTO) score=0.21 — 1y-pct=4
   [AMBER] dyn_kaynes_ns (series, EQUITIES) score=0.20 — 1y-pct=3
-  [AMBER] dyn_coin (series, EQUITIES) score=0.17 — 1y-pct=4
-  [AMBER] dyn_nvda (series, EQUITIES) score=0.03 — 1y-pct=5
+  [AMBER] dyn_nvda (series, EQUITIES) score=0.18 — 1y-pct=5
+  [AMBER] dyn_coin (series, EQUITIES) score=0.11 — 1y-pct=4
 
 [2b] SCAN CONTROL & VERIFIED SETUPS
-  FDR (Benjamini-Hochberg q=0.1): 2 of 86 scanned series significant (effective p<=0.0002242540519645786)
+  FDR (Benjamini-Hochberg q=0.1): 1 of 86 scanned series significant (effective p<=0.0003708547938665596)
   No live transmission setups — drivers quiet or targets repriced.
-  Track record: residual_reversion 0.507 (n=1159) · transmission_follow 0.813 (n=1867) · spread_reversion 0.471 (n=17)
+  Track record: residual_reversion 0.509 (n=1159) · transmission_follow 0.804 (n=1962) · spread_reversion 0.444 (n=18)
 
 [3] RELEASE PROXIMITY
   T-0d  NSDL FPI flows — 5-session outflow >$500M sustained
-  T-0d  US PCE — surprise >0.2% vs consensus
-  T-0d  EIA Weekly Petroleum Status — Cushing move >3M bbl vs consensus
-  T-2d  RBI Weekly Statistical Supplement — forex reserves change; liquidity posture
-  T-2d  Kharif sowing data — area vs year-ago >5% (in season, Jun–Sep)
+  T-1d  RBI Weekly Statistical Supplement — forex reserves change; liquidity posture
+  T-1d  Kharif sowing data — area vs year-ago >5% (in season, Jun–Sep)
+  T-1d  CFTC Commitments of Traders — Producer/Merchant vs Money Mgr divergence
+  T-4d  IMD weekly rainfall — cumulative deficit direction; >10% deviation (monsoon season)
   Released in last 24h:
-    NSDL FPI flows (2026-12-22) — https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx
+    NSDL FPI flows (2026-12-23) — https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx
+    US PCE (2026-12-23) — https://www.bea.gov/data/personal-consumption-expenditures-price-index
+    EIA Weekly Petroleum Status (2026-12-23) — https://www.eia.gov/petroleum/supply/weekly/
 
 [4] NEWS — headlines by market (from RSS, last 24h)
   USA:
@@ -180,25 +183,25 @@
     - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy  — Federal Reserve
     - Core inflation accelerated to a three-year high, Fed’s preferred measure shows  — CNBC Economy
     - Japan’s megabanks are betting billions on India’s credit boom  — CNBC Economy
-    - Scams are still big business: How to prevent fraud and put a wall around your assets  — MarketWatch Top
-    - My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?  — MarketWatch Top
-    - ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?  — MarketWatch Top
-    - Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027  — MarketWatch Top
     - As Trump signs farm bill into law, there’s a boost in it for grocery stocks  — MarketWatch Top
-    - How AI helped us plan our 55th anniversary trip to Italy  — MarketWatch Top
+    - U.S. and China extend trade truce by six months as tensions mount over chip-export bill  — MarketWatch Top
+    - ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?  — MarketWatch Top
+    - Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027  — MarketWatch Top
+    - ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?  — MarketWatch Top
+    - Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?  — MarketWatch Top
   India:
+    - US stocks end higher on Nvidia but trade choppy as inflation data spurs caution  — ET Markets
     - Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns  — ET Markets
     - Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know  — ET Markets
     - US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact  — ET Markets
     - India bonds climb as oil slide sparks bargain buying  — ET Markets
-    - US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook  — ET Markets
-    - Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month  — ET Markets
-    - Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details  — Mint Markets
-    - Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?  — Mint Markets
-    - India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains  — Mint Markets
-    - Sebi bars 12 entities, orders deposit of  ₹47.59 crore over unregistered investment advice  — Mint Markets
-    - SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds  ₹47.59 crore  — Mint Markets
-    - Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street’s hedge-fund riches  — Mint Markets
+    - US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy  — ET Markets
+    - Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday  — Mint Markets
+    - MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts  — Mint Markets
+    - Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs  — Mint Markets
+    - Arabica coffee surges amid forecast for dry, hot weather in Brazil  — Mint Markets
+    - US Treasury yields advance as inflation data keeps hike bets intact  — Mint Markets
+    - Wall St rises with Nvidia but trade choppy as inflation data spurs caution  — Mint Markets
     [manual] RBI press: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx
   EU:
     - ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers  — ECB press
@@ -212,12 +215,12 @@
     [manual] PBoC: http://www.pbc.gov.cn/en/3688006/index.html
     [manual] Caixin Global: https://www.caixinglobal.com/
   Commodities:
+    - $320 Billion LNG Investment Boom Revives Oversupply Fears  — OilPrice
+    - LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027  — OilPrice
+    - China Eyes Rare Earth Export Ban as U.S. Chip War Escalates  — OilPrice
+    - China Makes New Inroads Into Central Asia’s Energy and Mining Sectors  — OilPrice
+    - Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge  — OilPrice
     - U.S. Oil Rig Count Continues to Creep Up  — OilPrice
-    - Germany's Chemical Industry Braces for a Tougher 2027  — OilPrice
-    - EIA Shows US Petroleum Inventories Resume Their Climb  — OilPrice
-    - PJM Watchdog Wants Data Center Hookups Stopped Immediately  — OilPrice
-    - Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth  — OilPrice
-    - China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill  — OilPrice
     - EU natural gas storage levels are the lowest since 2012  — EIA Today in Energy
     - Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates  — EIA Today in Energy
 
