@@ -1,9 +1,9 @@
-# Transmission Layer — board brief · 2026-12-25 00:09Z
+# Transmission Layer — board brief · 2026-12-25 01:30Z
 
 data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced (31 suppressed)
 
 ## Regime & assumption health (measured at generation)
-- **Regime: RISK_ON** (score 0.333, 1d in regime; vol-pct 0.267, breadth-off 0.4, Markov P(high-vol) 0.11)
+- **Regime: RISK_ON** (score 0.0, 2d in regime; vol-pct None, breadth-off 0.0, Markov P(high-vol) 0.11)
 - [INVERTED] **safe_haven_gold** — corr20 -0.41, corr60 -0.24, last shift 2026-11-04. Channel: risk-off safe-haven bid: vol up -> gold bid
 - [VALID] **gold_silver_comove** — corr20 0.96, corr60 0.91, last shift 2026-02-05. Channel: monetary metals co-move; ratio extremes are rotations
 - [WEAK] **metal_copper_channel** — corr20 0.56, corr60 0.22, last shift 2026-09-25. Channel: global copper leads Indian metal equities
@@ -18,7 +18,7 @@ data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced 
 - FDR (BH q=0.1): **2 of 88** scanned series survive multiplicity control (effective p ≤ 0.00048302054713555975)
 - No live setups: drivers quiet or targets already repriced.
 - Track record · residual_reversion: hit-rate **0.507** (n=1192) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.809** (n=1970) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · transmission_follow: hit-rate **0.809** (n=1971) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.471** (n=17) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
@@ -74,7 +74,7 @@ data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced 
 - **Mechanism**: nifty_50 ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-01-14 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: dyn_bajfinance_ns (rho 0.669 via nifty_50, z -1.41, reacted); nifty_midcap_100 (rho 0.613 via nifty_50, z -2.68, reacted); dyn_jiofin_bo (rho 0.597 via nifty_50, z -1.81, reacted); nifty_it (rho 0.555 via nifty_50, z -2.15, reacted); nifty_fmcg (rho 0.516 via nifty_50, z -3.55, reacted)
-- Watch next: nikkei_225 (inverse) — not yet - watch; rho -0.528 vs nifty_50, historically leads by 2d
+- Watch next: nikkei_225 (inverse) — not yet - watch; rho -0.534 vs nifty_50, historically leads by 2d
 - Watch next: kospi (inverse) — not yet - watch; rho -0.569 vs nifty_50
 - **India receivers**: dyn_bajfinance_ns (rho 0.669, z -1.41); nifty_midcap_100 (rho 0.613, z -2.68); dyn_jiofin_bo (rho 0.597, z -1.81); nifty_it (rho 0.555, z -2.15)
 - Source: Metal company stocks outperform Nifty on better prospects — BusinessLine Mkts, 2026-12-24. https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece
@@ -95,7 +95,6 @@ data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced 
 - Watch next: hy_oas (co-move) — not yet - watch; rho 0.707 vs vix
 - Source: US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained — Mint Markets, 2026-12-24. https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html
 - Source: Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues — Mint Markets, 2026-12-24. https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-24-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798072657412.html
-- Source: Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues — Mint Markets, 2026-12-23. https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-23-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797986657848.html
 - Historical analogues: 2026-05-04 (d=0.12), 2025-10-23 (d=0.14), 2026-05-20 (d=0.14)
 
 ### [RED 4.76] dyn_glo_pa ↑
@@ -105,8 +104,6 @@ data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced 
 - **India take**: dyn_idbi_ns (rho -0.514 via dyn_glo_pa, z -1.91, reacted)
 - **India receivers**: dyn_idbi_ns (rho -0.514, z -1.91)
 - Source: ‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts — MarketWatch Top, 2026-12-23. https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories
-- Source: Bitcoin could see more pain even after a 65% plunge — ET Markets, 2026-12-23. https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms
-- Source: Bitcoin bears see more pain even after a 65% plunge from peak — ET Markets, 2026-12-23. https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms
 - Historical analogues: 2026-07-10 (d=0.0), 2025-10-16 (d=0.01), 2025-09-04 (d=0.01)
 
 ### [RED 4.5] dyn_tech ↑
@@ -120,12 +117,12 @@ data as of **2026-12-25** · 97 series · 9 red / 34 amber · 8 events surfaced 
 - Historical analogues: 2026-05-22 (d=0.0), 2025-08-12 (d=0.0), 2025-05-19 (d=0.0)
 
 ## Watchlist (below surfacing floor)
-dyn_tatatech_ns ↓ (4.42), dyn_techm_ns ↓ (4.27), dyn_coalindia_ns ↓ (4.17), dyn_chkp ↑ (4.02), commodities · 2 series ↓ (3.67), indices · 3 series ↑ (3.62), nifty_fmcg ↓ (3.55), gold_silver_ratio ↓ (3.05), dyn_eternal_ns ↑ (2.89), dyn_boschltd_ns ↑ (2.79), dyn_motilalofs_bo ↑ (2.75), fx · 3 series ↓ (2.51)
+dyn_tatatech_ns ↓ (4.42), dyn_techm_ns ↓ (4.27), dyn_coalindia_ns ↓ (4.17), dyn_chkp ↑ (4.02), commodities · 2 series ↓ (3.67), indices · 3 series ↑ (3.62), nifty_fmcg ↓ (3.55), gold_silver_ratio ↓ (3.05), dyn_eternal_ns ↑ (2.89), dyn_boschltd_ns ↑ (2.79), dyn_motilalofs_bo ↑ (2.75), fx · 3 series ↓ (2.5)
 
 ## India macro
 - nifty_50: 25263.6504 (1d -1.03%, z20 -2.93, flag red)
 - nifty_midcap_100: 60914.3008 (1d -0.62%, z20 -2.68, flag red)
-- usd_inr: 92.8490 (1d 0.11%, z20 1.28, flag none)
+- usd_inr: 92.8270 (1d -0.02%, z20 1.08, flag none)
 - goi_10y: 7.3900 (1d 4.67%, z20 3.07, flag none)
 - india_cpi_yoy: 2.9518 (1d 14.13%, z20 n/a, flag none)
 - goi_ust_spread: 2.1500 (1d -5.29%, z20 n/a, flag none)
@@ -133,40 +130,40 @@ dyn_tatatech_ns ↓ (4.42), dyn_techm_ns ↓ (4.27), dyn_coalindia_ns ↓ (4.17)
 - Next India prints: NSDL FPI flows T-0d · RBI Weekly Statistical Supplement T-0d · Kharif sowing data T-0d · IMD weekly rainfall T-3d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 73.0 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 70.0 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 69.9 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
-- INDIANB.NS (INDIAN BANK) score 43.9 — "Weak opening seen for Indian stocks ahead of holidays"
-- BAC (Bank of America Corporation) score 36.2 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
-- HDB (HDFC Bank Limited) score 33.6 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
-- TECHM.NS (TECH MAHINDRA LIMITED) score 33.1 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
-- CHKP (Check Point Software Technolog) score 32.8 — "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends -"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 32.8 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
-- IDBI.NS (IDBI BANK LIMITED) score 32.6 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 32.6 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 32.2 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
-- TECH (Bio-Techne Corp) score 32.2 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
-- 301077.SZ (CHINASTARS) score 25.5 — "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China"
-- TGT (Target Corporation) score 24.2 — "500% return in 5 years: BEL bags  ₹1034 crore order in less than 2 weeks- Buy Navratna def"
-- OHI (Omega Healthcare Investors, In) score 22.7 — "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should yo"
-- NVDA (NVIDIA Corporation) score 19.6 — "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart"
-- LTH (Life Time Group Holdings, Inc.) score 17.4 — "Japan’s Nuclear Comeback Is Running Out of Time"
-- BOND (PIMCO Active Bond Exchange-Tra) score 17.4 — "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor d"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 16.4 — "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions"
-- BLLN (BillionToOne, Inc.) score 15.8 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
-- COIN (Coinbase Global, Inc.) score 15.7 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
-- GLO.PA (GL Events) score 10.7 — "SEBI proposes wider automated trading curbs to prevent insider trading"
-- JIOFIN.BO (Jio Financial Services Limited) score 9.3 — "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 8.4 — "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI-cybera"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 8.1 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- COALINDIA.NS (COAL INDIA LTD) score 72.0 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 69.0 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 69.0 — "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks"
+- INDIANB.NS (INDIAN BANK) score 43.4 — "Weak opening seen for Indian stocks ahead of holidays"
+- BAC (Bank of America Corporation) score 35.8 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- HDB (HDFC Bank Limited) score 33.2 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 32.6 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
+- CHKP (Check Point Software Technolog) score 32.4 — "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends -"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 32.3 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- IDBI.NS (IDBI BANK LIMITED) score 32.2 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 32.2 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 31.8 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
+- TECH (Bio-Techne Corp) score 31.8 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
+- 301077.SZ (CHINASTARS) score 25.1 — "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China"
+- TGT (Target Corporation) score 23.9 — "500% return in 5 years: BEL bags  ₹1034 crore order in less than 2 weeks- Buy Navratna def"
+- OHI (Omega Healthcare Investors, In) score 22.4 — "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should yo"
+- NVDA (NVIDIA Corporation) score 19.3 — "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart"
+- BOND (PIMCO Active Bond Exchange-Tra) score 18.2 — "Bonds suddenly look like good protection against an AI selloff"
+- LTH (Life Time Group Holdings, Inc.) score 17.2 — "Japan’s Nuclear Comeback Is Running Out of Time"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 16.2 — "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions"
+- BLLN (BillionToOne, Inc.) score 15.6 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
+- COIN (Coinbase Global, Inc.) score 15.5 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
+- GLO.PA (GL Events) score 10.5 — "SEBI proposes wider automated trading curbs to prevent insider trading"
+- JIOFIN.BO (Jio Financial Services Limited) score 9.2 — "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 8.3 — "Quick Heal, TechD, TAC Infosec to eMudhra - 6 cybersecurity stocks to benefit as AI-cybera"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 8.0 — "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside p"
 - TATASTEEL.BO (TATA STEEL LTD.) score 6.9 — "Can Tata Capital’s diversified book cushion it against headwinds?"
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.6 — "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in "
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.5 — "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in "
 - MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 6.1 — "Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment  ₹1,000"
-- JUSTDIAL.BO (JUST DIAL LTD.) score 5.4 — "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $15"
-- 2545.TW (HUANG HSIANG CONSTRUCTION) score 5.4 — "Nvidia to overhaul compliance, says CEO Jensen Huang"
-- BZ=F (Brent Crude Oil Last Day Finan) score 5.4 — "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 5.1 — "Can Tata Capital’s diversified book cushion it against headwinds?"
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 5.1 — "Can Tata Capital’s diversified book cushion it against headwinds?"
+- JUSTDIAL.BO (JUST DIAL LTD.) score 5.3 — "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $15"
+- 2545.TW (HUANG HSIANG CONSTRUCTION) score 5.3 — "Nvidia to overhaul compliance, says CEO Jensen Huang"
+- BZ=F (Brent Crude Oil Last Day Finan) score 5.3 — "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 5.0 — "Can Tata Capital’s diversified book cushion it against headwinds?"
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 5.0 — "Can Tata Capital’s diversified book cushion it against headwinds?"
 - MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 4.0 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
 - MU (Micron Technology, Inc.) score 3.6 — "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers"
 - JEF (Jefferies Financial Group Inc.) score 2.5 — "Stock to buy: Down 11% in 3 months, AU Small Finance Bank is Jefferies' preferred midcap b"
