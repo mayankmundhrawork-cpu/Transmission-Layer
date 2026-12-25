@@ -37,15 +37,15 @@
   nifty_metal | 11404.3496 | -0.25% | -1.61% | -1.85 | -0.24 | 0.57 | 10 | amber | quiet
   nifty_it | 31527.4492 | -2.55% | -2.27% | -2.15 | -1.71 | -0.85 | 60 | amber | priced
   dxy | 106.0640 | -0.29% | 0.01% | 0.93 | -0.75 | -0.50 | 98 | amber | quiet
-  eur_usd | 1.0716 | 0.39% | -0.14% | -0.94 | 0.87 | -0.10 | 2 | amber | quiet
+  eur_usd | 1.0704 | 0.28% | -0.25% | -1.07 | 0.63 | -0.10 | 2 | amber | quiet
   usd_jpy | 161.8000 | -0.01% | 0.19% | 0.96 | -0.01 | -0.21 | 90 | none | quiet
-  gbp_usd | 1.2792 | 0.32% | -0.01% | -1.13 | 0.85 | -0.50 | 2 | amber | quiet
+  gbp_usd | 1.2796 | 0.36% | 0.03% | -1.09 | 0.94 | -0.50 | 2 | amber | quiet
   aud_usd | 0.6526 | 0.35% | 1.24% | -0.17 | 0.77 | 0.45 | 4 | amber | quiet
-  usd_cny | 6.6702 | -0.52% | -0.52% | -0.58 | -3.95 | 0.11 | 9 | none | moved
+  usd_cny | 6.6713 | -0.51% | -0.51% | -0.52 | -3.82 | 0.11 | 11 | none | moved
   usd_inr | 92.9300 | 0.09% | 0.69% | 1.43 | 0.25 | 0.37 | 31 | none | quiet
   eur_inr | 99.4578 | 0.41% | 0.51% | -0.09 | 0.66 | -0.44 | 4 | amber | quiet
   usd_mxn | 19.8440 | -0.34% | -0.40% | 0.13 | -0.57 | -0.75 | 96 | amber | quiet
-  usd_brl | 5.6474 | 0.04% | -0.29% | -0.42 | 0.05 | -0.40 | 90 | none | quiet
+  usd_brl | 5.6436 | -0.03% | -0.36% | -0.48 | -0.04 | -0.40 | 90 | none | quiet
   ust_2y | 4.8500 | -0.21% | 3.85% | 1.18 | -0.16 | 0.10 | 96 | amber | quiet
   ust_10y | 5.0200 | 0.00% | 3.72% | 0.90 | 0.00 | 0.29 | 87 | none | quiet
   ust_30y | 5.4100 | 0.00% | 3.24% | 1.28 | 0.00 | 0.23 | 88 | none | quiet
@@ -65,8 +65,8 @@
   wheat | 550.7500 | -0.45% | -0.32% | -0.22 | -0.25 | -0.07 | 17 | none | quiet
   corn | 445.7500 | -0.28% | 0.96% | 0.69 | -0.21 | -0.20 | 46 | none | quiet
   soybeans | 1276.0000 | -0.68% | 1.31% | 0.94 | -0.67 | -0.62 | 86 | none | quiet
-  btc_usd | 49421.7617 | 0.48% | 5.05% | 0.60 | 0.13 | 1.27 | 7 | none | quiet
-  eth_usd | 1574.7200 | 0.94% | 0.73% | 1.22 | 0.25 | 0.40 | 8 | none | quiet
+  btc_usd | 49862.3906 | 1.37% | 5.98% | 0.73 | 0.39 | 1.27 | 7 | none | quiet
+  eth_usd | 1588.5200 | 1.83% | 1.61% | 1.39 | 0.48 | 0.40 | 9 | none | quiet
   midcap_largecap_ratio | 2.4112 | 0.41% | -0.43% | -0.02 | n/a | n/a | 35 | none | quiet
   brent_wti_spread | 7.2000 | -23.08% | -11.66% | -0.94 | n/a | n/a | 68 | none | quiet
   gold_silver_ratio | 85.4684 | -2.07% | -0.86% | -0.05 | n/a | n/a | 94 | amber | quiet
@@ -142,9 +142,9 @@
   [AMBER] dyn_atherenerg_ns (series, EQUITIES) score=1.31 — 1y-pct=98
   [AMBER] sofr (series, RATES) score=1.27 — 1y-pct=99
   [AMBER] ust_2y (series, RATES) score=1.18 — 1y-pct=96
-  [AMBER] gbp_usd (series, FX) score=1.13 — 1y-pct=2
   [AMBER] ftse_100 (series, INDICES) score=1.09 — 1y-pct=98
-  [AMBER] eur_usd (series, FX) score=0.94 — 1y-pct=2
+  [AMBER] gbp_usd (series, FX) score=1.09 — 1y-pct=2
+  [AMBER] eur_usd (series, FX) score=1.07 — 1y-pct=2
   [AMBER] dxy (series, FX) score=0.93 — 1y-pct=98
   [AMBER] dyn_eternal_ns (series, EQUITIES) score=0.89 — 1y-pct=97
   [RED] comex_gold (series, COMMODITIES) score=0.84 — 1y-pct=4; co-occur[gold_silver] same-direction (channel VALID)
@@ -179,12 +179,12 @@
     - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy  — Federal Reserve
     - From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026  — CNBC Economy
     - Core inflation accelerated to a three-year high, Fed’s preferred measure shows  — CNBC Economy
+    - ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?  — MarketWatch Top
+    - My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?  — MarketWatch Top
+    - I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?  — MarketWatch Top
     - Is it fair to ask a family member for a loan right before Christmas?  — MarketWatch Top
     - ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?  — MarketWatch Top
-    - I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?  — MarketWatch Top
     - The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart  — MarketWatch Top
-    - Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate  — MarketWatch Top
-    - An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’  — MarketWatch Top
   India:
     - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%  — ET Markets
     - Budget 2027: 10 expectations for the Indian economy and capital markets  — ET Markets
@@ -209,8 +209,8 @@
     [manual] PBoC: http://www.pbc.gov.cn/en/3688006/index.html
     [manual] Caixin Global: https://www.caixinglobal.com/
   Commodities:
-    - Japan’s Nuclear Comeback Is Running Out of Time  — OilPrice
-    - These Zombie Energy Projects Are Rising From the Dead  — OilPrice
+    - World’s Largest Wind Farm Begins Operations in North Sea  — OilPrice
+    - Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?  — OilPrice
     - EU natural gas storage levels are the lowest since 2012  — EIA Today in Energy
     - Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates  — EIA Today in Energy
 

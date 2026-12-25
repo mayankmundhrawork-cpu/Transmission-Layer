@@ -1,4 +1,4 @@
-# Transmission Layer — board brief · 2026-12-25 18:41Z
+# Transmission Layer — board brief · 2026-12-25 23:55Z
 
 data as of **2026-12-25** · 97 series · 10 red / 34 amber · 8 events surfaced (32 suppressed)
 
@@ -23,15 +23,6 @@ data as of **2026-12-25** · 97 series · 10 red / 34 amber · 8 events surfaced
 
 ## Events (ranked)
 
-### [RED 8.03] natgas ↓
-- natgas [COMMODITIES]: last 3.12, z20 -3.03, zc -2.94, resid-z -3.49 [unexplained], 1d -11.91%, 1-session move -11.91% ≥ 5.0%; |z20|=3.03
-- **Mechanism**: natgas ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
-- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: No exposed Indian receivers above the correlation floor.
-- Source: $320 Billion LNG Investment Boom Revives Oversupply Fears — OilPrice, 2026-12-23. https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html
-- Source: LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027 — OilPrice, 2026-12-23. https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html
-- Historical analogues: 2026-05-22 (d=0.0), 2025-10-23 (d=0.01), 2025-05-14 (d=0.02)
-
 ### [RED 6.34] cross-asset · 4 series ↓
 - nifty_midcap_100 [INDICES]: last 60914.30, z20 -2.68, zc -0.88, resid-z 0.28 [quiet], 1d -0.62%, |z20|=2.68
 - nifty_metal [INDICES]: last 11404.35, z20 -1.85, zc -0.24, resid-z 0.57 [quiet], 1d -0.25%, |z20|=1.85
@@ -48,6 +39,13 @@ data as of **2026-12-25** · 97 series · 10 red / 34 amber · 8 events surfaced
 - Source: Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment  ₹1,000; check rating, maturity — Mint Markets, 2026-12-24. https://www.livemint.com/market/stock-market-news/muthoot-fincorp-bond-issue-get-fixed-return-of-9-10-annually-minimum-investment-rs-1-000-check-rating-maturity-11798095411918.html
 - Historical analogues: 2025-12-23 (d=0.53), 2025-12-31 (d=0.69), 2025-07-02 (d=0.77)
 
+### [RED 6.03] natgas ↓
+- natgas [COMMODITIES]: last 3.12, z20 -3.03, zc -2.94, resid-z -3.49 [unexplained], 1d -11.91%, 1-session move -11.91% ≥ 5.0%; |z20|=3.03
+- **Mechanism**: natgas ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
+- **Gap**: Unassessed (LLM off) — laggard list above is the live math.
+- **India take**: No exposed Indian receivers above the correlation floor.
+- Historical analogues: 2026-05-22 (d=0.0), 2025-10-23 (d=0.01), 2025-05-14 (d=0.02)
+
 ### [AMBER 5.8] brent ↓
 - brent [COMMODITIES]: last 87.73, z20 -0.80, zc -1.05, resid-z -1.20 [quiet], 1d -3.22%, 1-session move -3.22% ≥ 1.5%
 - **Mechanism**: brent ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
@@ -55,9 +53,9 @@ data as of **2026-12-25** · 97 series · 10 red / 34 amber · 8 events surfaced
 - **India take**: dyn_jiofin_bo (rho -0.447 via brent, z -1.81, reacted)
 - Watch next: wti (co-move) — not yet - watch; rho 0.758 vs brent, historically leads by 5d
 - **India receivers**: dyn_jiofin_bo (rho -0.447, z -1.81)
+- Source: Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader? — OilPrice, 2026-12-25. https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html
 - Source: Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns — Mint Markets, 2026-12-25. https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html
 - Source: India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC — BusinessLine Mkts, 2026-12-25. https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece
-- Source: Oil industry seeks removal of windfall tax on fuel exports — BusinessLine Mkts, 2026-12-25. https://www.thehindubusinessline.com/markets/commodities/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71855657.ece
 - Historical analogues: 2026-05-22 (d=0.0), 2025-08-14 (d=0.02), 2025-04-16 (d=0.04)
 
 ### [RED 4.98] dyn_cartrade_ns ↓
@@ -132,45 +130,45 @@ dyn_301077_sz ↓ (4.48), dyn_tatatech_ns ↓ (4.42), dyn_coalindia_ns ↓ (4.17
 - Next India prints: NSDL FPI flows T-0d · RBI Weekly Statistical Supplement T-0d · Kharif sowing data T-0d · IMD weekly rainfall T-3d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 71.5 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 68.1 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 68.0 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- INDIANB.NS (INDIAN BANK) score 44.4 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- CHKP (Check Point Software Technolog) score 35.1 — "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you ow"
-- BAC (Bank of America Corporation) score 35.0 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- HDB (HDFC Bank Limited) score 32.8 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 32.1 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- IDBI.NS (IDBI BANK LIMITED) score 32.0 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 32.0 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
-- TECHM.NS (TECH MAHINDRA LIMITED) score 31.5 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 30.8 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
-- TECH (Bio-Techne Corp) score 30.8 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
-- TGT (Target Corporation) score 25.0 — "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% ret"
-- 301077.SZ (CHINASTARS) score 23.2 — "China's yuan weakens as US chip curbs threaten renewed trade tensions"
-- OHI (Omega Healthcare Investors, In) score 20.9 — "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall o"
-- NVDA (NVIDIA Corporation) score 17.4 — "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes "
-- BOND (PIMCO Active Bond Exchange-Tra) score 16.3 — "Corporate bond issuances may not be met with adequate demand"
-- LTH (Life Time Group Holdings, Inc.) score 14.6 — "Japan’s Nuclear Comeback Is Running Out of Time"
-- COIN (Coinbase Global, Inc.) score 14.0 — "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 13.7 — "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions"
-- BLLN (BillionToOne, Inc.) score 13.2 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 10.7 — "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027"
-- GLO.PA (GL Events) score 8.9 — "SEBI proposes wider automated trading curbs to prevent insider trading"
-- JIOFIN.BO (Jio Financial Services Limited) score 8.7 — "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 7.7 — "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almos"
-- TATASTEEL.BO (TATA STEEL LTD.) score 6.7 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.5 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 6.1 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
-- BZ=F (Brent Crude Oil Last Day Finan) score 5.4 — "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 5.2 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 5.2 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
-- JUSTDIAL.BO (JUST DIAL LTD.) score 4.5 — "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $15"
-- 2545.TW (HUANG HSIANG CONSTRUCTION) score 4.5 — "Nvidia to overhaul compliance, says CEO Jensen Huang"
-- MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 3.4 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
-- JEF (Jefferies Financial Group Inc.) score 3.1 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
-- MU (Micron Technology, Inc.) score 3.0 — "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers"
-- ETERNAL.NS (ETERNAL LIMITED) score 2.7 — "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almos"
-- BOSCHLTD.NS (BOSCH LIMITED) score 2.0 — "Bosch among 3 stocks closed crossing above VWAP. Do you own any?"
+- COALINDIA.NS (COAL INDIA LTD) score 68.0 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 64.7 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 64.7 — "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watc"
+- INDIANB.NS (INDIAN BANK) score 43.2 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- BAC (Bank of America Corporation) score 34.3 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- CHKP (Check Point Software Technolog) score 33.4 — "Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you ow"
+- HDB (HDFC Bank Limited) score 32.2 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 31.6 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- IDBI.NS (IDBI BANK LIMITED) score 31.4 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 31.4 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 29.9 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 29.2 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
+- TECH (Bio-Techne Corp) score 29.2 — "456% return in 1 year: Sterlite Tech bags  ₹906 cr hyperscaler order - Will optical fibre "
+- TGT (Target Corporation) score 23.7 — "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% ret"
+- 301077.SZ (CHINASTARS) score 22.0 — "China's yuan weakens as US chip curbs threaten renewed trade tensions"
+- OHI (Omega Healthcare Investors, In) score 19.9 — "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall o"
+- NVDA (NVIDIA Corporation) score 16.5 — "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes "
+- BOND (PIMCO Active Bond Exchange-Tra) score 15.5 — "Corporate bond issuances may not be met with adequate demand"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 14.0 — "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?"
+- LTH (Life Time Group Holdings, Inc.) score 13.8 — "Japan’s Nuclear Comeback Is Running Out of Time"
+- COIN (Coinbase Global, Inc.) score 13.3 — "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama"
+- BLLN (BillionToOne, Inc.) score 12.6 — "Carlyle-backed Quest Global files for $1.2 billion IPO"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 10.2 — "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027"
+- GLO.PA (GL Events) score 8.5 — "SEBI proposes wider automated trading curbs to prevent insider trading"
+- JIOFIN.BO (Jio Financial Services Limited) score 8.3 — "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 7.4 — "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almos"
+- TATASTEEL.BO (TATA STEEL LTD.) score 6.4 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.2 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 5.8 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
+- BZ=F (Brent Crude Oil Last Day Finan) score 5.1 — "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 4.9 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 4.9 — "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and "
+- JUSTDIAL.BO (JUST DIAL LTD.) score 4.3 — "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $15"
+- 2545.TW (HUANG HSIANG CONSTRUCTION) score 4.3 — "Nvidia to overhaul compliance, says CEO Jensen Huang"
+- MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 3.2 — "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks"
+- JEF (Jefferies Financial Group Inc.) score 2.9 — "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; c"
+- MU (Micron Technology, Inc.) score 2.9 — "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers"
+- ETERNAL.NS (ETERNAL LIMITED) score 2.6 — "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almos"
+- BOSCHLTD.NS (BOSCH LIMITED) score 1.9 — "Bosch among 3 stocks closed crossing above VWAP. Do you own any?"
 - KAYNES.NS (KAYNES TECHNOLOGY IND LTD) score 0.0 — "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight "
 
 ---
