@@ -31,11 +31,11 @@
   taiwan_weighted | 38078.3789 | 2.17% | -0.49% | -0.55 | 0.80 | 1.30 | 37 | none | quiet
   asx_200 | 9026.9004 | 0.65% | 3.47% | 0.58 | 0.82 | 0.63 | 82 | none | quiet
   bovespa | 166430.4062 | 0.29% | 1.72% | -0.50 | 0.20 | 0.38 | 14 | none | quiet
-  nifty_50 | 25263.6504 | -1.03% | -1.55% | -2.93 | -1.51 | -1.67 | 71 | red | unexplained
+  nifty_50 | 25263.3496 | -1.03% | -1.55% | -2.93 | -1.51 | -1.67 | 71 | red | unexplained
   nifty_midcap_100 | 60914.3008 | -0.62% | -1.97% | -2.68 | -0.88 | 0.28 | 52 | red | quiet
   nifty_fmcg | 47597.0000 | -2.04% | -2.63% | -3.55 | -2.51 | -1.32 | 28 | red | moved
   nifty_metal | 11404.3496 | -0.25% | -1.61% | -1.85 | -0.24 | 0.57 | 10 | amber | quiet
-  nifty_it | 31527.4492 | -2.55% | -2.27% | -2.15 | -1.71 | -0.86 | 60 | amber | priced
+  nifty_it | 31527.4492 | -2.55% | -2.27% | -2.15 | -1.71 | -0.85 | 60 | amber | priced
   dxy | 106.0640 | -0.29% | 0.01% | 0.93 | -0.75 | -0.50 | 98 | amber | quiet
   eur_usd | 1.0716 | 0.39% | -0.14% | -0.94 | 0.87 | -0.10 | 2 | amber | quiet
   usd_jpy | 161.8000 | -0.01% | 0.19% | 0.96 | -0.01 | -0.21 | 90 | none | quiet
@@ -44,8 +44,8 @@
   usd_cny | 6.6702 | -0.52% | -0.52% | -0.58 | -3.95 | 0.11 | 9 | none | moved
   usd_inr | 92.9300 | 0.09% | 0.69% | 1.43 | 0.25 | 0.37 | 31 | none | quiet
   eur_inr | 99.4578 | 0.41% | 0.51% | -0.09 | 0.66 | -0.44 | 4 | amber | quiet
-  usd_mxn | 19.8480 | -0.32% | -0.38% | 0.16 | -0.54 | -0.75 | 96 | amber | quiet
-  usd_brl | 5.6420 | -0.06% | -0.38% | -0.50 | -0.08 | -0.40 | 90 | none | quiet
+  usd_mxn | 19.8440 | -0.34% | -0.40% | 0.13 | -0.57 | -0.75 | 96 | amber | quiet
+  usd_brl | 5.6474 | 0.04% | -0.29% | -0.42 | 0.05 | -0.40 | 90 | none | quiet
   ust_2y | 4.8500 | -0.21% | 3.85% | 1.18 | -0.16 | 0.10 | 96 | amber | quiet
   ust_10y | 5.0200 | 0.00% | 3.72% | 0.90 | 0.00 | 0.29 | 87 | none | quiet
   ust_30y | 5.4100 | 0.00% | 3.24% | 1.28 | 0.00 | 0.23 | 88 | none | quiet
@@ -65,9 +65,9 @@
   wheat | 550.7500 | -0.45% | -0.32% | -0.22 | -0.25 | -0.07 | 17 | none | quiet
   corn | 445.7500 | -0.28% | 0.96% | 0.69 | -0.21 | -0.20 | 46 | none | quiet
   soybeans | 1276.0000 | -0.68% | 1.31% | 0.94 | -0.67 | -0.62 | 86 | none | quiet
-  btc_usd | 50221.2109 | 2.10% | 6.75% | 0.83 | 0.59 | 1.27 | 7 | none | quiet
-  eth_usd | 1604.0500 | 2.82% | 2.60% | 1.58 | 0.74 | 0.40 | 9 | amber | quiet
-  midcap_largecap_ratio | 2.4111 | 0.41% | -0.43% | -0.02 | n/a | n/a | 35 | none | quiet
+  btc_usd | 49421.7617 | 0.48% | 5.05% | 0.60 | 0.13 | 1.27 | 7 | none | quiet
+  eth_usd | 1574.7200 | 0.94% | 0.73% | 1.22 | 0.25 | 0.40 | 8 | none | quiet
+  midcap_largecap_ratio | 2.4112 | 0.41% | -0.43% | -0.02 | n/a | n/a | 35 | none | quiet
   brent_wti_spread | 7.2000 | -23.08% | -11.66% | -0.94 | n/a | n/a | 68 | none | quiet
   gold_silver_ratio | 85.4684 | -2.07% | -0.86% | -0.05 | n/a | n/a | 94 | amber | quiet
   goi_ust_spread | 2.1500 | -5.29% | -20.96% | n/a | n/a | n/a | n/a | none | quiet
@@ -75,7 +75,7 @@
   dyn_2545_tw | 30.3000 | 0.33% | 2.36% | -0.15 | 0.21 | -1.03 | 4 | amber | quiet
   dyn_301077_sz | 18.4700 | -3.95% | -6.34% | -2.48 | -1.53 | -0.34 | 2 | amber | moved
   dyn_4417_t | 8450.0000 | 0.00% | 0.48% | -0.33 | 0.00 | -0.19 | 87 | none | quiet
-  dyn_adanient_bo | 2290.0000 | 1.24% | -4.70% | -1.61 | 0.80 | 1.07 | 34 | none | quiet
+  dyn_adanient_bo | 2290.0000 | 1.24% | -4.70% | -1.61 | 0.80 | 1.08 | 34 | none | quiet
   dyn_atherenerg_ns | 2160.0000 | 0.00% | -0.69% | 1.31 | 0.00 | 0.27 | 98 | amber | quiet
   dyn_bac | 47.4050 | 1.10% | 2.81% | 0.49 | 0.73 | -0.30 | 10 | none | quiet
   dyn_bajfinance_ns | 1070.3000 | -1.54% | -0.21% | -1.41 | -0.86 | 0.23 | 80 | none | quiet
@@ -109,7 +109,7 @@
   dyn_tatasteel_bo | 158.1500 | -0.75% | -2.29% | -2.48 | n/a | n/a | 0 | none | quiet
   dyn_tatatech_ns | 654.8000 | -0.33% | -4.51% | -2.42 | -0.18 | 0.45 | 37 | amber | quiet
   dyn_tech | 72.9900 | 0.00% | 0.25% | 2.50 | 0.00 | -0.02 | 99 | red | quiet
-  dyn_techm_ns | 892.5000 | -3.42% | -4.19% | -2.27 | -0.96 | -0.74 | 3 | amber | quiet
+  dyn_techm_ns | 892.5000 | -3.42% | -4.19% | -2.27 | -0.97 | -0.74 | 3 | amber | quiet
   dyn_tgt | 158.7150 | -1.04% | -2.74% | -1.49 | -0.52 | 0.49 | 81 | none | quiet
 
 [2] FLAGS FIRED
@@ -139,7 +139,6 @@
   [AMBER] stoxx_50 (series, INDICES) score=1.68 — |z20|=1.68
   [AMBER] nasdaq_100 (series, INDICES) score=1.62 — |z20|=1.62
   [AMBER] dyn_inoxindia_ns (series, EQUITIES) score=1.60 — 1y-pct=99
-  [AMBER] eth_usd (series, CRYPTO) score=1.58 — |z20|=1.58
   [AMBER] dyn_atherenerg_ns (series, EQUITIES) score=1.31 — 1y-pct=98
   [AMBER] sofr (series, RATES) score=1.27 — 1y-pct=99
   [AMBER] ust_2y (series, RATES) score=1.18 — 1y-pct=96
@@ -155,8 +154,8 @@
   [AMBER] ust_2s10s (series, DERIVED) score=0.64 — 1y-pct=2
   [RED] comex_silver (series, COMMODITIES) score=0.43 — 1y-pct=4; co-occur[gold_silver] same-direction (channel VALID)
   [AMBER] aud_usd (series, FX) score=0.17 — 1y-pct=4
-  [AMBER] usd_mxn (series, FX) score=0.16 — 1y-pct=96
   [AMBER] dyn_2545_tw (series, EQUITIES) score=0.15 — 1y-pct=4
+  [AMBER] usd_mxn (series, FX) score=0.13 — 1y-pct=96
   [AMBER] eur_inr (series, FX) score=0.09 — 1y-pct=4
   [AMBER] dyn_kaynes_ns (series, EQUITIES) score=0.01 — 1y-pct=3
 
@@ -180,12 +179,12 @@
     - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy  — Federal Reserve
     - From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026  — CNBC Economy
     - Core inflation accelerated to a three-year high, Fed’s preferred measure shows  — CNBC Economy
-    - Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate  — MarketWatch Top
-    - I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?  — MarketWatch Top
+    - Is it fair to ask a family member for a loan right before Christmas?  — MarketWatch Top
     - ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?  — MarketWatch Top
+    - I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?  — MarketWatch Top
+    - The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart  — MarketWatch Top
+    - Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate  — MarketWatch Top
     - An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’  — MarketWatch Top
-    - Is the stock market open on Christmas? Will the post office deliver mail?  — MarketWatch Top
-    - I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?  — MarketWatch Top
   India:
     - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%  — ET Markets
     - Budget 2027: 10 expectations for the Indian economy and capital markets  — ET Markets
@@ -193,12 +192,12 @@
     - Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details  — ET Markets
     - Japan's Nikkei falls as tech stocks mirror Wall Street losses  — ET Markets
     - Rupee likely to hover near 92-94/$ as dollar stays firm: UBI  — ET Markets
-    - KKR-backed Vertis InvIT files draft papers for public offer  — Mint Markets
-    - Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price  — Mint Markets
-    - Mint Explainer | Inside CBI’s investigation involving a Sebi official  — Mint Markets
-    - Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns  — Mint Markets
-    - Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?  — Mint Markets
-    - Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels  — Mint Markets
+    - RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price  — Mint Markets
+    - Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns  — Mint Markets
+    - AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign  — Mint Markets
+    - Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list  — Mint Markets
+    - Ashish Kacholia portfolio shares: Ace investor adds these 4 new stocks in 2026 - Do you own? Check returns  — Mint Markets
+    - Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday  — Mint Markets
     [manual] RBI press: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx
   EU:
     - Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung  — ECB press
@@ -212,8 +211,6 @@
   Commodities:
     - Japan’s Nuclear Comeback Is Running Out of Time  — OilPrice
     - These Zombie Energy Projects Are Rising From the Dead  — OilPrice
-    - Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions  — OilPrice
-    - Oil Gives Back War Premium After Tanker Attacks Spark Rally  — OilPrice
     - EU natural gas storage levels are the lowest since 2012  — EIA Today in Energy
     - Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates  — EIA Today in Energy
 
