@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-31T12:13:19.799297Z",
+  "fetched_at": "2026-12-31T19:48:23.503091Z",
   "registry_series": 97,
   "tails": 81,
   "backfills": 1,
-  "live_updates": 70,
+  "live_updates": 71,
   "deferred_backfills": [],
   "legacy_columns": [
     "dyn_googl",
@@ -93,33 +93,33 @@
   "series": {
     "sp500": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 7331.52001953125,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 7244.5498046875,
       "corrections": [],
       "live": true
     },
     "nasdaq_100": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 27551.94921875,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 27166.625,
       "corrections": [],
       "live": true
     },
     "dow_jones": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 49962.94921875,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 49414.91015625,
       "corrections": [],
       "live": true
     },
     "russell_2000": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 2645.5029296875,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 2609.842041015625,
       "corrections": [],
       "live": true
     },
@@ -127,7 +127,7 @@
       "status": "OK",
       "rows": 505,
       "last_date": "2026-12-31",
-      "last_value": 17.860000610351562,
+      "last_value": 18.5,
       "corrections": [],
       "live": true
     },
@@ -143,7 +143,7 @@
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 10956.0498046875,
+      "last_value": 10954.150390625,
       "corrections": [],
       "live": true
     },
@@ -159,7 +159,7 @@
       "status": "OK",
       "rows": 512,
       "last_date": "2026-12-31",
-      "last_value": 8360.4599609375,
+      "last_value": 8377.919921875,
       "corrections": [],
       "live": true
     },
@@ -167,8 +167,9 @@
       "status": "OK",
       "rows": 502,
       "last_date": "2026-12-31",
-      "last_value": 6311.31982421875,
-      "corrections": []
+      "last_value": 6300.81005859375,
+      "corrections": [],
+      "live": true
     },
     "nikkei_225": {
       "status": "OK",
@@ -270,7 +271,7 @@
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 107.05699920654297,
+      "last_value": 107.44599914550781,
       "corrections": [],
       "live": true
     },
@@ -278,7 +279,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 1.0586491823196411,
+      "last_value": 1.0546298027038574,
       "corrections": [],
       "live": true
     },
@@ -286,7 +287,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 162.55999755859375,
+      "last_value": 162.9250030517578,
       "corrections": [],
       "live": true
     },
@@ -294,7 +295,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 1.2709063291549683,
+      "last_value": 1.2672826051712036,
       "corrections": [],
       "live": true
     },
@@ -302,7 +303,7 @@
       "status": "OK",
       "rows": 521,
       "last_date": "2026-12-31",
-      "last_value": 0.6490556597709656,
+      "last_value": 0.6477522850036621,
       "corrections": [],
       "live": true
     },
@@ -310,7 +311,7 @@
       "status": "OK",
       "rows": 520,
       "last_date": "2026-12-31",
-      "last_value": 6.652699947357178,
+      "last_value": 6.654300212860107,
       "corrections": [],
       "live": true
     },
@@ -318,7 +319,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 93.45999908447266,
+      "last_value": 93.58000183105469,
       "corrections": [],
       "live": true
     },
@@ -326,7 +327,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 99.02400207519531,
+      "last_value": 98.94940185546875,
       "corrections": [],
       "live": true
     },
@@ -334,7 +335,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 20.047000885009766,
+      "last_value": 20.030799865722656,
       "corrections": [],
       "live": true
     },
@@ -342,7 +343,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2026-12-31",
-      "last_value": 5.705399990081787,
+      "last_value": 5.716400146484375,
       "corrections": [],
       "live": true
     },
@@ -350,49 +351,49 @@
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 81.05999755859375,
+      "last_value": 80.9800033569336,
       "corrections": []
     },
     "brent": {
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 89.41999816894531,
+      "last_value": 90.25,
       "corrections": []
     },
     "natgas": {
       "status": "OK",
       "rows": 506,
       "last_date": "2026-12-31",
-      "last_value": 2.7230000495910645,
+      "last_value": 2.684999942779541,
       "corrections": []
     },
     "comex_gold": {
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 3563.60009765625,
+      "last_value": 3590.300048828125,
       "corrections": []
     },
     "comex_silver": {
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 42.21500015258789,
+      "last_value": 42.650001525878906,
       "corrections": []
     },
     "comex_copper": {
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 6.004499912261963,
+      "last_value": 6.035999774932861,
       "corrections": []
     },
     "wheat": {
       "status": "OK",
       "rows": 503,
       "last_date": "2026-12-31",
-      "last_value": 549.5,
+      "last_value": 547.75,
       "corrections": []
     },
     "corn": {
@@ -406,14 +407,14 @@
       "status": "OK",
       "rows": 503,
       "last_date": "2026-12-31",
-      "last_value": 1270.5,
+      "last_value": 1270.25,
       "corrections": []
     },
     "btc_usd": {
       "status": "OK",
       "rows": 547,
       "last_date": "2026-12-31",
-      "last_value": 50926.37890625,
+      "last_value": 49242.55859375,
       "corrections": [],
       "live": true
     },
@@ -421,7 +422,7 @@
       "status": "OK",
       "rows": 547,
       "last_date": "2026-12-31",
-      "last_value": 1636.760009765625,
+      "last_value": 1586.6400146484375,
       "corrections": [],
       "live": true
     },
@@ -467,9 +468,9 @@
     },
     "dyn_bac": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 46.63999938964844,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 46.40010070800781,
       "corrections": [],
       "live": true
     },
@@ -483,17 +484,17 @@
     },
     "dyn_blln": {
       "status": "OK",
-      "rows": 288,
-      "last_date": "2026-12-30",
-      "last_value": 89.1500015258789,
+      "rows": 289,
+      "last_date": "2026-12-31",
+      "last_value": 87.9000015258789,
       "corrections": [],
       "live": true
     },
     "dyn_bond": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 88.05000305175781,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 86.80000305175781,
       "corrections": [],
       "live": true
     },
@@ -507,9 +508,9 @@
     },
     "dyn_chkp": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 195.92999267578125,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 191.5399932861328,
       "corrections": [],
       "live": true
     },
@@ -523,9 +524,9 @@
     },
     "dyn_coin": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 93.30000305175781,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 93.75,
       "corrections": [],
       "live": true
     },
@@ -549,7 +550,7 @@
       "status": "OK",
       "rows": 512,
       "last_date": "2026-12-31",
-      "last_value": 30.850000381469727,
+      "last_value": 31.0,
       "corrections": [],
       "live": true
     },
@@ -563,9 +564,9 @@
     },
     "dyn_hdb": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 27.280000686645508,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 27.690000534057617,
       "corrections": [],
       "live": true
     },
@@ -627,9 +628,9 @@
     },
     "dyn_lth": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 43.56999969482422,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 42.77000045776367,
       "corrections": [],
       "live": true
     },
@@ -651,25 +652,25 @@
     },
     "dyn_nvda": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 136.5749969482422,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 134.22999572753906,
       "corrections": [],
       "live": true
     },
     "dyn_ohi": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 47.790000915527344,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 47.349998474121094,
       "corrections": [],
       "live": true
     },
     "dyn_rc": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 4.525000095367432,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 4.129000186920166,
       "corrections": [],
       "live": true
     },
@@ -704,9 +705,9 @@
     },
     "dyn_tgt": {
       "status": "OK",
-      "rows": 501,
-      "last_date": "2026-12-30",
-      "last_value": 158.3800048828125,
+      "rows": 502,
+      "last_date": "2026-12-31",
+      "last_value": 156.11500549316406,
       "corrections": [],
       "live": true
     },
@@ -727,8 +728,8 @@
     },
     "dyn_tatasteel_bo": {
       "status": "STALE",
-      "rows": 25,
-      "last_date": "2026-12-30"
+      "rows": 26,
+      "last_date": "2026-12-31"
     },
     "ust_2y": {
       "status": "OK",
@@ -760,22 +761,22 @@
     },
     "sofr": {
       "status": "OK",
-      "rows": 497,
-      "last_date": "2026-12-29",
-      "last_value": 4.21,
+      "rows": 498,
+      "last_date": "2026-12-30",
+      "last_value": 4.2,
       "corrections": []
     },
     "hy_oas": {
       "status": "OK",
-      "rows": 522,
-      "last_date": "2026-12-29",
-      "last_value": 3.51,
+      "rows": 523,
+      "last_date": "2026-12-30",
+      "last_value": 3.56,
       "corrections": []
     },
     "ig_oas": {
       "status": "OK",
-      "rows": 522,
-      "last_date": "2026-12-29",
+      "rows": 523,
+      "last_date": "2026-12-30",
       "last_value": 0.96,
       "corrections": []
     },
@@ -811,14 +812,14 @@
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 8.360000610351562,
+      "last_value": 9.269996643066406,
       "corrections": []
     },
     "gold_silver_ratio": {
       "status": "OK",
       "rows": 507,
       "last_date": "2026-12-31",
-      "last_value": 84.41549413183627,
+      "last_value": 84.1805374063029,
       "corrections": []
     },
     "goi_ust_spread": {
