@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2027-01-01T12:42:27.361630Z",
+  "fetched_at": "2027-01-01T21:18:55.149939Z",
   "registry_series": 97,
-  "tails": 80,
-  "backfills": 2,
+  "tails": 81,
+  "backfills": 1,
   "live_updates": 69,
   "deferred_backfills": [],
   "legacy_columns": [
@@ -310,7 +310,7 @@
       "status": "OK",
       "rows": 520,
       "last_date": "2027-01-01",
-      "last_value": 6.664999961853027,
+      "last_value": 6.654300212860107,
       "corrections": [],
       "live": true
     },
@@ -413,7 +413,7 @@
       "status": "OK",
       "rows": 547,
       "last_date": "2027-01-01",
-      "last_value": 49377.6484375,
+      "last_value": 47980.578125,
       "corrections": [],
       "live": true
     },
@@ -421,7 +421,7 @@
       "status": "OK",
       "rows": 547,
       "last_date": "2027-01-01",
-      "last_value": 1614.6800537109375,
+      "last_value": 1572.06005859375,
       "corrections": [],
       "live": true
     },
@@ -665,6 +665,24 @@
       "corrections": [],
       "live": true
     },
+    "dyn_rvnl": {
+      "status": "OK",
+      "rows": 427,
+      "last_date": "2026-12-31",
+      "last_value": 13.744999885559082,
+      "corrections": [
+        {
+          "date": "2026-07-02",
+          "original": 37.972999572753906,
+          "replacement": 32.76150035858154,
+          "prev": 32.60300064086914,
+          "next": 32.920000076293945,
+          "dev_prev_pct": 16.47,
+          "dev_next_pct": 15.35
+        }
+      ],
+      "live": true
+    },
     "dyn_tataelxsi_ns": {
       "status": "OK",
       "rows": 501,
@@ -717,37 +735,10 @@
       "corrections": [],
       "live": true
     },
-    "dyn_rvnl": {
-      "status": "OK",
-      "rows": 427,
-      "last_date": "2026-12-31",
-      "last_value": 13.744999885559082,
-      "corrections": [
-        {
-          "date": "2026-02-13",
-          "original": 41.90999984741211,
-          "replacement": 31.590999603271484,
-          "prev": 27.395000457763672,
-          "next": 35.7869987487793,
-          "dev_prev_pct": 52.98,
-          "dev_next_pct": 17.11
-        },
-        {
-          "date": "2026-07-06",
-          "original": 44.13199996948242,
-          "replacement": 32.920000076293945,
-          "prev": 37.972999572753906,
-          "next": 27.867000579833984,
-          "dev_prev_pct": 16.22,
-          "dev_next_pct": 58.37
-        }
-      ],
-      "live": true
-    },
     "dyn_tatasteel_bo": {
       "status": "STALE",
-      "rows": 26,
-      "last_date": "2026-12-31"
+      "rows": 27,
+      "last_date": "2027-01-01"
     },
     "ust_2y": {
       "status": "OK",
