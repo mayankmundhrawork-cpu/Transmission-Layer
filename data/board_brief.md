@@ -1,4 +1,4 @@
-# Transmission Layer — board brief · 2027-01-01 01:22Z
+# Transmission Layer — board brief · 2027-01-01 01:59Z
 
 data as of **2027-01-01** · 97 series · 8 red / 32 amber · 8 events surfaced (29 suppressed)
 
@@ -16,15 +16,15 @@ data as of **2027-01-01** · 97 series · 8 red / 32 amber · 8 events surfaced 
 
 ## Scan control & verified transmission setups
 - FDR (BH q=0.1): **2 of 88** scanned series survive multiplicity control (effective p ≤ 8.677503160470224e-13)
-- **SETUP** dyn_bond → usd_jpy: leads 1d (ccf -0.391, β -0.6688, p 0.0); driver zc -4.13 → expected 0.938%. Type hit-rate 0.816 (n=1693).
-- **SETUP** comex_copper → aud_usd: leads 1d (ccf 0.378, β 0.1034, p 0.0004); driver zc 5.09 → expected 1.129%. Type hit-rate 0.816 (n=1693).
-- **SETUP** comex_silver → aud_usd: leads 1d (ccf 0.338, β 0.0687, p 0.0); driver zc 2.17 → expected 0.387%. Type hit-rate 0.816 (n=1693).
-- **SETUP** comex_copper → usd_brl: leads 1d (ccf -0.318, β -0.1307, p 8e-05); driver zc 5.09 → expected -1.428%. Type hit-rate 0.816 (n=1693).
-- **SETUP** comex_copper → usd_mxn: leads 1d (ccf -0.308, β -0.0855, p 0.00082); driver zc 5.09 → expected -0.934%. Type hit-rate 0.816 (n=1693).
-- **SETUP** comex_silver → usd_mxn: leads 1d (ccf -0.285, β -0.0573, p 0.0); driver zc 2.17 → expected -0.323%. Type hit-rate 0.816 (n=1693).
-- **SETUP** dyn_bond → usd_inr: leads 1d (ccf -0.25, β -0.3092, p 0.0); driver zc -4.13 → expected 0.434%. Type hit-rate 0.816 (n=1693).
+- **SETUP** dyn_bond → usd_jpy: leads 1d (ccf -0.391, β -0.6688, p 0.0); driver zc -4.13 → expected 0.938%. Type hit-rate 0.82 (n=1668).
+- **SETUP** comex_copper → aud_usd: leads 1d (ccf 0.378, β 0.1034, p 0.0004); driver zc 5.09 → expected 1.129%. Type hit-rate 0.82 (n=1668).
+- **SETUP** comex_silver → aud_usd: leads 1d (ccf 0.338, β 0.0687, p 0.0); driver zc 2.17 → expected 0.387%. Type hit-rate 0.82 (n=1668).
+- **SETUP** comex_copper → usd_brl: leads 1d (ccf -0.318, β -0.1307, p 8e-05); driver zc 5.09 → expected -1.428%. Type hit-rate 0.82 (n=1668).
+- **SETUP** comex_copper → usd_mxn: leads 1d (ccf -0.308, β -0.0855, p 0.00082); driver zc 5.09 → expected -0.934%. Type hit-rate 0.82 (n=1668).
+- **SETUP** comex_silver → usd_mxn: leads 1d (ccf -0.285, β -0.0573, p 0.0); driver zc 2.17 → expected -0.323%. Type hit-rate 0.82 (n=1668).
+- **SETUP** dyn_bond → usd_inr: leads 1d (ccf -0.25, β -0.3092, p 0.0); driver zc -4.13 → expected 0.434%. Type hit-rate 0.82 (n=1668).
 - Track record · residual_reversion: hit-rate **0.512** (n=1206) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.816** (n=1693) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · transmission_follow: hit-rate **0.82** (n=1668) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.471** (n=17) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
@@ -120,13 +120,13 @@ data as of **2027-01-01** · 97 series · 8 red / 32 amber · 8 events surfaced 
 - Watch next: dyn_bajfinance_ns (co-move) — not yet - watch; rho 0.572 vs nifty_50
 - Watch next: kospi (inverse) — not yet - watch; rho -0.528 vs nifty_50
 - **India receivers**: nifty_metal (rho 0.718, z -1.46); dyn_muthootfin_ns (rho 0.641, z -1.04); dyn_idbi_ns (rho 0.641, z -2.03); nifty_fmcg (rho 0.637, z -2.01)
+- Source: Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues — Mint Markets, 2027-01-01. https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-jan-1-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-cues-11798764324078.html
 - Source: Sensex today | Stock Market Live Updates: Stock to buy today: Vijaya Diagnostic Centre (₹1,593) – BUY — BusinessLine Mkts, 2027-01-01. https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece
 - Source: Sensex, Nifty snap 10-year winning run — BusinessLine Mkts, 2026-12-31. https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece
-- Source: FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres–ANTS website following a cyberattack that may have compromised personal data The agency manages systems for passports, national ID cards and driving licenses. All online services have been tempora — DeItaone, 2026-12-31. https://t.me/walter_bloomberg/40102
 - Historical analogues: 2025-07-17 (d=0.69), 2025-08-13 (d=1.26), 2025-12-19 (d=1.27)
 
 ## Watchlist (below surfacing floor)
-natgas ↓ (4.77), dyn_cupid_ns ↓ (4.51), cross-asset · 2 series ↑ (4.5), dyn_tech ↑ (4.5), dyn_chkp ↑ (3.82), fx · 3 series ↓ (3.37), comex_gold ↓ (3.27), dyn_motilalofs_bo ↑ (3.01), indices · 2 series ↑ (2.93), dyn_coin ↓ (2.51), dyn_bac ↑ (2.09), dyn_nvda ↓ (2.08)
+natgas ↓ (4.77), dyn_cupid_ns ↓ (4.51), cross-asset · 2 series ↑ (4.5), dyn_tech ↑ (4.5), dyn_chkp ↑ (3.82), fx · 3 series ↓ (3.37), comex_gold ↓ (3.27), dyn_motilalofs_bo ↑ (3.01), indices · 2 series ↑ (2.93), dyn_coin ↓ (2.51), dyn_bac ↑ (2.09), dyn_nvda ↓ (2.09)
 
 ## India macro
 - nifty_50: 25258.8496 (1d 0.72%, z20 -1.58, flag amber)
@@ -139,44 +139,44 @@ natgas ↓ (4.77), dyn_cupid_ns ↓ (4.51), cross-asset · 2 series ↑ (4.5), d
 - Next India prints: NSDL FPI flows T-0d · RBI Weekly Statistical Supplement T-0d · Kharif sowing data T-0d · IMD weekly rainfall T-3d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 65.1 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 64.7 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 63.8 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
-- INDIANB.NS (INDIAN BANK) score 41.5 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- CHKP (Check Point Software Technolog) score 31.6 — "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and loser"
-- BAC (Bank of America Corporation) score 29.5 — "TRUMP TELLS NBC NEWS HIS ADMINISTRATION IS WORKING TO GET AMERICANS STRANDED IN CUBA OUT"
-- HDB (HDFC Bank Limited) score 26.7 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- TECHM.NS (TECH MAHINDRA LIMITED) score 26.6 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
-- TGT (Target Corporation) score 26.5 — "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 26.5 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
-- TECH (Bio-Techne Corp) score 26.5 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 25.9 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- IDBI.NS (IDBI BANK LIMITED) score 25.8 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 25.8 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- OHI (Omega Healthcare Investors, In) score 24.6 — "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules"
-- 301077.SZ (CHINASTARS) score 18.7 — "In New Year’s speech, Xi focuses China on key Communist Party congress"
-- BOND (PIMCO Active Bond Exchange-Tra) score 17.2 — "Indian bonds suffer worst year since 2022 on oil shock, rate hikes"
-- YESBANK.NS (YES BANK LIMITED) score 15.8 — "Axis Bank extends Axis Max Life listing deadline by a year to April 2028"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 15.1 — "No communication from Qatar Energy on LNG supply from January: Petronet LNG"
-- COIN (Coinbase Global, Inc.) score 13.9 — "Central Asia Courts Global Investors as Its Energy Crisis Deepens"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 13.7 — "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target"
-- BZ=F (Brent Crude Oil Last Day Finan) score 13.4 — "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,00"
-- BLLN (BillionToOne, Inc.) score 13.2 — "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 bill"
-- TATASTEEL.BO (TATA STEEL LTD.) score 12.0 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- COALINDIA.NS (COAL INDIA LTD) score 64.7 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 64.4 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 63.4 — "South India tea output set for a sharper decline in Q1 2027 amid dry spell"
+- INDIANB.NS (INDIAN BANK) score 42.3 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- CHKP (Check Point Software Technolog) score 31.4 — "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and loser"
+- BAC (Bank of America Corporation) score 30.3 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- HDB (HDFC Bank Limited) score 27.6 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- TGT (Target Corporation) score 27.3 — "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO Preside"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 26.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- IDBI.NS (IDBI BANK LIMITED) score 26.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 26.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 26.5 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 26.3 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
+- TECH (Bio-Techne Corp) score 26.3 — "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
+- OHI (Omega Healthcare Investors, In) score 24.4 — "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules"
+- 301077.SZ (CHINASTARS) score 18.6 — "In New Year’s speech, Xi focuses China on key Communist Party congress"
+- BOND (PIMCO Active Bond Exchange-Tra) score 17.1 — "Indian bonds suffer worst year since 2022 on oil shock, rate hikes"
+- YESBANK.NS (YES BANK LIMITED) score 16.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 16.0 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- COIN (Coinbase Global, Inc.) score 13.8 — "Central Asia Courts Global Investors as Its Energy Crisis Deepens"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 13.6 — "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target"
+- BZ=F (Brent Crude Oil Last Day Finan) score 13.3 — "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,00"
+- BLLN (BillionToOne, Inc.) score 13.1 — "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 bill"
+- TATASTEEL.BO (TATA STEEL LTD.) score 11.9 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
 - NVDA (NVIDIA Corporation) score 10.2 — "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 "
 - LTH (Life Time Group Holdings, Inc.) score 10.1 — "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 10.1 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 10.1 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 10.0 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 10.0 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
 - JIOFIN.BO (Jio Financial Services Limited) score 9.2 — "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its "
-- GLO.PA (GL Events) score 8.7 — "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it "
+- GLO.PA (GL Events) score 8.6 — "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it "
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 7.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- JUSTDIAL.BO (JUST DIAL LTD.) score 7.4 — "CARNEY: TARIFF ACTIONS ARE ENTIRELY UNJUSTIFIED AND DIRECTLY VIOLATE U.S. OBLIGATIONS UNDE"
 - MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 6.9 — "Oswal Cables, Shriram Food, Transline IPOs get good response"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 6.8 — "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. "
-- JUSTDIAL.BO (JUST DIAL LTD.) score 6.5 — "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 "
+- CUPID.NS (CUPID LIMITED) score 6.3 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
 - BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.0 — "Stocks to Watch, Dec 31: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence"
-- CUPID.NS (CUPID LIMITED) score 5.4 — "Cupid share price crashes another 20% after F&O debut. Should you buy multibagger stock af"
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 5.1 — "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes a"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 5.0 — "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes a"
 - THRC (Havana Roasters Coffee Compani) score 2.6 — "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA"
-- RC (Ready Capital Corporation) score 2.1 — "Want to work less but not ready to retire? Here’s how to make the shift."
+- RC (Ready Capital Corporation) score 2.0 — "Want to work less but not ready to retire? Here’s how to make the shift."
 - ETERNAL.NS (ETERNAL LIMITED) score 1.5 — "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term"
 - 2545.TW (HUANG HSIANG CONSTRUCTION) score 1.1 — "Nvidia to overhaul compliance, says CEO Jensen Huang"
 
