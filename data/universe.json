@@ -1,5 +1,22 @@
 {
  "candidates": {
+  "$AMD": {
+   "display": "AMD",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "AMD"
+  },
   "$AMZN": {
    "display": "AMZN",
    "evidence": [
@@ -14,8 +31,93 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254,
+   "score": 0.7883,
    "ticker_hint": "AMZN"
+  },
+  "$ASML": {
+   "display": "ASML",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "ASML"
+  },
+  "$AVGO": {
+   "display": "AVGO",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "AVGO"
+  },
+  "$GOOGL": {
+   "display": "GOOGL",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "GOOGL"
+  },
+  "$META": {
+   "display": "META",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "META"
+  },
+  "$MSFT": {
+   "display": "MSFT",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0,
+   "ticker_hint": "MSFT"
   },
   "$QQQ": {
    "display": "QQQ",
@@ -31,7 +133,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254,
+   "score": 0.7883,
    "ticker_hint": "QQQ"
   },
   "$SLV": {
@@ -48,7 +150,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254,
+   "score": 0.7883,
    "ticker_hint": "SLV"
   },
   "acme solar": {
@@ -65,7 +167,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "adani ports sbi life": {
    "display": "Adani Ports SBI Life",
@@ -81,7 +183,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "adani power and adani": {
    "display": "Adani Power and Adani",
@@ -97,7 +199,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
   },
   "aditya birla": {
    "display": "Aditya Birla Group",
@@ -113,7 +215,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "aditya birla sun life": {
    "display": "Aditya Birla Sun Life",
@@ -129,7 +231,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
   },
   "administration": {
    "display": "ADMINISTRATION",
@@ -145,7 +247,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "adroit": {
    "display": "Adroit Industries",
@@ -161,7 +263,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "advanced ai development incoming": {
+   "display": "ADVANCED AI DEVELOPMENT Incoming",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "aegis logistics": {
    "display": "Aegis Logistics",
@@ -177,7 +295,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
   },
   "ai boom": {
    "display": "AI Boom",
@@ -193,7 +311,23 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
+  },
+  "ant anthropic launches privacy": {
+   "display": "ANT ANTHROPIC LAUNCHES PRIVACY",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift",
+     "ts": "2027-01-01T14:23:07+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "ant anthropic shares hit": {
    "display": "ANT ANTHROPIC SHARES HIT",
@@ -209,7 +343,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "anthropic apologizes": {
+   "display": "ANTHROPIC APOLOGIZES",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2",
+     "ts": "2027-01-01T20:48:21+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "armed military vehicles seen": {
    "display": "ARMED MILITARY VEHICLES SEEN",
@@ -225,7 +375,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "ashok leyland": {
    "display": "Ashok Leyland",
@@ -241,7 +391,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "asked by reuters reporter": {
+   "display": "ASKED BY REUTERS REPORTER",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "assetz": {
    "display": "Assetz",
@@ -262,7 +428,23 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 0.918
+   "score": 0.8767
+  },
+  "authenticity of photos of": {
+   "display": "AUTHENTICITY OF PHOTOS OF",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "auto industry": {
    "display": "Auto Industry",
@@ -278,7 +460,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "avenue supermarts": {
    "display": "Avenue Supermarts Q",
@@ -294,11 +476,16 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "axios": {
    "display": "Axios",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. \ud83d\udd38 Israel is reportedly on high alert and expected to join potential US str",
+     "ts": "2027-01-01T18:03:23+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "TRUMP SAYS NO DECISION MADE ON NEW IRAN STRIKES AS OIL PRICES SURGE President Trump told Axios he has not decided whether to launch another major military campaign against Iran. \u201cWe haven't made a decision. No decisions yet,\u201d Trump said following Wednesday's national security meeting. U.S. officials",
@@ -309,8 +496,8 @@
     "DeItaone"
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
-   "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.7883
   },
   "axios we haven t made": {
    "display": "AXIOS WE HAVEN'T MADE",
@@ -326,7 +513,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "axis bank": {
    "display": "Axis Bank",
@@ -342,7 +529,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
   },
   "axis max life": {
    "display": "Axis Max Life",
@@ -358,7 +545,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7471
   },
   "bajel projects": {
    "display": "Bajel Projects",
@@ -374,60 +561,39 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
-  "balanced hybrid nfo": {
-   "display": "Balanced Hybrid NFO",
+  "be punished axios reporter": {
+   "display": "BE PUNISHED AXIOS REPORTER",
    "evidence": [
     {
-     "feed": "BusinessLine Mkts",
-     "title": "Baroda BNP Paribas MF mops up \u20b9828 cr via Balanced Hybrid NFO",
-     "ts": "2026-12-31T16:52:01+00:00"
+     "feed": "DeItaone",
+     "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar\u2019s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+     "ts": "2027-01-01T20:48:22+00:00"
     }
    ],
    "feeds": [
-    "BusinessLine Mkts"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
-  "bank of india": {
-   "display": "Bank of India",
+  "become law sweeping us": {
+   "display": "BECOME LAW Sweeping US",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI - Best stock to buy amid hackers strike?",
-     "ts": "2026-12-28T05:00:05+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Bank of India shares fall 10% in 10 days after 3rd cyber attack disclosure this month; should you buy, sell or hold?",
-     "ts": "2026-12-28T07:10:36+00:00"
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-28T12:58:31.046860+00:00",
-   "last_seen": "2026-12-28T12:58:31.046860+00:00",
-   "score": 0.7326
-  },
-  "baroda bnp paribas mf": {
-   "display": "Baroda BNP Paribas MF",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Baroda BNP Paribas MF mops up \u20b9828 cr via Balanced Hybrid NFO",
-     "ts": "2026-12-31T16:52:01+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "beyond rate cuts": {
    "display": "Beyond Rate Cuts",
@@ -443,23 +609,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "binance": {
-   "display": "Binance",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Crypto hacks got 80% smaller in 2026 \u2014 but Binance heist pushed losses to a record $9 billion",
-     "ts": "2026-12-31T14:01:45+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.879
   },
   "bitcoin briefly tops": {
    "display": "Bitcoin Briefly Tops",
@@ -475,7 +625,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "bitcoin gains crypto": {
    "display": "BITCOIN GAINS Crypto",
@@ -491,7 +641,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "bitcoin trust": {
    "display": "Bitcoin Trust",
@@ -507,7 +657,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "black box": {
    "display": "Black Box",
@@ -523,39 +673,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "blackstone backed ask s": {
-   "display": "Blackstone-backed ASK Group's",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
-     "ts": "2026-12-31T09:27:10+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "bofa": {
-   "display": "BofA",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
-     "ts": "2026-12-31T10:45:44+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "breach occurred blocked ip": {
    "display": "BREACH OCCURRED BLOCKED IP",
@@ -571,7 +689,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "brokerage": {
    "display": "Brokerage",
@@ -587,7 +705,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "brokerages": {
    "display": "Brokerages'",
@@ -609,7 +727,7 @@
    ],
    "first_seen": "2026-12-29T21:10:21.474963+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.2265
+   "score": 1.1713
   },
   "bse shriram finance": {
    "display": "BSE Shriram Finance",
@@ -630,7 +748,23 @@
    ],
    "first_seen": "2026-12-30T11:47:48.593836+00:00",
    "last_seen": "2026-12-30T19:27:00.473428+00:00",
-   "score": 1.1936
+   "score": 1.1399
+  },
+  "buildings destroyed by us": {
+   "display": "BUILDINGS DESTROYED BY US",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "canada united states mexico": {
    "display": "CANADA UNITED STATES MEXICO",
@@ -646,7 +780,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "canadian": {
    "display": "Canadian",
@@ -662,7 +796,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "canadian cars and auto": {
    "display": "CANADIAN CARS AND AUTO",
@@ -678,7 +812,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "carefully reviewing": {
    "display": "CAREFULLY REVIEWING",
@@ -694,7 +828,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "carney canada": {
    "display": "CARNEY CANADA",
@@ -710,7 +844,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "carney tariff actions": {
    "display": "CARNEY TARIFF ACTIONS",
@@ -726,7 +860,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "cas nifty": {
    "display": "CAS Nifty",
@@ -762,23 +896,7 @@
    ],
    "first_seen": "2026-12-14T20:43:59.354523+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 1.3299
-  },
-  "central asia courts global": {
-   "display": "Central Asia Courts Global",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
-     "ts": "2026-12-31T16:00:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 1.2701
   },
   "centre": {
    "display": "Centre",
@@ -794,6 +912,22 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
+   "score": 0.955
+  },
+  "challenge trump": {
+   "display": "Challenge Trump",
+   "evidence": [
+    {
+     "feed": "OilPrice",
+     "title": "Democrats Prepare to Challenge Trump\u2019s Grip on US Foreign Policy",
+     "ts": "2027-01-01T22:00:00+00:00"
+    }
+   ],
+   "feeds": [
+    "OilPrice"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
    "score": 1.0
   },
   "chartered speed": {
@@ -810,7 +944,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "chennai petroleum indo borax": {
    "display": "Chennai Petroleum Indo Borax",
@@ -826,23 +960,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
-  "chilean": {
-   "display": "Chilean",
+  "china cuts u s dollar": {
+   "display": "CHINA CUTS U.S. DOLLAR",
    "evidence": [
     {
-     "feed": "BusinessLine Mkts",
-     "title": "Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030",
-     "ts": "2026-12-31T07:03:04+00:00"
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
     }
    ],
    "feeds": [
-    "BusinessLine Mkts"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "china hkc jv": {
    "display": "China HKC JV",
@@ -858,7 +992,71 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "china s ai": {
+   "display": "China's AI",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "china s cfets": {
+   "display": "China's CFETS",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "china set": {
+   "display": "CHINA SET",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "claude": {
+   "display": "Claude",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift",
+     "ts": "2027-01-01T14:23:07+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "coimbatore nagpur visakhapatnam surat": {
    "display": "Coimbatore Nagpur Visakhapatnam Surat",
@@ -894,7 +1092,23 @@
    ],
    "first_seen": "2026-11-30T15:16:13.597696+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 4.6681
+   "score": 4.4581
+  },
+  "construction of drones cuban": {
+   "display": "CONSTRUCTION OF DRONES CUBAN",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "continuing": {
    "display": "Continuing",
@@ -910,7 +1124,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "corruption": {
    "display": "Corruption",
@@ -926,7 +1140,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "country": {
+   "display": "Country",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. \u201cOur Country is perfectly set to rock and roll!\u201d Trump declared, pointing to thousands of businesses, fac",
+     "ts": "2027-01-01T14:38:05+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "cpcl chennai port authority": {
    "display": "CPCL Chennai Port Authority",
@@ -942,23 +1172,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
-  },
-  "crashes ipos and shockers": {
-   "display": "Crashes IPOs and Shockers",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
-     "ts": "2026-12-31T10:41:00+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.955
   },
   "crisis of confidence": {
    "display": "Crisis of Confidence",
@@ -974,7 +1188,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "critical minerals come": {
+   "display": "Critical Minerals Come",
+   "evidence": [
+    {
+     "feed": "OilPrice",
+     "title": "Cuba\u2019s Critical Minerals Come Under Scrutiny After U.S. Strike",
+     "ts": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "feeds": [
+    "OilPrice"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "crypto stocks rally": {
    "display": "CRYPTO STOCKS RALLY",
@@ -990,28 +1220,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
-  "cuba": {
-   "display": "Cuba",
+  "cuba and nicaragua": {
+   "display": "Cuba and Nicaragua",
    "evidence": [
     {
      "feed": "DeItaone",
-     "title": "TRUMP CONFIRMS ISRAELI INTELLIGENCE WARNING OF POSSIBLE DRONE ATTACK ON MAR-A-LAGO President Trump confirmed he was briefed on Israeli intelligence suggesting drones based in Cuba could target his Mar-a-Lago estate in Florida, NBC News reports. \u201cWe have great defense. If we didn\u2019t know about it, it ",
-     "ts": "2026-12-31T22:13:20+00:00"
-    },
-    {
-     "feed": "DeItaone",
-     "title": "CUBA HOLDS STRATEGIC NICKEL AND COBALT RESERVES CRITICAL TO GLOBAL SUPPLY CHAINS Cuba possesses an estimated 5.5 million tonnes of nickel reserves and 500,000 tonnes of cobalt, ranking among the world\u2019s leading holders of these critical minerals. Cuba has the world\u2019s fifth-largest cobalt reserves, a",
-     "ts": "2026-12-30T12:23:12+00:00"
+     "title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: \ud83d\udd38 Cuba and Nicaragua are developing unmanned systems, relying heavily on China and possibly Russia for components and training. \ud83d\udd38 Cuba has likely been testing unmanned surface and un",
+     "ts": "2027-01-01T15:38:24+00:00"
     }
    ],
    "feeds": [
     "DeItaone"
    ],
-   "first_seen": "2026-12-31T01:00:19.004873+00:00",
-   "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 1.483
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "cuba envoy": {
    "display": "CUBA ENVOY",
@@ -1032,7 +1257,7 @@
    ],
    "first_seen": "2026-12-29T03:49:03.759828+00:00",
    "last_seen": "2026-12-29T03:49:03.759828+00:00",
-   "score": 0.8452
+   "score": 0.8072
   },
   "cuba out": {
    "display": "CUBA OUT",
@@ -1048,7 +1273,39 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "cuba trump": {
+   "display": "CUBA Trump",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said \u201call options are open\u201d when asked about deploying US ground troops to Cuba, following recent US military strikes targeting the island's alleged drone and missile capabilities. Trump reiterated his goal of ending Cuba\u2019s communist regi",
+     "ts": "2027-01-01T15:13:04+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "cuban official confirms": {
+   "display": "CUBAN OFFICIAL CONFIRMS",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "cupid axis bank rvnl": {
    "display": "Cupid Axis Bank RVNL",
@@ -1064,7 +1321,23 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
+  },
+  "currency": {
+   "display": "Currency",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "cyberattack france": {
    "display": "CYBERATTACK France",
@@ -1080,7 +1353,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "cybersecurity": {
    "display": "Cybersecurity",
@@ -1102,44 +1375,7 @@
    ],
    "first_seen": "2026-12-30T19:27:00.473428+00:00",
    "last_seen": "2026-12-31T01:00:19.004873+00:00",
-   "score": 1.2717
-  },
-  "d street s": {
-   "display": "D-Street's",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-     "ts": "2026-12-26T08:43:23+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "D-Street's decade-long winning run at risk as AI hedge fades",
-     "ts": "2026-12-28T02:35:01+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-28T12:58:31.046860+00:00",
-   "last_seen": "2026-12-28T12:58:31.046860+00:00",
-   "score": 0.7326
-  },
-  "dairy": {
-   "display": "Dairy",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Dairy sector crisis: Milma seek urgent govt intervention",
-     "ts": "2026-12-31T12:53:37+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 1.2145
   },
   "ddog hackers breached datadog": {
    "display": "DDOG HACKERS BREACHED DATADOG",
@@ -1155,7 +1391,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "death": {
    "display": "Death",
@@ -1171,7 +1407,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "dec full": {
    "display": "Dec Full",
@@ -1192,7 +1428,7 @@
    ],
    "first_seen": "2026-12-29T03:49:03.759828+00:00",
    "last_seen": "2026-12-30T02:00:18.221898+00:00",
-   "score": 0.9457
+   "score": 0.9032
   },
   "dec sensex nifty": {
    "display": "Dec Sensex Nifty",
@@ -1228,39 +1464,7 @@
    ],
    "first_seen": "2026-12-01T06:45:18.857388+00:00",
    "last_seen": "2026-12-31T01:47:24.808013+00:00",
-   "score": 1.9944
-  },
-  "dec zydus life bajaj": {
-   "display": "Dec Zydus Life Bajaj",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Stocks to Watch, Dec 31: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence",
-     "ts": "2026-12-31T08:08:29+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "decade long": {
-   "display": "Decade-long",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Nifty 50 prediction for tomorrow: Decade-long winning streak ends in 2026; can bulls reclaim 25,500 on 1st January 2027?",
-     "ts": "2026-12-31T11:16:57+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 1.9047
   },
   "decision": {
    "display": "DECISION",
@@ -1276,39 +1480,39 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
-  "deeper security fear": {
-   "display": "Deeper Security Fear",
+  "dedicated": {
+   "display": "DEDICATED",
    "evidence": [
     {
-     "feed": "OilPrice",
-     "title": "Europe\u2019s New Russia Sanctions Reveal a Deeper Security Fear",
-     "ts": "2026-12-31T10:36:51+00:00"
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
     }
    ],
    "feeds": [
-    "OilPrice"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
-  "delhi mumbai chennai kolkata": {
-   "display": "Delhi Mumbai Chennai Kolkata",
+  "defensive purposes": {
+   "display": "DEFENSIVE PURPOSES",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Gold, silver MCX rates today: Why precious metals are rising? 24 carat gold prices in Delhi, Mumbai, Chennai, Kolkata",
-     "ts": "2026-12-31T07:23:23+00:00"
+     "feed": "DeItaone",
+     "title": "CUBAN OFFICIAL CONFIRMS THE AUTHENTICITY OF PHOTOS OF DRONES CIRCULATED BY US GOVT, WHEN ASKED BY REUTERS REPORTER CUBAN OFFICIAL CONFIRMED THAT AT LEAST ONE OF THE BUILDINGS DESTROYED BY US BOMBS WAS DEDICATED TO CONSTRUCTION OF DRONES CUBAN OFFICIAL SAID DRONES WERE STRICTLY FOR DEFENSIVE PURPOSES",
+     "ts": "2027-01-01T15:33:35+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "delhi mumbai kolkata chennai": {
    "display": "Delhi Mumbai Kolkata Chennai",
@@ -1344,7 +1548,23 @@
    ],
    "first_seen": "2026-11-30T15:16:13.597696+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 4.6681
+   "score": 4.4581
+  },
+  "democrats prepare": {
+   "display": "Democrats Prepare",
+   "evidence": [
+    {
+     "feed": "OilPrice",
+     "title": "Democrats Prepare to Challenge Trump\u2019s Grip on US Foreign Policy",
+     "ts": "2027-01-01T22:00:00+00:00"
+    }
+   ],
+   "feeds": [
+    "OilPrice"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "details": {
    "display": "Details",
@@ -1360,23 +1580,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
-  "dilip buildcon": {
-   "display": "Dilip Buildcon",
+  "discussed iran axios": {
+   "display": "DISCUSSED IRAN AXIOS",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Dilip Buildcon shares rally nearly 14% in their biggest 1-day jump since Feb on heavy volumes, but snap a 3-year rally",
-     "ts": "2026-12-31T10:26:58+00:00"
+     "feed": "DeItaone",
+     "title": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
+     "ts": "2027-01-01T17:38:25+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "dividend": {
    "display": "Dividend",
@@ -1412,7 +1632,7 @@
    ],
    "first_seen": "2026-12-22T11:27:16.618238+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 2.8012
+   "score": 2.6752
   },
   "dixon": {
    "display": "Dixon Technologies",
@@ -1428,23 +1648,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "dixon tech buy": {
-   "display": "Dixon Tech Buy",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Broker\u2019s call: Dixon Tech (Buy)",
-     "ts": "2026-12-31T11:34:23+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "dmart": {
    "display": "DMart",
@@ -1460,7 +1664,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "dmas": {
    "display": "DMAs",
@@ -1496,7 +1700,7 @@
    ],
    "first_seen": "2026-12-11T10:58:25.969354+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 2.5021
+   "score": 2.3896
   },
   "dolly parton": {
    "display": "Dolly Parton",
@@ -1512,39 +1716,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "donald trump s": {
-   "display": "Donald Trump's",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
-     "ts": "2026-12-31T05:28:06+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "dow jones nasdaq futures": {
-   "display": "Dow Jones Nasdaq Futures",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan?",
-     "ts": "2026-12-31T05:49:54+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.7883
   },
   "dow jones s&p nasdaq": {
    "display": "Dow Jones S&P Nasdaq",
@@ -1560,23 +1732,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "energy crisis deepens": {
-   "display": "Energy Crisis Deepens",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
-     "ts": "2026-12-31T16:00:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.879
   },
   "entirely unjustified and directly": {
    "display": "ENTIRELY UNJUSTIFIED AND DIRECTLY",
@@ -1592,7 +1748,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "exactly": {
    "display": "Exactly",
@@ -1608,7 +1764,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "expert": {
    "display": "Expert",
@@ -1639,7 +1795,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 2.3797
+   "score": 2.2727
   },
   "falcon": {
    "display": "FALCON",
@@ -1655,7 +1811,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "fed signals": {
    "display": "FED SIGNALS",
@@ -1671,23 +1827,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
-  "finolex cables best": {
-   "display": "Finolex Cables Best",
+  "five": {
+   "display": "Five",
    "evidence": [
     {
      "feed": "Mint Markets",
-     "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-     "ts": "2026-12-31T07:31:45+00:00"
+     "title": "Five defence stocks to watch ahead of Budget 2027",
+     "ts": "2027-01-02T01:30:03+00:00"
     }
    ],
    "feeds": [
     "Mint Markets"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "florida nbc news": {
    "display": "Florida NBC News",
@@ -1703,7 +1859,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "fmcg": {
    "display": "FMCG",
@@ -1719,7 +1875,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "forecast": {
    "display": "Forecast",
@@ -1735,7 +1891,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "fourth": {
    "display": "Fourth",
@@ -1751,7 +1907,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "fpis": {
    "display": "FPIs",
@@ -1767,7 +1923,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "fpis and odi": {
    "display": "FPIs and ODI",
@@ -1783,7 +1939,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "france shuts down national": {
    "display": "FRANCE SHUTS DOWN NATIONAL",
@@ -1799,7 +1955,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "france titres ants": {
    "display": "France Titres ANTS",
@@ -1815,7 +1971,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "full": {
    "display": "Full",
@@ -1831,23 +1987,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "genus power buy": {
-   "display": "Genus Power Buy",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Broker\u2019s call: Genus Power (Buy)",
-     "ts": "2026-12-31T11:35:35+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "get americans stranded": {
    "display": "GET AMERICANS STRANDED",
@@ -1863,7 +2003,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "gift city": {
    "display": "GIFT City",
@@ -1879,7 +2019,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "gld slv gold and": {
    "display": "GLD SLV GOLD AND",
@@ -1895,7 +2035,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "global market": {
    "display": "Global Market",
@@ -1931,7 +2071,7 @@
    ],
    "first_seen": "2026-11-25T04:22:31.791491+00:00",
    "last_seen": "2026-12-31T01:00:19.004873+00:00",
-   "score": 2.1316
+   "score": 2.0357
   },
   "gold rate": {
    "display": "Gold Rate",
@@ -1967,23 +2107,23 @@
    ],
    "first_seen": "2026-11-03T11:52:16.924424+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 9.3369
+   "score": 8.9169
   },
-  "gucci": {
-   "display": "Gucci",
+  "grip": {
+   "display": "Grip",
    "evidence": [
     {
-     "feed": "MarketWatch Top",
-     "title": "Gucci parent CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
-     "ts": "2026-12-31T11:49:00+00:00"
+     "feed": "OilPrice",
+     "title": "Democrats Prepare to Challenge Trump\u2019s Grip on US Foreign Policy",
+     "ts": "2027-01-01T22:00:00+00:00"
     }
    ],
    "feeds": [
-    "MarketWatch Top"
+    "OilPrice"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "gujarat metro": {
    "display": "Gujarat Metro",
@@ -1999,7 +2139,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "havana reuters witness": {
    "display": "HAVANA REUTERS WITNESS",
@@ -2015,7 +2155,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "havana s plaza de la": {
    "display": "HAVANA'S PLAZA DE LA",
@@ -2031,23 +2171,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "hawkish fed": {
-   "display": "Hawkish Fed",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-     "ts": "2026-12-31T03:10:08+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.7883
   },
   "hero motocorp best": {
    "display": "Hero MotoCorp Best",
@@ -2063,7 +2187,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "highest level since": {
    "display": "Highest Level Since",
@@ -2079,7 +2203,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "highest since oct last": {
    "display": "HIGHEST SINCE OCT LAST",
@@ -2095,28 +2219,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "highlights anjali labtech": {
-   "display": "Highlights Anjali LabTech",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Anjali Labtech share price & IPO listing Highlights: Anjali LabTech shares soar 55% in strong market debut; end at \u20b9835.45 on BSE",
-     "ts": "2026-12-28T13:31:43+00:00"
-    },
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Anjali Labtech share price & IPO listing Highlights: Anjali LabTech shares soar 50% in strong market debut; end at \u20b9830 on BSE",
-     "ts": "2026-12-28T10:42:24+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-28T12:58:31.046860+00:00",
-   "last_seen": "2026-12-28T23:47:33.788766+00:00",
-   "score": 0.7727
+   "score": 0.7883
   },
   "hindalco best": {
    "display": "Hindalco Industries Best",
@@ -2132,7 +2235,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "hindustan copper": {
    "display": "Hindustan Copper",
@@ -2154,23 +2257,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 1.6476
-  },
-  "hindustan copper polycab india": {
-   "display": "Hindustan Copper Polycab India",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
-     "ts": "2026-12-31T06:51:25+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 1.5735
   },
   "hirect": {
    "display": "Hirect",
@@ -2186,23 +2273,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "holiday": {
-   "display": "Holiday",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
-     "ts": "2026-12-31T07:00:55+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "houthi": {
    "display": "Houthi",
@@ -2223,23 +2294,7 @@
    ],
    "first_seen": "2026-12-30T11:47:48.593836+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3021
-  },
-  "hsbc mf": {
-   "display": "HSBC MF",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "HSBC MF bets on earnings, bond income in 2027",
-     "ts": "2026-12-31T08:45:29+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 1.2435
   },
   "hudco": {
    "display": "HUDCO",
@@ -2261,7 +2316,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-30T11:47:48.593836+00:00",
-   "score": 1.0338
+   "score": 0.9873
   },
   "ifsca": {
    "display": "IFSCA",
@@ -2277,23 +2332,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
-  },
-  "ikio": {
-   "display": "IKIO Technologies",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
-     "ts": "2026-12-31T13:00:00+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.955
   },
   "implemented we": {
    "display": "IMPLEMENTED WE",
@@ -2309,23 +2348,23 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
-  "india netweb persistent systems": {
-   "display": "India Netweb Persistent Systems",
+  "increased": {
+   "display": "Increased",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-     "ts": "2026-12-31T09:30:54+00:00"
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "inflation remains sticky nearly": {
    "display": "INFLATION REMAINS STICKY Nearly",
@@ -2341,7 +2380,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "information": {
    "display": "INFORMATION",
@@ -2357,7 +2396,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "information datadog has since": {
    "display": "INFORMATION DATADOG HAS SINCE",
@@ -2373,7 +2412,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "initial": {
    "display": "Initial",
@@ -2389,23 +2428,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "internet": {
-   "display": "Internet",
-   "evidence": [
-    {
-     "feed": "MarketWatch Top",
-     "title": "Internet access is an \u2018essential tool for life\u2019 \u2014 but the cost is keeping older people offline and putting them at risk",
-     "ts": "2026-12-31T18:01:00+00:00"
-    }
-   ],
-   "feeds": [
-    "MarketWatch Top"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7883
   },
   "ipo free": {
    "display": "IPO-free",
@@ -2421,7 +2444,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "ipos of royal chain": {
    "display": "IPOs of Royal Chain",
@@ -2437,7 +2460,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "ira i": {
    "display": "IRA. I",
@@ -2453,6 +2476,22 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
+   "score": 0.955
+  },
+  "iran have been temporarily": {
+   "display": "IRAN HAVE BEEN TEMPORARILY",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+     "ts": "2027-01-01T18:13:19+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
    "score": 1.0
   },
   "iran we": {
@@ -2469,7 +2508,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "ircon": {
    "display": "IRCON",
@@ -2490,7 +2529,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 0.918
+   "score": 0.8767
   },
   "ircon international": {
    "display": "IRCON International",
@@ -2506,23 +2545,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
-  },
-  "ircon rvnl check": {
-   "display": "IRCON RVNL Check",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
-     "ts": "2026-12-31T05:29:26+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.955
   },
   "irctc": {
    "display": "IRCTC",
@@ -2558,7 +2581,7 @@
    ],
    "first_seen": "2026-12-24T11:24:57.380334+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.9164
+   "score": 1.8302
   },
   "irctc kama": {
    "display": "IRCTC Kama Holdings",
@@ -2574,7 +2597,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "israel prepares security meeting": {
    "display": "ISRAEL PREPARES SECURITY MEETING",
@@ -2590,7 +2613,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "israeli": {
    "display": "Israeli",
@@ -2611,7 +2634,39 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 1.6555
+   "score": 1.581
+  },
+  "israeli pm gadi eisenkot": {
+   "display": "Israeli PM Gadi Eisenkot",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. \ud83d\udd38 Israel is reportedly on high alert and expected to join potential US str",
+     "ts": "2027-01-01T18:03:23+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "israeli prime minister gadi": {
+   "display": "ISRAELI PRIME MINISTER GADI",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
+     "ts": "2027-01-01T17:38:25+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "itc hotels indian hotels": {
    "display": "ITC Hotels Indian Hotels",
@@ -2627,23 +2682,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "itc hul godrej consumer": {
-   "display": "ITC HUL Godrej Consumer",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-     "ts": "2026-12-31T05:43:48+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "jacky liang": {
    "display": "Jacky Liang",
@@ -2659,7 +2698,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "jan full": {
    "display": "Jan Full",
@@ -2675,7 +2714,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "jan sensex nifty": {
    "display": "Jan Sensex Nifty",
@@ -2691,7 +2730,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "jbm auto": {
    "display": "JBM Auto",
@@ -2707,7 +2746,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "jeena sikho lifecare": {
    "display": "Jeena Sikho Lifecare",
@@ -2728,23 +2767,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 1.6476
-  },
-  "jefferies": {
-   "display": "Jefferies'",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-     "ts": "2026-12-31T05:21:44+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 1.5735
   },
   "jefferies nomura jpmorgan macquarie": {
    "display": "Jefferies Nomura JPMorgan Macquarie",
@@ -2760,23 +2783,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "jindal steel best": {
-   "display": "Jindal Steel Best",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
-     "ts": "2026-12-31T06:06:44+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "jinx here s": {
    "display": "Jinx' Here's",
@@ -2792,7 +2799,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "jio platforms": {
    "display": "Jio Platforms",
@@ -2814,23 +2821,7 @@
    ],
    "first_seen": "2026-12-30T11:47:48.593836+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3021
-  },
-  "jio platforms nse sbi": {
-   "display": "Jio Platforms NSE SBI",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "IPO market 2026: 141 companies raise record  \u20b91.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
-     "ts": "2026-12-31T10:27:03+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 1.2435
   },
   "jsll": {
    "display": "JSLL",
@@ -2846,23 +2837,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "jsw steel": {
-   "display": "JSW Steel",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
-     "ts": "2026-12-31T06:06:44+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "june quarter": {
    "display": "June-quarter",
@@ -2878,39 +2853,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "k pop ai": {
-   "display": "K-pop AI",
-   "evidence": [
-    {
-     "feed": "CNBC Economy",
-     "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-     "ts": "2026-12-28T03:51:54+00:00"
-    }
-   ],
-   "feeds": [
-    "CNBC Economy"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
-  },
-  "kei": {
-   "display": "KEI Industries",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-     "ts": "2026-12-31T07:31:45+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "krinsky": {
    "display": "Krinsky",
@@ -2926,7 +2869,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "labubu": {
    "display": "Labubu",
@@ -2942,7 +2885,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "last down": {
    "display": "LAST DOWN",
@@ -2958,7 +2901,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "launch satellites": {
    "display": "LAUNCH SATELLITES",
@@ -2974,39 +2917,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "lenskart": {
-   "display": "Lenskart",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Lenskart among 6 stocks flashing RSI Trending Up signal",
-     "ts": "2026-12-31T03:49:59+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "leverage": {
-   "display": "Leverage",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-     "ts": "2026-12-31T05:13:06+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.7883
   },
   "libya": {
    "display": "Libya",
@@ -3022,23 +2933,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "liquidity": {
-   "display": "Liquidity",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-     "ts": "2026-12-31T05:13:06+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.7883
   },
   "lowest level": {
    "display": "LOWEST LEVEL",
@@ -3054,7 +2949,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "mar a lago": {
    "display": "Mar-a-Lago",
@@ -3070,7 +2965,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "mar a lago president trump": {
    "display": "MAR-A-LAGO President Trump",
@@ -3086,7 +2981,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "marketsmith india": {
    "display": "MarketSmith India",
@@ -3122,7 +3017,7 @@
    ],
    "first_seen": "2026-11-03T02:58:23.499753+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 2.8485
+   "score": 2.7204
   },
   "maruti suzuki": {
    "display": "Maruti Suzuki",
@@ -3138,7 +3033,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "meesho": {
    "display": "Meesho",
@@ -3154,39 +3049,23 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
-  "meet": {
-   "display": "Meet",
+  "message president trump": {
+   "display": "MESSAGE President Trump",
    "evidence": [
     {
-     "feed": "ET Markets",
-     "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
-     "ts": "2026-12-31T16:43:31+00:00"
+     "feed": "DeItaone",
+     "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. \u201cOur Country is perfectly set to rock and roll!\u201d Trump declared, pointing to thousands of businesses, fac",
+     "ts": "2027-01-01T14:38:05+00:00"
     }
    ],
    "feeds": [
-    "ET Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
-  },
-  "meta": {
-   "display": "Meta",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Meta stock outlook: What should investors watch next?",
-     "ts": "2026-12-31T05:52:38+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "mexico bets billions": {
    "display": "Mexico Bets Billions",
@@ -3202,7 +3081,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "mideast": {
    "display": "Mideast",
@@ -3218,39 +3097,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "milma": {
-   "display": "Milma",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Dairy sector crisis: Milma seek urgent govt intervention",
-     "ts": "2026-12-31T12:53:37+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
-  },
-  "mortgage": {
-   "display": "Mortgage",
-   "evidence": [
-    {
-     "feed": "MarketWatch Top",
-     "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-     "ts": "2026-12-31T19:21:00+00:00"
-    }
-   ],
-   "feeds": [
-    "MarketWatch Top"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.879
   },
   "mrs bectors food specialities": {
    "display": "Mrs Bectors Food Specialities",
@@ -3266,23 +3113,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "mukul agarwal mentored": {
-   "display": "Mukul Agarwal-mentored",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Mukul Agarwal-mentored fund buys 500,000 shares in this jewellery stock",
-     "ts": "2026-12-31T08:40:38+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "multibagger": {
    "display": "Multibagger",
@@ -3318,7 +3149,7 @@
    ],
    "first_seen": "2026-12-28T12:58:31.046860+00:00",
    "last_seen": "2026-12-30T11:47:48.593836+00:00",
-   "score": 3.7986
+   "score": 3.6277
   },
   "name": {
    "display": "Name",
@@ -3334,7 +3165,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "nasdaq dow jones s&p": {
    "display": "Nasdaq Dow Jones S&P",
@@ -3350,7 +3181,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "negative breakout": {
    "display": "Negative Breakout",
@@ -3381,7 +3212,7 @@
    ],
    "first_seen": "2026-12-22T11:27:16.618238+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.9161
+   "score": 1.8299
   },
   "newly": {
    "display": "Newly",
@@ -3397,7 +3228,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "nifty s": {
    "display": "Nifty's",
@@ -3413,7 +3244,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "not hesitate": {
    "display": "NOT HESITATE",
@@ -3429,23 +3260,39 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
-  "ntpc green energy": {
-   "display": "NTPC Green Energy",
+  "nvda amd avgo asml": {
+   "display": "NVDA AMD AVGO ASML",
    "evidence": [
     {
-     "feed": "ET Markets",
-     "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
-     "ts": "2026-12-31T03:58:29+00:00"
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
     }
    ],
    "feeds": [
-    "ET Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "nvda msft googl meta": {
+   "display": "NVDA MSFT GOOGL META",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "nvidia broadcom": {
    "display": "Nvidia Broadcom",
@@ -3461,23 +3308,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "oil prices jump": {
-   "display": "Oil Prices Jump",
-   "evidence": [
-    {
-     "feed": "OilPrice",
-     "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-     "ts": "2026-12-31T09:28:00+00:00"
-    }
-   ],
-   "feeds": [
-    "OilPrice"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "oil prices surge president": {
    "display": "OIL PRICES SURGE President",
@@ -3493,7 +3324,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "oil revival faces": {
    "display": "Oil Revival Faces",
@@ -3509,23 +3340,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
-  "one communications": {
-   "display": "One Communications",
+  "other": {
+   "display": "Other",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
-     "ts": "2026-12-31T10:45:44+00:00"
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "outlook": {
    "display": "Outlook",
@@ -3556,7 +3387,7 @@
    ],
    "first_seen": "2026-12-24T11:24:57.380334+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 1.3346
+   "score": 1.2746
   },
   "palantir": {
    "display": "Palantir",
@@ -3578,55 +3409,23 @@
    ],
    "first_seen": "2026-12-31T01:00:19.004873+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.38
+   "score": 1.3179
   },
-  "palo alto networks": {
-   "display": "Palo Alto Networks",
+  "pause": {
+   "display": "PAUSE",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
-     "ts": "2026-12-31T08:32:54+00:00"
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "DeItaone"
    ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "pantomath": {
-   "display": "Pantomath",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Pantomath sees primary market fundraising nearing \u20b94 lakh crore in 2027",
-     "ts": "2026-12-31T12:30:11+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
-  },
-  "panw": {
-   "display": "PANW",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
-     "ts": "2026-12-31T08:32:54+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "pct prior week freddie mac": {
    "display": "PCT PRIOR WEEK-FREDDIE MAC",
@@ -3642,7 +3441,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "peng liyuan": {
    "display": "Peng Liyuan",
@@ -3658,7 +3457,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "petronet lng": {
    "display": "Petronet LNG",
@@ -3680,7 +3479,7 @@
    ],
    "first_seen": "2026-12-31T19:47:41.445175+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 1.7027
+   "score": 1.6261
   },
   "pl capital": {
    "display": "PL Capital",
@@ -3696,7 +3495,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "pm surya sarovar yojana": {
    "display": "PM Surya Sarovar Yojana",
@@ -3712,39 +3511,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "polycab": {
-   "display": "Polycab",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "Polycab ends 8% higher as copper stocks rally on US tariff",
-     "ts": "2026-12-31T11:15:45+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
-  },
-  "polycab india": {
-   "display": "Polycab India",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-     "ts": "2026-12-31T07:31:45+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.879
   },
   "polycab kei and rr": {
    "display": "Polycab KEI and RR",
@@ -3760,7 +3527,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "possible drone attack": {
    "display": "POSSIBLE DRONE ATTACK",
@@ -3776,23 +3543,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
-  },
-  "precious": {
-   "display": "Precious",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
-     "ts": "2026-12-31T12:49:40+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7928
   },
   "prediction": {
    "display": "Prediction",
@@ -3808,11 +3559,16 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "president trump": {
    "display": "President Trump",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar\u2019s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+     "ts": "2027-01-01T20:48:22+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "TRUMP RAISES TARIFFS ON CANADIAN CARS AND AUTO PARTS TO 35% President Trump has signed a proclamation raising U.S. tariffs on Canadian passenger vehicles from 25% to 35%, Reuters reports. Canadian core automobile parts will also face a 35% tariff, intensifying trade pressure on Canada\u2019s automotive i",
@@ -3823,24 +3579,8 @@
     "DeItaone"
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
-   "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
-  },
-  "prices": {
-   "display": "Prices",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
-     "ts": "2026-12-31T05:28:06+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.7928
   },
   "prime minister gadi eisenkot": {
    "display": "Prime Minister Gadi Eisenkot",
@@ -3856,23 +3596,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "private credit finds opportunity": {
-   "display": "Private Credit Finds Opportunity",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
-     "ts": "2026-12-31T18:32:29+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7883
   },
   "proposed tariffs threaten north": {
    "display": "Proposed Tariffs Threaten North",
@@ -3888,7 +3612,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "protect canadian workers and": {
    "display": "PROTECT CANADIAN WORKERS AND",
@@ -3904,7 +3628,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "pulse": {
    "display": "Pulse",
@@ -3920,39 +3644,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
-  },
-  "qatar energy": {
-   "display": "Qatar Energy",
-   "evidence": [
-    {
-     "feed": "BusinessLine Mkts",
-     "title": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
-     "ts": "2026-12-31T14:09:49+00:00"
-    }
-   ],
-   "feeds": [
-    "BusinessLine Mkts"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
-  },
-  "quantum": {
-   "display": "Quantum",
-   "evidence": [
-    {
-     "feed": "MarketWatch Top",
-     "title": "Quantum of solace? Bitcoin\u2019s year-end rally bursts through $50,000 on cryptography hopes",
-     "ts": "2026-12-31T11:28:00+00:00"
-    }
-   ],
-   "feeds": [
-    "MarketWatch Top"
-   ],
-   "first_seen": "2026-12-31T12:12:43.566589+00:00",
-   "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 0.7272
+   "score": 0.955
   },
   "quantum security plan optimism": {
    "display": "Quantum Security Plan Optimism",
@@ -3968,7 +3660,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "railway": {
    "display": "Railway",
@@ -3989,7 +3681,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 0.918
+   "score": 0.8767
   },
   "raja venkatraman": {
    "display": "Raja Venkatraman",
@@ -4025,7 +3717,7 @@
    ],
    "first_seen": "2026-11-26T03:40:34.350351+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 2.0315
+   "score": 1.9401
   },
   "rate hikes": {
    "display": "RATE HIKES",
@@ -4041,23 +3733,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
-  },
-  "rattled it": {
-   "display": "Rattled It",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Private Credit Finds Opportunity in AI Boom That Rattled It",
-     "ts": "2026-12-31T18:32:29+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.7883
   },
   "real": {
    "display": "Real",
@@ -4073,7 +3749,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "relief": {
    "display": "Relief",
@@ -4094,7 +3770,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-29T12:23:59.280692+00:00",
-   "score": 0.918
+   "score": 0.8767
   },
   "renewables": {
    "display": "Renewables",
@@ -4110,7 +3786,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "royal chain shreejikrupa project": {
    "display": "Royal Chain Shreejikrupa Project",
@@ -4126,7 +3802,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "rr kabel": {
    "display": "RR Kabel",
@@ -4147,7 +3823,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.4544
+   "score": 1.389
   },
   "rsi trending up": {
    "display": "RSI Trending Up",
@@ -4168,7 +3844,7 @@
    ],
    "first_seen": "2026-12-30T11:47:48.593836+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3021
+   "score": 1.2435
   },
   "rsi trending up do": {
    "display": "RSI Trending Up. Do",
@@ -4184,7 +3860,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "s system through": {
    "display": "CO'S SYSTEM THROUGH",
@@ -4200,7 +3876,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "s&p nasdaq gift nifty": {
    "display": "S&P NASDAQ GIFT Nifty",
@@ -4236,7 +3912,7 @@
    ],
    "first_seen": "2026-11-26T03:40:34.350351+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 2.8256
+   "score": 2.6985
   },
   "sagar defence": {
    "display": "Sagar Defence",
@@ -4257,7 +3933,7 @@
    ],
    "first_seen": "2026-12-30T11:47:48.593836+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3021
+   "score": 1.2435
   },
   "sai silks kalamandir": {
    "display": "Sai Silks Kalamandir",
@@ -4273,33 +3949,39 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
-  "santa": {
-   "display": "Santa",
+  "scrutiny": {
+   "display": "Scrutiny",
    "evidence": [
     {
-     "feed": "Mint Markets",
-     "title": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets",
-     "ts": "2026-12-28T09:23:19+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-     "ts": "2026-12-26T01:00:19+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "US markets today: USA Rare Earth to MP Materials\u2014why rare earth stocks are rising amid Santa rally? Explained",
-     "ts": "2026-12-25T02:51:53+00:00"
+     "feed": "OilPrice",
+     "title": "Cuba\u2019s Critical Minerals Come Under Scrutiny After U.S. Strike",
+     "ts": "2027-01-01T23:00:00+00:00"
     }
    ],
    "feeds": [
-    "Mint Markets"
+    "OilPrice"
    ],
-   "first_seen": "2026-12-25T11:28:36.462086+00:00",
-   "last_seen": "2026-12-28T12:58:31.046860+00:00",
-   "score": 0.7533
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "security situation": {
+   "display": "SECURITY SITUATION",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+     "ts": "2027-01-01T18:13:19+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "shares of polycab": {
    "display": "Shares of Polycab",
@@ -4315,7 +3997,44 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "sharing user data": {
+   "display": "SHARING USER DATA",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2",
+     "ts": "2027-01-01T20:48:21+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "sift": {
+   "display": "Sift.",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift",
+     "ts": "2027-01-01T14:23:07+00:00"
+    },
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2",
+     "ts": "2027-01-01T20:48:21+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 2.0
   },
   "small cap": {
    "display": "Small-cap",
@@ -4351,7 +4070,7 @@
    ],
    "first_seen": "2026-11-23T14:30:08.414350+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 3.9019
+   "score": 3.7264
   },
   "small cap it": {
    "display": "Small-cap IT",
@@ -4372,23 +4091,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-30T11:47:48.593836+00:00",
-   "score": 1.0338
-  },
-  "smallcap": {
-   "display": "Smallcap",
-   "evidence": [
-    {
-     "feed": "ET Markets",
-     "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
-     "ts": "2026-12-31T12:58:34+00:00"
-    }
-   ],
-   "feeds": [
-    "ET Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.9873
   },
   "smbc": {
    "display": "SMBC",
@@ -4410,7 +4113,7 @@
    ],
    "first_seen": "2026-12-30T19:27:00.473428+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3461
+   "score": 1.2856
   },
   "sme ipos": {
    "display": "SME IPOs",
@@ -4426,7 +4129,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "smfg": {
    "display": "SMFG",
@@ -4448,7 +4151,7 @@
    ],
    "first_seen": "2026-12-29T12:23:59.280692+00:00",
    "last_seen": "2026-12-30T11:47:48.593836+00:00",
-   "score": 1.0338
+   "score": 0.9873
   },
   "social security": {
    "display": "Social Security",
@@ -4484,7 +4187,7 @@
    ],
    "first_seen": "2026-12-17T17:53:59.074344+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 2.1404
+   "score": 2.0441
   },
   "sona blw kei": {
    "display": "Sona BLW KEI Industries",
@@ -4500,7 +4203,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "south india": {
    "display": "South India",
@@ -4516,7 +4219,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "spacex": {
    "display": "SpaceX",
@@ -4538,7 +4241,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 1.5525
+   "score": 1.4827
   },
   "spcx amzn amazon leo": {
    "display": "SPCX AMZN AMAZON LEO",
@@ -4554,7 +4257,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "spicejet": {
    "display": "SpiceJet",
@@ -4570,7 +4273,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "spot platinum extends gains": {
    "display": "SPOT PLATINUM EXTENDS GAINS",
@@ -4586,7 +4289,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "spy qqq s&p faces": {
    "display": "SPY QQQ S&P FACES",
@@ -4602,7 +4305,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "star cement": {
    "display": "Star Cement",
@@ -4618,7 +4321,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "stock market highlights markets": {
    "display": "Stock Market Highlights Markets",
@@ -4634,7 +4337,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "stock market highlights sensex": {
    "display": "Stock Market Highlights Sensex",
@@ -4650,23 +4353,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
-  },
-  "stock market returns sensex": {
-   "display": "Stock Market Returns Sensex",
-   "evidence": [
-    {
-     "feed": "Mint Markets",
-     "title": "Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers",
-     "ts": "2026-12-31T12:45:08+00:00"
-    }
-   ],
-   "feeds": [
-    "Mint Markets"
-   ],
-   "first_seen": "2026-12-31T19:47:41.445175+00:00",
-   "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 0.7823
+   "score": 0.879
   },
   "strategy circle coinbase robinhood": {
    "display": "Strategy Circle Coinbase Robinhood",
@@ -4682,7 +4369,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "street benchmarks": {
    "display": "Street Benchmarks",
@@ -4698,6 +4385,22 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
+   "score": 0.955
+  },
+  "strikes us": {
+   "display": "STRIKES US",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba\u2019s drone program but did not assess an imminent threat before Trump ordered military strikes, AP reports. Cuba has since severed remaining diplomatic ties with Washington, ordered",
+     "ts": "2027-01-01T15:53:20+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
    "score": 1.0
   },
   "swiggy": {
@@ -4714,7 +4417,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "syncom formulations india": {
    "display": "Syncom Formulations India",
@@ -4730,7 +4433,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "take appropriate actions": {
    "display": "TAKE APPROPRIATE ACTIONS",
@@ -4746,7 +4449,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "target sl": {
    "display": "Target SL",
@@ -4767,7 +4470,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.4544
+   "score": 1.389
   },
   "tcs sheetal cool products": {
    "display": "TCS Sheetal Cool Products",
@@ -4783,7 +4486,55 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
+  },
+  "tehran": {
+   "display": "Tehran",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar\u2019s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+     "ts": "2027-01-01T20:48:22+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "third party anthropic": {
+   "display": "THIRD PARTY Anthropic",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift",
+     "ts": "2027-01-01T14:23:07+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "third party vendor anthropic": {
+   "display": "THIRD-PARTY VENDOR Anthropic",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2",
+     "ts": "2027-01-01T20:48:21+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "treasury note rises": {
    "display": "TREASURY NOTE RISES",
@@ -4799,7 +4550,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "trump confirms israeli intelligence": {
    "display": "TRUMP CONFIRMS ISRAELI INTELLIGENCE",
@@ -4815,7 +4566,39 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
+  },
+  "trump does not rule": {
+   "display": "TRUMP DOES NOT RULE",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said \u201call options are open\u201d when asked about deploying US ground troops to Cuba, following recent US military strikes targeting the island's alleged drone and missile capabilities. Trump reiterated his goal of ending Cuba\u2019s communist regi",
+     "ts": "2027-01-01T15:13:04+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "trump predicts record breaking u s": {
+   "display": "TRUMP PREDICTS RECORD-BREAKING U.S.",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. \u201cOur Country is perfectly set to rock and roll!\u201d Trump declared, pointing to thousands of businesses, fac",
+     "ts": "2027-01-01T14:38:05+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "trump raises tariffs": {
    "display": "TRUMP RAISES TARIFFS",
@@ -4831,7 +4614,39 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
+  },
+  "trump s": {
+   "display": "Trump's",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "trump says iran needs": {
+   "display": "TRUMP SAYS IRAN NEEDS",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER During a Thursday call with Qatar\u2019s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+     "ts": "2027-01-01T20:48:22+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "trump says no decision": {
    "display": "TRUMP SAYS NO DECISION",
@@ -4847,7 +4662,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "trump spoke": {
+   "display": "TRUMP SPOKE",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP SPOKE WITH ISRAELI PRIME MINISTER GADI EISENKOT THURSDAY AND DISCUSSED IRAN -AXIOS",
+     "ts": "2027-01-01T17:38:25+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "trump tells nbc news": {
    "display": "TRUMP TELLS NBC NEWS",
@@ -4863,7 +4694,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "trump we": {
    "display": "TRUMP WE",
@@ -4884,7 +4715,23 @@
    ],
    "first_seen": "2026-12-29T03:49:03.759828+00:00",
    "last_seen": "2026-12-29T03:49:03.759828+00:00",
-   "score": 0.8452
+   "score": 0.8072
+  },
+  "u s and israel": {
+   "display": "U.S. and Israel",
+   "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "ts": "2027-01-02T01:16:00+00:00"
+    }
+   ],
+   "feeds": [
+    "MarketWatch Top"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "u s jobless claims hold": {
    "display": "U.S. JOBLESS CLAIMS HOLD",
@@ -4900,7 +4747,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "u s stocks extend fall": {
    "display": "U.S. STOCKS EXTEND FALL",
@@ -4916,7 +4763,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "u s strike": {
+   "display": "U.S. Strike",
+   "evidence": [
+    {
+     "feed": "OilPrice",
+     "title": "Cuba\u2019s Critical Minerals Come Under Scrutiny After U.S. Strike",
+     "ts": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "feeds": [
+    "OilPrice"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "u s tariffs and if": {
    "display": "U.S. TARIFFS AND IF",
@@ -4932,7 +4795,7 @@
    ],
    "first_seen": "2027-01-01T01:58:15.403463+00:00",
    "last_seen": "2027-01-01T01:58:15.403463+00:00",
-   "score": 0.8301
+   "score": 0.7928
   },
   "u s weighs renewed strikes": {
    "display": "U.S. WEIGHS RENEWED STRIKES",
@@ -4948,7 +4811,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "u s yr fixed rate": {
    "display": "U.S. YR FIXED RATE",
@@ -4964,7 +4827,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "uk foreign office uk": {
+   "display": "UK FOREIGN OFFICE UK",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+     "ts": "2027-01-01T18:13:19+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "upcoming": {
    "display": "Upcoming",
@@ -4980,7 +4859,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "upcoming ipos": {
    "display": "Upcoming IPOs",
@@ -4996,6 +4875,70 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
+   "score": 0.955
+  },
+  "us chip curbs": {
+   "display": "US CHIP CURBS",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "us foreign policy": {
+   "display": "US Foreign Policy",
+   "evidence": [
+    {
+     "feed": "OilPrice",
+     "title": "Democrats Prepare to Challenge Trump\u2019s Grip on US Foreign Policy",
+     "ts": "2027-01-01T22:00:00+00:00"
+    }
+   ],
+   "feeds": [
+    "OilPrice"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "us intelligence details foreign": {
+   "display": "US INTELLIGENCE DETAILS FOREIGN",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: \ud83d\udd38 Cuba and Nicaragua are developing unmanned systems, relying heavily on China and possibly Russia for components and training. \ud83d\udd38 Cuba has likely been testing unmanned surface and un",
+     "ts": "2027-01-01T15:38:24+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "us intelligence did not": {
+   "display": "US INTELLIGENCE DID NOT",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES US intelligence agencies briefed Congress on Cuba\u2019s drone program but did not assess an imminent threat before Trump ordered military strikes, AP reports. Cuba has since severed remaining diplomatic ties with Washington, ordered",
+     "ts": "2027-01-01T15:53:20+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
    "score": 1.0
   },
   "us markets outlook": {
@@ -5012,7 +4955,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "us stock market highlights": {
    "display": "US Stock Market Highlights",
@@ -5048,7 +4991,7 @@
    ],
    "first_seen": "2026-12-15T15:31:16.309165+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 2.1641
+   "score": 2.0668
   },
   "us treasury benchmark ends": {
    "display": "US Treasury Benchmark Ends",
@@ -5064,7 +5007,39 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "user data shared": {
+   "display": "USER DATA SHARED",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY Anthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports. The Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift",
+     "ts": "2027-01-01T14:23:07+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
+  },
+  "uso trump weighs resuming": {
+   "display": "USO TRUMP WEIGHS RESUMING",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "USO - TRUMP WEIGHS RESUMING MAJOR COMBAT OPERATIONS AGAINST IRAN Trump discussed Iran with Israeli PM Gadi Eisenkot and is expected to meet his national security team Friday to consider renewed military action, Axios reports. \ud83d\udd38 Israel is reportedly on high alert and expected to join potential US str",
+     "ts": "2027-01-01T18:03:23+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   },
   "vedanta": {
    "display": "Vedanta",
@@ -5080,7 +5055,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "vedanta aluminium": {
    "display": "Vedanta Aluminium",
@@ -5102,7 +5077,7 @@
    ],
    "first_seen": "2026-12-31T12:12:43.566589+00:00",
    "last_seen": "2026-12-31T19:47:41.445175+00:00",
-   "score": 1.5094
+   "score": 1.4415
   },
   "vijaya diagnostic centre buy": {
    "display": "Vijaya Diagnostic Centre BUY",
@@ -5118,7 +5093,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "vikram solar best": {
    "display": "Vikram Solar Best",
@@ -5134,7 +5109,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "vwap": {
    "display": "VWAP",
@@ -5150,7 +5125,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "vwap do": {
    "display": "VWAP. Do",
@@ -5181,7 +5156,7 @@
    ],
    "first_seen": "2026-12-24T11:24:57.380334+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.8115
+   "score": 1.73
   },
   "waaree energies": {
    "display": "Waaree Energies",
@@ -5197,7 +5172,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "waaree renewable": {
    "display": "Waaree Renewable Technologies",
@@ -5213,7 +5188,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "waking": {
    "display": "Waking",
@@ -5229,7 +5204,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "wall street s": {
    "display": "Wall Street's",
@@ -5251,7 +5226,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.9203999999999999
+   "score": 1.834
   },
   "warren buffett i": {
    "display": "Warren Buffett I",
@@ -5267,7 +5242,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "west asia": {
    "display": "West Asia",
@@ -5283,7 +5258,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "white marubozu pattern do": {
    "display": "White Marubozu Pattern. Do",
@@ -5299,7 +5274,7 @@
    ],
    "first_seen": "2027-01-01T12:41:35.064912+00:00",
    "last_seen": "2027-01-01T12:41:35.064912+00:00",
-   "score": 0.9204
+   "score": 0.879
   },
   "working": {
    "display": "WORKING",
@@ -5315,7 +5290,7 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
   },
   "year s eve": {
    "display": "Year's Eve",
@@ -5336,7 +5311,7 @@
    ],
    "first_seen": "2026-12-30T19:27:00.473428+00:00",
    "last_seen": "2026-12-31T12:12:43.566589+00:00",
-   "score": 1.3461
+   "score": 1.2856
   },
   "years of oil and": {
    "display": "Years of Oil and",
@@ -5352,7 +5327,7 @@
    ],
    "first_seen": "2027-01-01T21:18:15.115042+00:00",
    "last_seen": "2027-01-01T21:18:15.115042+00:00",
-   "score": 1.0
+   "score": 0.955
   },
   "yield": {
    "display": "YIELD",
@@ -5368,7 +5343,23 @@
    ],
    "first_seen": "2027-01-01T01:21:42.534973+00:00",
    "last_seen": "2027-01-01T01:21:42.534973+00:00",
-   "score": 0.8254
+   "score": 0.7883
+  },
+  "yuan currency basket": {
+   "display": "YUAN CURRENCY BASKET",
+   "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
+    }
+   ],
+   "feeds": [
+    "DeItaone"
+   ],
+   "first_seen": "2027-01-02T02:05:04.721054+00:00",
+   "last_seen": "2027-01-02T02:05:04.721054+00:00",
+   "score": 1.0
   }
  },
  "members": {
@@ -5378,6 +5369,21 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "DeItaone",
+     "title": "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports. The legislation could hurt semiconductor sales and slow China's AI de",
+     "ts": "2027-01-01T14:38:06+00:00"
+    },
+    {
+     "feed": "DeItaone",
+     "title": "US INTELLIGENCE DETAILS FOREIGN DRONE DEVELOPMENT A declassified US intelligence assessment provided to Reuters says: \ud83d\udd38 Cuba and Nicaragua are developing unmanned systems, relying heavily on China and possibly Russia for components and training. \ud83d\udd38 Cuba has likely been testing unmanned surface and un",
+     "ts": "2027-01-01T15:38:24+00:00"
+    },
+    {
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
+    },
+    {
      "feed": "SCMP Economy",
      "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
      "ts": "2027-01-01T14:00:17+00:00"
@@ -5386,27 +5392,12 @@
      "feed": "Mint Markets",
      "title": "China\u2019s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
      "ts": "2027-01-01T03:18:06+00:00"
-    },
-    {
-     "feed": "SCMP Economy",
-     "title": "What is the arts body China\u2019s first lady Peng Liyuan helps lead?",
-     "ts": "2027-01-01T04:00:17+00:00"
-    },
-    {
-     "feed": "SCMP Economy",
-     "title": "Death of doctor arrested over \u2018poison\u2019 liquor post revives rule-of-law debate in China",
-     "ts": "2027-01-01T07:00:14+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
-     "ts": "2027-01-01T10:16:39+00:00"
     }
    ],
-   "last_mention": "2027-01-01T14:00:17+00:00",
+   "last_mention": "2027-01-01T14:38:06+00:00",
    "name": "CHINASTARS",
    "norm": "china s",
-   "score": 20.1243,
+   "score": 22.2191,
    "status": "active",
    "via": "search"
   },
@@ -5444,7 +5435,7 @@
    "last_mention": "2027-01-01T13:23:05+00:00",
    "name": "GLOBAL SECURITY EXPERTS INC",
    "norm": "experts",
-   "score": 15.98,
+   "score": 15.2612,
    "status": "active",
    "via": "search"
   },
@@ -5482,7 +5473,7 @@
    "last_mention": "2027-01-01T01:57:46+00:00",
    "name": "ADANI ENTERPRISES LTD.",
    "norm": "adani",
-   "score": 7.3485,
+   "score": 7.018,
    "status": "active",
    "via": "search"
   },
@@ -5520,7 +5511,7 @@
    "last_mention": "2027-01-01T01:50:26+00:00",
    "name": "ATHER ENERGY LIMITED",
    "norm": "ather energy",
-   "score": 13.3207,
+   "score": 12.7216,
    "status": "active",
    "via": "search"
   },
@@ -5529,6 +5520,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
@@ -5548,17 +5544,12 @@
      "feed": "OilPrice",
      "title": "Trump\u2019s Proposed 50% Tariffs Threaten North America\u2019s Auto Industry",
      "ts": "2026-12-31T22:00:00+00:00"
-    },
-    {
-     "feed": "ET Markets",
-     "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
-     "ts": "2026-12-31T11:59:48+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "Bank of America Corporation",
    "norm": "bank of america",
-   "score": 26.1097,
+   "score": 25.9353,
    "status": "active",
    "via": "search"
   },
@@ -5596,7 +5587,7 @@
    "last_mention": "2027-01-01T04:29:36+00:00",
    "name": "BAJAJ FINANCE LIMITED",
    "norm": "bajaj finance",
-   "score": 6.8215,
+   "score": 6.5147,
    "status": "active",
    "via": "search"
   },
@@ -5634,7 +5625,7 @@
    "last_mention": "2027-01-01T13:08:38+00:00",
    "name": "BillionToOne, Inc.",
    "norm": "billion",
-   "score": 12.9067,
+   "score": 12.3262,
    "status": "active",
    "via": "search"
   },
@@ -5672,7 +5663,7 @@
    "last_mention": "2027-01-01T12:27:41+00:00",
    "name": "PIMCO Active Bond Exchange-Trad",
    "norm": "bond",
-   "score": 17.0605,
+   "score": 16.2931,
    "status": "active",
    "via": "search"
   },
@@ -5710,7 +5701,7 @@
    "last_mention": "2026-12-31T14:33:37+00:00",
    "name": "Brent Crude Oil Last Day Financ",
    "norm": "last",
-   "score": 11.0743,
+   "score": 10.5762,
    "status": "active",
    "via": "search"
   },
@@ -5748,7 +5739,7 @@
    "last_mention": "2027-01-01T04:55:51+00:00",
    "name": "CARTRADE TECH LIMITED",
    "norm": "cartrade tech",
-   "score": 25.5116,
+   "score": 24.3641,
    "status": "active",
    "via": "search"
   },
@@ -5786,7 +5777,7 @@
    "last_mention": "2027-01-01T03:26:43+00:00",
    "name": "Check Point Software Technologi",
    "norm": "check",
-   "score": 28.8195,
+   "score": 27.5232,
    "status": "active",
    "via": "search"
   },
@@ -5824,7 +5815,7 @@
    "last_mention": "2027-01-01T12:27:41+00:00",
    "name": "COAL INDIA LTD",
    "norm": "coal india",
-   "score": 65.751,
+   "score": 62.7936,
    "status": "active",
    "via": "search"
   },
@@ -5862,7 +5853,7 @@
    "last_mention": "2027-01-01T13:06:31+00:00",
    "name": "Coinbase Global, Inc.",
    "norm": "global",
-   "score": 13.4733,
+   "score": 12.8673,
    "status": "active",
    "via": "search"
   },
@@ -5900,7 +5891,7 @@
    "last_mention": "2027-01-01T04:13:26+00:00",
    "name": "CUPID LIMITED",
    "norm": "cupid",
-   "score": 6.1672,
+   "score": 5.8898,
    "status": "active",
    "via": "search"
   },
@@ -5938,7 +5929,7 @@
    "last_mention": "2027-01-01T12:03:17+00:00",
    "name": "ETERNAL LIMITED",
    "norm": "eternal",
-   "score": 2.1782,
+   "score": 2.0802,
    "status": "active",
    "via": "search"
   },
@@ -5947,6 +5938,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift. The disclosure affected web and desktop users across all subscription plans between June 2",
+     "ts": "2027-01-01T20:48:21+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
@@ -5966,17 +5962,12 @@
      "feed": "ET Markets",
      "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
      "ts": "2026-12-30T06:45:50+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27,  \u20b920K cr project pipeline",
-     "ts": "2026-12-30T08:16:32+00:00"
     }
    ],
-   "last_mention": "2027-01-01T06:47:55+00:00",
+   "last_mention": "2027-01-01T20:48:21+00:00",
    "name": "GL Events",
    "norm": "even",
-   "score": 8.0877,
+   "score": 8.7239,
    "status": "active",
    "via": "search"
   },
@@ -6014,7 +6005,7 @@
    "last_mention": "2027-01-01T12:27:41+00:00",
    "name": "HAVELLS INDIA LIMITED",
    "norm": "havells india",
-   "score": 64.6603,
+   "score": 61.752,
    "status": "active",
    "via": "search"
   },
@@ -6024,6 +6015,11 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
+    {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
      "ts": "2027-01-01T10:40:36+00:00"
@@ -6042,17 +6038,12 @@
      "feed": "ET Markets",
      "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
      "ts": "2026-12-31T03:58:29+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-     "ts": "2026-12-31T04:40:55+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "HDFC Bank Limited",
    "norm": "hdfc bank",
-   "score": 23.7935,
+   "score": 23.7233,
    "status": "active",
    "via": "search"
   },
@@ -6062,6 +6053,11 @@
    "cls": "EQUITIES",
    "evidence": [
     {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
+    {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
      "ts": "2027-01-01T10:40:36+00:00"
@@ -6080,17 +6076,12 @@
      "feed": "ET Markets",
      "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
      "ts": "2026-12-31T03:58:29+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-     "ts": "2026-12-31T04:40:55+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "IDBI BANK LIMITED",
    "norm": "idbi bank",
-   "score": 23.0571,
+   "score": 23.02,
    "status": "active",
    "via": "search"
   },
@@ -6099,6 +6090,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Indian shares to open lower as Mideast worries push oil above $90",
@@ -6118,17 +6114,12 @@
      "feed": "Mint Markets",
      "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
      "ts": "2027-01-01T10:44:42+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
-     "ts": "2027-01-01T11:14:39+00:00"
     }
    ],
-   "last_mention": "2027-01-01T02:46:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "INDIAN BANK",
    "norm": "indian bank",
-   "score": 39.7113,
+   "score": 38.9251,
    "status": "active",
    "via": "search"
   },
@@ -6137,6 +6128,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
@@ -6156,17 +6152,12 @@
      "feed": "ET Markets",
      "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
      "ts": "2026-12-31T03:58:29+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-     "ts": "2026-12-31T04:40:55+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "INDUSIND BANK LTD.",
    "norm": "indusind bank",
-   "score": 23.0853,
+   "score": 23.047,
    "status": "active",
    "via": "search"
   },
@@ -6204,7 +6195,7 @@
    "last_mention": "2027-01-01T12:27:41+00:00",
    "name": "INOX INDIA LIMITED",
    "norm": "inox india",
-   "score": 65.4843,
+   "score": 62.5389,
    "status": "active",
    "via": "search"
   },
@@ -6213,6 +6204,16 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says the U.S. is in its strongest financial position ever, expressing optimism about economic growth in 2027. \u201cOur Country is perfectly set to rock and roll!\u201d Trump declared, pointing to thousands of businesses, fac",
+     "ts": "2027-01-01T14:38:05+00:00"
+    },
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    },
     {
      "feed": "DeItaone",
      "title": "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its France Titres\u2013ANTS website following a cyberattack that may have compromised personal data The agency manages systems for passports, national ID cards and driving licenses. All online services have been tempora",
@@ -6227,22 +6228,12 @@
      "feed": "SCMP Economy",
      "title": "China\u2019s new anti-spy rules target AI and drones, codify powers to inspect financial assets",
      "ts": "2026-12-31T08:01:45+00:00"
-    },
-    {
-     "feed": "DeItaone",
-     "title": "PANW $CRWD $FTNT - AI CRYPTOGRAPHY THREAT TRIGGERS SURGE IN CYBERSECURITY SPENDING Newly discovered cryptographic weaknesses identified by OpenAI and Anthropic models are accelerating the shift to post-quantum encryption, triggering unprecedented demand for cybersecurity services. Boston Consulting ",
-     "ts": "2026-12-30T12:03:30+00:00"
-    },
-    {
-     "feed": "DeItaone",
-     "title": "FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS French Prime Minister S\u00e9bastien Lecornu warns France is facing cyberattacks of unprecedented scale and intensity, increasingly enabled by artificial intelligence. Authorities may temporarily block access to certain digital services to contain att",
-     "ts": "2026-12-30T14:48:15+00:00"
     }
    ],
-   "last_mention": "2026-12-31T15:48:27+00:00",
+   "last_mention": "2027-01-01T14:38:05+00:00",
    "name": "Jio Financial Services Limited",
    "norm": "jio financial services",
-   "score": 7.6165,
+   "score": 9.273900000000001,
    "status": "active",
    "via": "search"
   },
@@ -6251,6 +6242,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes \ud83d\udd38 Euro: 18.375% (17.862% prior) \ud83d\udd38 U.S. dollar: 15.946% (18.307% prior) Other adjustments \ud83d\udd38 Increased",
+     "ts": "2027-01-01T16:58:08+00:00"
+    },
     {
      "feed": "MarketWatch Top",
      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -6270,17 +6266,12 @@
      "feed": "MarketWatch Top",
      "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
      "ts": "2026-12-30T20:15:00+00:00"
-    },
-    {
-     "feed": "OilPrice",
-     "title": "Why India Just Joined Trump\u2019s Secretive 100-Year Venezuela Oil Power Play",
-     "ts": "2026-12-29T23:00:00+00:00"
     }
    ],
-   "last_mention": "2027-01-01T16:00:00+00:00",
+   "last_mention": "2027-01-01T16:58:08+00:00",
    "name": "JUST DIAL LTD.",
    "norm": "just dial",
-   "score": 7.157,
+   "score": 7.8351,
    "status": "active",
    "via": "search"
   },
@@ -6289,6 +6280,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
@@ -6308,17 +6304,12 @@
      "feed": "ET Markets",
      "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
      "ts": "2026-12-31T03:58:29+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-     "ts": "2026-12-31T04:40:55+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "KARUR VYSYA BANK LTD",
    "norm": "karur vysya bank",
-   "score": 23.0571,
+   "score": 23.02,
    "status": "active",
    "via": "search"
   },
@@ -6327,6 +6318,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports. Democrats are set to take cont",
+     "ts": "2027-01-01T17:48:33+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
@@ -6346,17 +6342,12 @@
      "feed": "SCMP Economy",
      "title": "From tourism to \u2018Chinamaxxing\u2019, is this a very Chinese time for soft power?",
      "ts": "2026-12-30T12:30:15+00:00"
-    },
-    {
-     "feed": "MarketWatch Top",
-     "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-     "ts": "2026-12-30T18:34:00+00:00"
     }
    ],
-   "last_mention": "2026-12-31T05:29:26+00:00",
+   "last_mention": "2027-01-01T17:48:33+00:00",
    "name": "Life Time Group Holdings, Inc.",
    "norm": "time",
-   "score": 8.3513,
+   "score": 8.9757,
    "status": "active",
    "via": "search"
   },
@@ -6394,7 +6385,7 @@
    "last_mention": "2027-01-01T04:56:24+00:00",
    "name": "MOTILAL OSWAL FINANCIAL SERVIC",
    "norm": "motilal oswal",
-   "score": 7.5455,
+   "score": 7.2061,
    "status": "active",
    "via": "search"
   },
@@ -6432,7 +6423,7 @@
    "last_mention": "2026-12-30T10:59:15+00:00",
    "name": "MUTHOOT FINANCE LIMITED",
    "norm": "muthoot finance",
-   "score": 4.1736,
+   "score": 3.9859,
    "status": "active",
    "via": "search"
   },
@@ -6470,7 +6461,7 @@
    "last_mention": "2027-01-01T02:37:11+00:00",
    "name": "NVIDIA Corporation",
    "norm": "nvidia",
-   "score": 10.2942,
+   "score": 9.8312,
    "status": "active",
    "via": "search"
   },
@@ -6508,7 +6499,7 @@
    "last_mention": "2027-01-01T04:00:32+00:00",
    "name": "Omega Healthcare Investors, Inc",
    "norm": "investors",
-   "score": 23.9534,
+   "score": 22.876,
    "status": "active",
    "via": "search"
   },
@@ -6541,7 +6532,7 @@
    "last_mention": "2026-12-29T17:52:00+00:00",
    "name": "Ready Capital Corporation",
    "norm": "ready",
-   "score": 1.6946,
+   "score": 1.6184,
    "status": "active",
    "via": "search"
   },
@@ -6579,7 +6570,7 @@
    "last_mention": "2027-01-01T10:36:07+00:00",
    "name": "GraniteShares 2x Long RIVN Dail",
    "norm": "rvnl",
-   "score": 2.3424,
+   "score": 2.237,
    "status": "active",
    "via": "search"
   },
@@ -6617,7 +6608,7 @@
    "last_mention": "2026-12-31T06:06:44+00:00",
    "name": "TATA ELXSI LIMITED",
    "norm": "tata elxsi",
-   "score": 8.3165,
+   "score": 7.9424,
    "status": "active",
    "via": "search"
   },
@@ -6655,7 +6646,7 @@
    "last_mention": "2026-12-31T06:06:44+00:00",
    "name": "TATA STEEL LTD.",
    "norm": "tata steel",
-   "score": 9.916,
+   "score": 9.47,
    "status": "active",
    "via": "search"
   },
@@ -6693,7 +6684,7 @@
    "last_mention": "2026-12-31T06:06:44+00:00",
    "name": "TATA TECHNOLOGIES LIMITED",
    "norm": "tata",
-   "score": 8.3165,
+   "score": 7.9424,
    "status": "active",
    "via": "search"
   },
@@ -6731,7 +6722,7 @@
    "last_mention": "2027-01-01T04:55:51+00:00",
    "name": "Bio-Techne Corp",
    "norm": "tech",
-   "score": 25.5116,
+   "score": 24.3641,
    "status": "active",
    "via": "search"
   },
@@ -6769,7 +6760,7 @@
    "last_mention": "2027-01-01T04:55:51+00:00",
    "name": "TECH MAHINDRA LIMITED",
    "norm": "tech mahindra",
-   "score": 25.6492,
+   "score": 24.4955,
    "status": "active",
    "via": "search"
   },
@@ -6778,6 +6769,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "DeItaone",
+     "title": "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said \u201call options are open\u201d when asked about deploying US ground troops to Cuba, following recent US military strikes targeting the island's alleged drone and missile capabilities. Trump reiterated his goal of ending Cuba\u2019s communist regi",
+     "ts": "2027-01-01T15:13:04+00:00"
+    },
     {
      "feed": "Mint Markets",
      "title": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Best auto stock to buy? Experts' views, target, stop-loss",
@@ -6797,17 +6793,12 @@
      "feed": "Mint Markets",
      "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
      "ts": "2027-01-01T10:16:39+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
-     "ts": "2027-01-01T10:44:42+00:00"
     }
    ],
-   "last_mention": "2027-01-01T05:41:43+00:00",
+   "last_mention": "2027-01-01T15:13:04+00:00",
    "name": "Target Corporation",
    "norm": "target",
-   "score": 27.3016,
+   "score": 27.0736,
    "status": "active",
    "via": "search"
   },
@@ -6840,7 +6831,7 @@
    "last_mention": "2026-12-31T14:58:11+00:00",
    "name": "Havana Roasters Coffee Companie",
    "norm": "havana",
-   "score": 2.1377,
+   "score": 2.0415,
    "status": "active",
    "via": "search"
   },
@@ -6849,6 +6840,11 @@
    "amber_z": 2.0,
    "cls": "EQUITIES",
    "evidence": [
+    {
+     "feed": "MarketWatch Top",
+     "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+     "ts": "2027-01-01T17:45:00+00:00"
+    },
     {
      "feed": "BusinessLine Mkts",
      "title": "HDFC Bank shares slip on first trading session of 2027",
@@ -6868,17 +6864,12 @@
      "feed": "ET Markets",
      "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
      "ts": "2026-12-31T03:58:29+00:00"
-    },
-    {
-     "feed": "Mint Markets",
-     "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-     "ts": "2026-12-31T04:40:55+00:00"
     }
    ],
-   "last_mention": "2027-01-01T10:40:36+00:00",
+   "last_mention": "2027-01-01T17:45:00+00:00",
    "name": "YES BANK LIMITED",
    "norm": "yes bank",
-   "score": 14.7888,
+   "score": 15.1236,
    "status": "active",
    "via": "search"
   }
@@ -6905,6 +6896,7 @@
   "051c919fe6ea",
   "054e734321e7",
   "054f44a54587",
+  "0593f8f263d6",
   "05f9824df191",
   "05fa4c9ff65c",
   "062c6a06271f",
@@ -7009,6 +7001,7 @@
   "23bf3b48a196",
   "23cb25e0d458",
   "23f6eed7ea3e",
+  "2403c6d2378e",
   "241e1ee70ac8",
   "24ae1471e4fc",
   "24d8e40e7674",
@@ -7016,6 +7009,7 @@
   "253f249d739f",
   "2543ac623b5e",
   "25bc6eeefd3a",
+  "25ea9e24e0cf",
   "260d3d2695fa",
   "265a8290250b",
   "2660b0c651d3",
@@ -7027,7 +7021,9 @@
   "27a292a1cff9",
   "27babfb3b6e2",
   "2814086e7ba3",
+  "283d1508ceff",
   "2908a8c4b2c2",
+  "2948d305c8e2",
   "29a420794897",
   "29bb0e64ee8d",
   "2a3361fe5e46",
@@ -7155,6 +7151,7 @@
   "4c4cf528e124",
   "4cbae78311bb",
   "4dcde8ad873a",
+  "4dfb26a8ebc9",
   "4e504e65b651",
   "4e8eba6fa63a",
   "5002b3832115",
@@ -7197,6 +7194,7 @@
   "5ba60c472366",
   "5c2eac90ddfe",
   "5c49976989fd",
+  "5c924a778dc2",
   "5ca039abb135",
   "5cb8c6486143",
   "5cbb3131e46d",
@@ -7314,6 +7312,7 @@
   "78d62812e16c",
   "79553005f9b3",
   "796faeb2387d",
+  "7990b24fe88b",
   "7a2c040d9c28",
   "7a4fd663b2e4",
   "7aa72a1518bd",
@@ -7347,6 +7346,7 @@
   "83658d2b04e8",
   "83aa0ccab0ec",
   "83f4c13af237",
+  "83ff60d4bb11",
   "848c43eeaff5",
   "8491486d75ef",
   "84e6243b861f",
@@ -7363,6 +7363,7 @@
   "87bb21247824",
   "88368e1c986c",
   "893abc8cd864",
+  "894e464fb7c0",
   "89cf081465f4",
   "8a48de9ac565",
   "8a56b13e27e1",
@@ -7376,7 +7377,6 @@
   "8c303b84913b",
   "8c3230a1057e",
   "8c4cce728511",
-  "8c9e5295fd9b",
   "8ca5bf9db89c",
   "8cc0f342a369",
   "8cc74fc9a296",
@@ -7390,6 +7390,7 @@
   "8e86453643ad",
   "8f7b4631fab6",
   "907c285c8234",
+  "909210bdc70e",
   "90e4f787d57f",
   "91190ac0a15a",
   "914f023c1699",
@@ -7403,6 +7404,7 @@
   "94f63d88863b",
   "95944d20b6e4",
   "96584dc75738",
+  "9737639b48f9",
   "973ff32d841c",
   "977656c39147",
   "97d38f834db1",
@@ -7508,7 +7510,6 @@
   "b2bf25b1ce7b",
   "b32d33212be6",
   "b3da89a5b8b5",
-  "b3f775704ce1",
   "b46ed11f1444",
   "b487d10e8399",
   "b4de90c5fd84",
@@ -7533,6 +7534,7 @@
   "b93a21b2f2b8",
   "b962362a91bd",
   "b96615091134",
+  "b9a1e50e6c8f",
   "b9a87e71b82e",
   "b9dfca79a5f9",
   "bab1ff847285",
@@ -7584,6 +7586,7 @@
   "ca093f7be5e8",
   "ca66fe0b2089",
   "ca6f55043483",
+  "cab19c78b336",
   "cb114c746422",
   "cb5fc59ce21b",
   "cb6452ca9926",
@@ -7592,13 +7595,16 @@
   "ce0fa50001e7",
   "ce5150ca111a",
   "ceb86ce8bf71",
+  "cec995059988",
   "cf6f230fa7fd",
   "cfb65d4cd4c2",
   "cfd38e22770a",
   "cff4f9559f21",
   "d04dfa8a6d74",
+  "d06a7297fba9",
   "d0c05eef22fb",
   "d1615cb10e68",
+  "d187bfe4bb56",
   "d1dca60788bf",
   "d24a27fe8832",
   "d27090ed1092",
@@ -7656,6 +7662,7 @@
   "e44f6b3eeaa2",
   "e5405d938293",
   "e5de76800ea9",
+  "e5f7ec4afac7",
   "e6080a155576",
   "e60a21ec2475",
   "e682767b545c",
@@ -7691,6 +7698,7 @@
   "f0d3442888bc",
   "f12f5fa5ecd8",
   "f1450562d4ba",
+  "f17ddb1f90a1",
   "f1ebef0b41f4",
   "f23a012e0107",
   "f24354d0c7a3",
@@ -7700,7 +7708,6 @@
   "f31761262773",
   "f34131af7db4",
   "f3616980f9d7",
-  "f399fac331b0",
   "f3dc4540aec3",
   "f3ec9012263a",
   "f412fa936360",
@@ -7710,6 +7717,7 @@
   "f56da74a55d3",
   "f57d4fc6ea51",
   "f5adf8f9e8b4",
+  "f6028ac4d933",
   "f703b619a792",
   "f7346c5405de",
   "f7dcb1734a11",
@@ -7750,5 +7758,5 @@
   "ffed7f160022",
   "fff9593bb09f"
  ],
- "updated": "2027-01-01T21:18:15.115042+00:00"
+ "updated": "2027-01-02T02:05:04.721054+00:00"
 }

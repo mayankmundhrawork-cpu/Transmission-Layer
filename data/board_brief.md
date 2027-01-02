@@ -1,6 +1,6 @@
-# Transmission Layer — board brief · 2027-01-01 21:19Z
+# Transmission Layer — board brief · 2027-01-02 02:06Z
 
-data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced (28 suppressed)
+data as of **2027-01-02** · 97 series · 6 red / 34 amber · 8 events surfaced (29 suppressed)
 
 ## Regime & assumption health (measured at generation)
 - **Regime: RISK_OFF** (score 0.66, 1d in regime; vol-pct 0.32, breadth-off 1.0, Markov P(high-vol) 0.055)
@@ -16,15 +16,15 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 
 ## Scan control & verified transmission setups
 - FDR (BH q=0.1): **2 of 88** scanned series survive multiplicity control (effective p ≤ 1.3766765505351941e-14)
-- **SETUP** dyn_bond → usd_jpy: leads 1d (ccf -0.384, β -0.6429, p 0.0); driver zc -4.13 → expected 0.902%. Type hit-rate 0.821 (n=1685).
-- **SETUP** comex_copper → aud_usd: leads 1d (ccf 0.379, β 0.1041, p 0.0004); driver zc 4.71 → expected 1.052%. Type hit-rate 0.821 (n=1685).
-- **SETUP** comex_silver → aud_usd: leads 1d (ccf 0.338, β 0.0688, p 0.0); driver zc 2.07 → expected 0.37%. Type hit-rate 0.821 (n=1685).
-- **SETUP** comex_copper → usd_brl: leads 1d (ccf -0.313, β -0.1255, p 6e-05); driver zc 4.71 → expected -1.268%. Type hit-rate 0.821 (n=1685).
-- **SETUP** comex_copper → usd_mxn: leads 1d (ccf -0.3, β -0.0814, p 0.00069); driver zc 4.71 → expected -0.823%. Type hit-rate 0.821 (n=1685).
-- **SETUP** dyn_bond → gbp_usd: leads 1d (ccf 0.291, β 0.3812, p 0.0); driver zc -4.13 → expected -0.535%. Type hit-rate 0.821 (n=1685).
-- **SETUP** comex_silver → usd_mxn: leads 1d (ccf -0.283, β -0.0569, p 0.0); driver zc 2.07 → expected -0.306%. Type hit-rate 0.821 (n=1685).
+- **SETUP** dyn_bond → usd_jpy: leads 1d (ccf -0.384, β -0.6429, p 0.0); driver zc -4.13 → expected 0.902%. Type hit-rate 0.819 (n=1703).
+- **SETUP** comex_copper → aud_usd: leads 1d (ccf 0.379, β 0.1041, p 0.0004); driver zc 4.71 → expected 1.052%. Type hit-rate 0.819 (n=1703).
+- **SETUP** comex_silver → aud_usd: leads 1d (ccf 0.338, β 0.0688, p 0.0); driver zc 2.07 → expected 0.37%. Type hit-rate 0.819 (n=1703).
+- **SETUP** comex_copper → usd_brl: leads 1d (ccf -0.313, β -0.1255, p 6e-05); driver zc 4.71 → expected -1.268%. Type hit-rate 0.819 (n=1703).
+- **SETUP** comex_copper → usd_mxn: leads 1d (ccf -0.3, β -0.0814, p 0.00069); driver zc 4.71 → expected -0.823%. Type hit-rate 0.819 (n=1703).
+- **SETUP** dyn_bond → gbp_usd: leads 1d (ccf 0.29, β 0.3788, p 0.0); driver zc -4.13 → expected -0.531%. Type hit-rate 0.819 (n=1703).
+- **SETUP** comex_silver → usd_mxn: leads 1d (ccf -0.283, β -0.0569, p 0.0); driver zc 2.07 → expected -0.306%. Type hit-rate 0.819 (n=1703).
 - Track record · residual_reversion: hit-rate **0.509** (n=1208) — |resid_z|>=2.0 -> fwd 5d return opposes residual
-- Track record · transmission_follow: hit-rate **0.821** (n=1685) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
+- Track record · transmission_follow: hit-rate **0.819** (n=1703) — first-half-significant lead pairs; driver |zc|>=1.5 on 2nd half -> target next-k cum ret matches beta-implied sign
 - Track record · spread_reversion: hit-rate **0.471** (n=17) — |dev| >= 2sigma vs PIT 252d -> |dev| shrinks >=25% within max(half-life,10) sessions
 
 ## Events (ranked)
@@ -43,10 +43,10 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 - comex_copper [COMMODITIES]: last 5.98, z20 5.05, zc 4.71, resid-z 7.80 [unexplained], 1d 10.11%, |z20|=5.05
 - **Mechanism**: comex_copper ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: nifty_metal (rho 0.373 via comex_copper, z -1.56, reacted)
-- Watch next: gold_silver_ratio (inverse) — not yet - watch; rho -0.76 vs comex_copper
-- Watch next: comex_silver (co-move) — not yet - watch; rho 0.735 vs comex_copper
-- **India receivers**: nifty_metal (rho 0.373, z -1.56)
+- **India take**: nifty_metal (rho 0.367 via comex_copper, z -1.56, reacted)
+- Watch next: gold_silver_ratio (inverse) — not yet - watch; rho -0.751 vs comex_copper
+- Watch next: comex_silver (co-move) — not yet - watch; rho 0.725 vs comex_copper
+- **India receivers**: nifty_metal (rho 0.367, z -1.56)
 - Source: Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring — Mint Markets, 2027-01-01. https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html
 - Source: Hindustan Copper vs Vedanta vs Hindalco Industries: Best copper stock to buy in new year 2027? Here's what experts say — Mint Markets, 2027-01-01. https://www.livemint.com/market/stock-market-news/hindustan-copper-vs-vedanta-vs-hindalco-industries-best-copper-stock-to-buy-in-new-year-2027-heres-what-experts-say-11798785594779.html
 - Source: RR Kabel shares rally 5% after Trump’s tariff order- Can copper rally revive the stock after 37% slump in 3 months? — Mint Markets, 2026-12-31. https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html
@@ -58,30 +58,30 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 - **Mechanism**: cross-asset · 2 series ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: tips_10y_real (inverse) — not yet - watch; rho -0.798 vs dyn_bond, historically leads by 2d
-- Watch next: ust_2y (inverse) — not yet - watch; rho -0.749 vs dyn_bond, historically leads by 3d
-- Watch next: kospi (co-move) — not yet - watch; rho 0.535 vs ust_30y, historically leads by 1d
-- Watch next: hy_oas (co-move) — not yet - watch; rho 0.552 vs dyn_bond
+- Watch next: wti (inverse) — not yet - watch; rho -0.557 vs dyn_bond, historically leads by 3d
+- Watch next: hy_oas (co-move) — not yet - watch; rho 0.518 vs dyn_bond
 - Source: The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 — MarketWatch Top, 2026-12-31. https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories
 - Source: HSBC MF bets on earnings, bond income in 2027 — BusinessLine Mkts, 2026-12-31. https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece
 - Historical analogues: 2026-05-22 (d=0.0), 2026-04-01 (d=0.06), 2025-04-16 (d=0.08)
 
-### [AMBER 5.68] fx · 3 series ↓
-- eur_usd [FX]: last 1.06, z20 -2.36, zc -1.03, resid-z -0.82 [quiet], 1d -0.43%, |z20|=2.36; 1y-pct=0
-- gbp_usd [FX]: last 1.27, z20 -1.77, zc -0.71, resid-z -0.62 [quiet], 1d -0.27%, |z20|=1.77; 1y-pct=0
+### [AMBER 5.78] fx · 3 series ↓
+- eur_usd [FX]: last 1.05, z20 -2.46, zc -1.21, resid-z -0.82 [quiet], 1d -0.50%, |z20|=2.46; 1y-pct=0
+- gbp_usd [FX]: last 1.27, z20 -1.68, zc -0.50, resid-z -0.62 [quiet], 1d -0.19%, |z20|=1.68; 1y-pct=0
 - aud_usd [FX]: last 0.65, z20 -0.54, zc 0.19, resid-z -0.67 [quiet], 1d 0.09%, 1y-pct=2
 - **Mechanism**: fx · 3 series ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-06 (z-distance 0.13).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: asx_200 (co-move) — not yet - watch; rho 0.598 vs aud_usd
-- **India receivers**: dyn_havells_ns (rho -0.403, z -1.16); eur_inr (rho 0.353, z -0.73)
+- **India take**: dyn_havells_ns (rho -0.412 via aud_usd, z -1.16, reacted); eur_inr (rho 0.364 via eur_usd, z -0.73, quiet)
+- Watch next: asx_200 (co-move) — not yet - watch; rho 0.641 vs aud_usd
+- **India receivers**: dyn_havells_ns (rho -0.412, z -1.16); eur_inr (rho 0.364, z -0.73)
+- Source: CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027. Currency weighting changes 🔸 Euro: 18.375% (17.862% prior) 🔸 U.S. dollar: 15.946% (18.307% prior) Other adjustments 🔸 Increased — DeItaone, 2027-01-01. https://t.me/walter_bloomberg/40122
+- Historical analogues: 2026-05-06 (d=0.13), 2025-05-20 (d=0.28), 2026-04-29 (d=0.44)
 
 ### [RED 5.29] dxy ↑
 - dxy [FX]: last 107.45, z20 2.29, zc 1.13, resid-z 0.19 [quiet], 1d 0.42%, 20d range extreme; |z20|=2.29; 1y-pct=100
 - **Mechanism**: dxy ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
-- **India take**: dyn_tataelxsi_ns (rho -0.466 via dxy, z -0.97, quiet); dyn_cartrade_ns (rho 0.387 via dxy, z -1.14, reacted); dyn_inoxindia_ns (rho -0.38 via dxy, z 0.41, quiet)
-- **India receivers**: dyn_tataelxsi_ns (rho -0.466, z -0.97); dyn_cartrade_ns (rho 0.387, z -1.14); dyn_inoxindia_ns (rho -0.38, z 0.41)
+- **India take**: dyn_tataelxsi_ns (rho -0.47 via dxy, z -0.97, quiet); dyn_inoxindia_ns (rho -0.394 via dxy, z 0.41, quiet); dyn_cartrade_ns (rho 0.372 via dxy, z -1.14, reacted)
+- **India receivers**: dyn_tataelxsi_ns (rho -0.47, z -0.97); dyn_inoxindia_ns (rho -0.394, z 0.41); dyn_cartrade_ns (rho 0.372, z -1.14)
 - Historical analogues: 2026-05-22 (d=0.0), 2025-10-10 (d=0.03), 2025-05-14 (d=0.06)
 
 ### [AMBER 5.25] brent ↑
@@ -89,11 +89,10 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 - **Mechanism**: brent ↑: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: wti (co-move) — not yet - watch; rho 0.816 vs brent, historically leads by 5d
-- Watch next: brent_wti_spread (co-move) — not yet - watch; rho 0.51 vs brent, historically leads by 4d
+- Watch next: wti (co-move) — not yet - watch; rho 0.814 vs brent, historically leads by 5d
+- Source: Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran — MarketWatch Top, 2027-01-02. https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories
 - Source: Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance — OilPrice, 2027-01-01. https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html
 - Source: Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90 — Mint Markets, 2027-01-01. https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html
-- Source: CPCL, Chennai Port Authority discuss ship-to-ship crude transfer — BusinessLine Mkts, 2027-01-01. https://www.thehindubusinessline.com/economy/logistics/cpcl-chennai-port-authority-discuss-ship-to-ship-crude-transfer/article71879923.ece
 - Historical analogues: 2026-05-22 (d=0.0), 2025-08-14 (d=0.02), 2025-04-16 (d=0.04)
 
 ### [AMBER 5.01] wti ↓
@@ -101,11 +100,10 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 - **Mechanism**: wti ↓: correlated cluster flagged by the engine. Mechanism narrative unassessed (LLM off). Nearest historical analogue: 2026-05-22 (z-distance 0.0).
 - **Gap**: Unassessed (LLM off) — laggard list above is the live math.
 - **India take**: No exposed Indian receivers above the correlation floor.
-- Watch next: brent (co-move) — not yet - watch; rho 0.816 vs wti
-- Watch next: brent_wti_spread (inverse) — not yet - watch; rho -0.06 vs wti, historically leads by 4d
+- Watch next: brent (co-move) — not yet - watch; rho 0.814 vs wti
+- Source: Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran — MarketWatch Top, 2027-01-02. https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories
 - Source: Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance — OilPrice, 2027-01-01. https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html
 - Source: Pulse of the Street: Benchmarks end week flat as West Asia tensions push oil above $90 — Mint Markets, 2027-01-01. https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html
-- Source: CPCL, Chennai Port Authority discuss ship-to-ship crude transfer — BusinessLine Mkts, 2027-01-01. https://www.thehindubusinessline.com/economy/logistics/cpcl-chennai-port-authority-discuss-ship-to-ship-crude-transfer/article71879923.ece
 - Historical analogues: 2026-05-22 (d=0.0), 2025-10-22 (d=0.01), 2025-04-29 (d=0.01)
 
 ### [RED 4.79] natgas ↓
@@ -118,7 +116,7 @@ data as of **2027-01-01** · 97 series · 6 red / 33 amber · 8 events surfaced 
 - Historical analogues: 2026-05-22 (d=0.0), 2025-10-23 (d=0.01), 2025-05-14 (d=0.02)
 
 ## Watchlist (below surfacing floor)
-dyn_tech ↑ (4.5), cross-asset · 2 series ↓ (4.39), cross-asset · 2 series ↑ (4.31), dyn_cupid_ns ↓ (4.13), usd_inr ↑ (3.87), dyn_chkp ↑ (3.82), dyn_motilalofs_bo ↑ (3.63), dyn_301077_sz ↓ (3.6), comex_gold ↓ (3.17), dyn_havells_ns ↓ (3.16), dyn_eternal_ns ↑ (3.12), indices · 2 series ↑ (2.93)
+dyn_tech ↑ (4.5), cross-asset · 2 series ↓ (4.39), cross-asset · 2 series ↑ (4.31), dyn_cupid_ns ↓ (4.13), usd_inr ↑ (3.87), dyn_chkp ↑ (3.82), dyn_motilalofs_bo ↑ (3.63), dyn_301077_sz ↓ (3.6), cross-asset · 2 series ↓ (3.34), comex_gold ↓ (3.17), dyn_havells_ns ↓ (3.16), dyn_eternal_ns ↑ (3.12)
 
 ## India macro
 - nifty_50: 25293.1504 (1d -0.07%, z20 -1.31, flag none)
@@ -128,49 +126,49 @@ dyn_tech ↑ (4.5), cross-asset · 2 series ↓ (4.39), cross-asset · 2 series 
 - india_cpi_yoy: 2.9518 (1d 14.13%, z20 n/a, flag none)
 - goi_ust_spread: 2.1500 (1d -5.29%, z20 n/a, flag none)
 - midcap_largecap_ratio: 2.4041 (1d 0.10%, z20 -0.81, flag none)
-- Next India prints: NSDL FPI flows T-0d · RBI Weekly Statistical Supplement T-0d · Kharif sowing data T-0d · IMD weekly rainfall T-3d
+- Next India prints: NSDL FPI flows T-2d · IMD weekly rainfall T-2d · AMFI SIP / MF flows T-6d · RBI Weekly Statistical Supplement T-6d
 
 ## News-tracked universe (why each is watched)
-- COALINDIA.NS (COAL INDIA LTD) score 65.8 — "US Treasury selloff drags India bonds to 2-month low"
-- INOXINDIA.NS (INOX INDIA LIMITED) score 65.5 — "US Treasury selloff drags India bonds to 2-month low"
-- HAVELLS.NS (HAVELLS INDIA LIMITED) score 64.7 — "US Treasury selloff drags India bonds to 2-month low"
-- INDIANB.NS (INDIAN BANK) score 39.7 — "Indian shares to open lower as Mideast worries push oil above $90"
-- CHKP (Check Point Software Technolog) score 28.8 — "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details"
-- TGT (Target Corporation) score 27.3 — "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Best auto stock to buy? Exp"
-- BAC (Bank of America Corporation) score 26.1 — "HDFC Bank shares slip on first trading session of 2027"
-- TECHM.NS (TECH MAHINDRA LIMITED) score 25.6 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
-- CARTRADE.NS (CARTRADE TECH LIMITED) score 25.5 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
-- TECH (Bio-Techne Corp) score 25.5 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
-- OHI (Omega Healthcare Investors, In) score 24.0 — "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026"
-- HDB (HDFC Bank Limited) score 23.8 — "HDFC Bank shares slip on first trading session of 2027"
-- INDUSINDBK.BO (INDUSIND BANK LTD.) score 23.1 — "HDFC Bank shares slip on first trading session of 2027"
-- IDBI.NS (IDBI BANK LIMITED) score 23.1 — "HDFC Bank shares slip on first trading session of 2027"
-- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 23.1 — "HDFC Bank shares slip on first trading session of 2027"
-- 301077.SZ (CHINASTARS) score 20.1 — "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads"
-- BOND (PIMCO Active Bond Exchange-Tra) score 17.1 — "US Treasury selloff drags India bonds to 2-month low"
-- 4417.T (GLOBAL SECURITY EXPERTS INC) score 16.0 — "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and"
-- YESBANK.NS (YES BANK LIMITED) score 14.8 — "HDFC Bank shares slip on first trading session of 2027"
-- COIN (Coinbase Global, Inc.) score 13.5 — "BSE tops global IPO listings again"
-- ATHERENERG.NS (ATHER ENERGY LIMITED) score 13.3 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
-- BLLN (BillionToOne, Inc.) score 12.9 — "RBI receives $166.88 billion under concessional foreign-exchange swap facility"
-- BZ=F (Brent Crude Oil Last Day Finan) score 11.1 — "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,00"
-- NVDA (NVIDIA Corporation) score 10.3 — "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest "
-- TATASTEEL.BO (TATA STEEL LTD.) score 9.9 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
-- LTH (Life Time Group Holdings, Inc.) score 8.4 — "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline"
-- TATAELXSI.NS (TATA ELXSI LIMITED) score 8.3 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
-- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 8.3 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
-- GLO.PA (GL Events) score 8.1 — "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm"
-- JIOFIN.BO (Jio Financial Services Limited) score 7.6 — "FRANCE SHUTS DOWN NATIONAL ID DOCUMENT WEBSITE AFTER CYBERATTACK France has suspended its "
-- MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 7.5 — "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group compan"
-- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 7.3 — "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day"
-- JUSTDIAL.BO (JUST DIAL LTD.) score 7.2 — "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $15"
-- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.8 — "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?"
-- CUPID.NS (CUPID LIMITED) score 6.2 — "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q"
-- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 4.2 — "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes a"
-- RVNL (GraniteShares 2x Long RIVN Dai) score 2.3 — "RVNL shares edge up, stay near 52-week low"
-- ETERNAL.NS (ETERNAL LIMITED) score 2.2 — "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month"
-- THRC (Havana Roasters Coffee Compani) score 2.1 — "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA"
-- RC (Ready Capital Corporation) score 1.7 — "Want to work less but not ready to retire? Here’s how to make the shift."
+- COALINDIA.NS (COAL INDIA LTD) score 62.8 — "US Treasury selloff drags India bonds to 2-month low"
+- INOXINDIA.NS (INOX INDIA LIMITED) score 62.5 — "US Treasury selloff drags India bonds to 2-month low"
+- HAVELLS.NS (HAVELLS INDIA LIMITED) score 61.8 — "US Treasury selloff drags India bonds to 2-month low"
+- INDIANB.NS (INDIAN BANK) score 38.9 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- CHKP (Check Point Software Technolog) score 27.5 — "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details"
+- TGT (Target Corporation) score 27.1 — "TRUMP DOES NOT RULE OUT SENDING GROUND TROOPS INTO CUBA Trump said “all options are open” "
+- BAC (Bank of America Corporation) score 25.9 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- TECHM.NS (TECH MAHINDRA LIMITED) score 24.5 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
+- CARTRADE.NS (CARTRADE TECH LIMITED) score 24.4 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
+- TECH (Bio-Techne Corp) score 24.4 — "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top te"
+- HDB (HDFC Bank Limited) score 23.7 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- INDUSINDBK.BO (INDUSIND BANK LTD.) score 23.0 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- IDBI.NS (IDBI BANK LIMITED) score 23.0 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- KARURVYSYA.NS (KARUR VYSYA BANK LTD) score 23.0 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- OHI (Omega Healthcare Investors, In) score 22.9 — "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026"
+- 301077.SZ (CHINASTARS) score 22.2 — "NVDA $AMD $AVGO $ASML - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW Sweeping US restricti"
+- BOND (PIMCO Active Bond Exchange-Tra) score 16.3 — "US Treasury selloff drags India bonds to 2-month low"
+- 4417.T (GLOBAL SECURITY EXPERTS INC) score 15.3 — "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and"
+- YESBANK.NS (YES BANK LIMITED) score 15.1 — "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savin"
+- COIN (Coinbase Global, Inc.) score 12.9 — "BSE tops global IPO listings again"
+- ATHERENERG.NS (ATHER ENERGY LIMITED) score 12.7 — "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday,"
+- BLLN (BillionToOne, Inc.) score 12.3 — "RBI receives $166.88 billion under concessional foreign-exchange swap facility"
+- BZ=F (Brent Crude Oil Last Day Finan) score 10.6 — "U.S. JOBLESS CLAIMS HOLD NEAR HISTORIC LOWS AT 188,000 Initial jobless claims rose by 6,00"
+- NVDA (NVIDIA Corporation) score 9.8 — "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest "
+- TATASTEEL.BO (TATA STEEL LTD.) score 9.5 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- JIOFIN.BO (Jio Financial Services Limited) score 9.3 — "TRUMP PREDICTS RECORD-BREAKING U.S. ECONOMY IN 2027 NEW YEAR MESSAGE President Trump says "
+- LTH (Life Time Group Holdings, Inc.) score 9.0 — "NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT Incoming Hou"
+- GLO.PA (GL Events) score 8.7 — "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR Anthropic disclosed tha"
+- TATAELXSI.NS (TATA ELXSI LIMITED) score 7.9 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- TATATECH.NS (TATA TECHNOLOGIES LIMITED) score 7.9 — "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock "
+- JUSTDIAL.BO (JUST DIAL LTD.) score 7.8 — "CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET The euro overtakes the U.S. dolla"
+- MOTILALOFS.BO (MOTILAL OSWAL FINANCIAL SERVIC) score 7.2 — "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group compan"
+- ADANIENT.BO (ADANI ENTERPRISES LTD.) score 7.0 — "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day"
+- BAJFINANCE.NS (BAJAJ FINANCE LIMITED) score 6.5 — "Bajaj Auto among 9 stocks showing White Marubozu Pattern. Do you own any?"
+- CUPID.NS (CUPID LIMITED) score 5.9 — "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q"
+- MUTHOOTFIN.NS (MUTHOOT FINANCE LIMITED) score 4.0 — "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes a"
+- RVNL (GraniteShares 2x Long RIVN Dai) score 2.2 — "RVNL shares edge up, stay near 52-week low"
+- ETERNAL.NS (ETERNAL LIMITED) score 2.1 — "Eternal among 5 stocks hitting 52-week low; slipped up to 11% in a month"
+- THRC (Havana Roasters Coffee Compani) score 2.0 — "ARMED MILITARY VEHICLES SEEN AT HAVANA'S PLAZA DE LA REVOLUCION, WESTERN SUBURBS OF HAVANA"
+- RC (Ready Capital Corporation) score 1.6 — "Want to work less but not ready to retire? Here’s how to make the shift."
 
 ---
 ## Appendix — how every statistic in this brief is computed

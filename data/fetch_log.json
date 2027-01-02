@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T21:18:55.149939Z",
+  "fetched_at": "2027-01-02T02:05:41.071406Z",
   "registry_series": 97,
   "tails": 81,
   "backfills": 1,
@@ -278,7 +278,7 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2027-01-01",
-      "last_value": 1.0551862716674805,
+      "last_value": 1.0544073581695557,
       "corrections": [],
       "live": true
     },
@@ -294,13 +294,13 @@
       "status": "OK",
       "rows": 518,
       "last_date": "2027-01-01",
-      "last_value": 1.266688585281372,
+      "last_value": 1.2677003145217896,
       "corrections": [],
       "live": true
     },
     "aud_usd": {
       "status": "OK",
-      "rows": 521,
+      "rows": 522,
       "last_date": "2027-01-01",
       "last_value": 0.6477522850036621,
       "corrections": [],
@@ -308,7 +308,7 @@
     },
     "usd_cny": {
       "status": "OK",
-      "rows": 520,
+      "rows": 521,
       "last_date": "2027-01-01",
       "last_value": 6.654300212860107,
       "corrections": [],
@@ -411,17 +411,17 @@
     },
     "btc_usd": {
       "status": "OK",
-      "rows": 547,
-      "last_date": "2027-01-01",
-      "last_value": 47980.578125,
+      "rows": 548,
+      "last_date": "2027-01-02",
+      "last_value": 47210.1796875,
       "corrections": [],
       "live": true
     },
     "eth_usd": {
       "status": "OK",
-      "rows": 547,
-      "last_date": "2027-01-01",
-      "last_value": 1572.06005859375,
+      "rows": 548,
+      "last_date": "2027-01-02",
+      "last_value": 1546.800048828125,
       "corrections": [],
       "live": true
     },
@@ -645,7 +645,7 @@
       "status": "OK",
       "rows": 501,
       "last_date": "2026-12-31",
-      "last_value": 134.83999633789062,
+      "last_value": 134.77999877929688,
       "corrections": [],
       "live": true
     },
@@ -670,17 +670,7 @@
       "rows": 427,
       "last_date": "2026-12-31",
       "last_value": 13.744999885559082,
-      "corrections": [
-        {
-          "date": "2026-07-02",
-          "original": 37.972999572753906,
-          "replacement": 32.76150035858154,
-          "prev": 32.60300064086914,
-          "next": 32.920000076293945,
-          "dev_prev_pct": 16.47,
-          "dev_next_pct": 15.35
-        }
-      ],
+      "corrections": [],
       "live": true
     },
     "dyn_tataelxsi_ns": {
@@ -736,9 +726,12 @@
       "live": true
     },
     "dyn_tatasteel_bo": {
-      "status": "STALE",
+      "status": "OK",
       "rows": 27,
-      "last_date": "2027-01-01"
+      "last_date": "2027-01-01",
+      "last_value": 155.75,
+      "corrections": [],
+      "live": true
     },
     "ust_2y": {
       "status": "OK",
